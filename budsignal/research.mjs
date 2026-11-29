@@ -938,6 +938,77 @@ async function main() {
     console.log('extension-gate study evaluated');
   }
 
+  // ---- Trail-multiplier robustness of the daily swing-55 ----
+  // Pre-registered (2026-11-29) as a ROBUSTNESS report, not an adoption
+  // decision: no rule change can come from it. The live swing exit trails
+  // at 3×ATR behind the best close. If that 3 sits on a plateau —
+  // neighboring multipliers performing about as well — the exit is a
+  // robust choice; if 3× is a lone spike and 2.5×/4× degrade sharply,
+  // the validated edge leans on one tuned knob and should be treated as
+  // fragile. Same entries, initial 2×ATR stop, 24-day window, cost model
+  // and 70/30 split as the gate studies; only the trail multiplier moves.
+  {
+    const mults = [2, 2.5, 3, 4];
+    const simTrail = (arr, i, side, atr, tm) => {
+      const dir = side === 'long' ? 1 : -1;
+      const entry = arr[i].c;
+      let best = entry;
+      const stop0 = entry - dir * 2 * atr;
+      const end = Math.min(arr.length - 1, i + 24);
+      let exitP = arr[end].c;
+      for (let k = i + 1; k <= end; k++) {
+        const c = arr[k].c;
+        if (dir * (c - best) > 0) best = c;
+        const trail = best - dir * tm * atr;
+        const s = dir === 1 ? Math.max(stop0, trail) : Math.min(stop0, trail);
+        if (dir * (c - s) <= 0) { exitP = c; break; }
+        exitP = c;
+      }
+      return ((dir * (exitP - entry)) / entry) * 100;
+    };
+    const pools = new Map();
+    const put = (mi, period, m) => {
+      const k = `${mi}|${period}`;
+      if (!pools.has(k)) pools.set(k, []);
+      pools.get(k).push(m);
+    };
+    for (const [asset] of Object.entries(ASSETS)) {
+      const c4 = histories[asset];
+      if (!c4 || c4.length < 800) continue;
+      const daily = E.toDailyCandles(c4);
+      if (daily.length < 400) continue;
+      const ind = E.computeIndicators(daily);
+      const cost = costOf(asset);
+      const splitT = daily[Math.floor(daily.length * 0.7)].t;
+      for (const s of E.computeBreakoutSignals(daily, ind, {})) {
+        const atr = ind.atr[s.i];
+        if (atr == null || s.i >= daily.length - 1) continue;
+        const period = s.t < splitT ? 'train' : 'validate';
+        for (let mi = 0; mi < mults.length; mi++) {
+          put(mi, period, simTrail(daily, s.i, s.side, atr, mults[mi]) - cost);
+        }
+      }
+    }
+    lines.push(
+      '## Trail-multiplier robustness of the daily swing-55',
+      '',
+      'Pre-registered as a robustness report, never an adoption decision: no rule change can come from it. ' +
+      'The live swing exit trails at 3×ATR behind the best close; the same trades are re-run with only that multiplier moved. ' +
+      'Read-out rule, fixed in advance: if the 3× row and its neighbours (2.5×, 4×) perform broadly alike in the validate period, the exit choice is robust; ' +
+      'if 3× alone stands far above sharply worse neighbours, the validated edge leans on one tuned knob and is flagged fragile. The trade count is the same in every row — only exits differ.',
+      '',
+      '| Trail | Train (net) | Validate (net) | Note |',
+      '|---|---|---|---|',
+    );
+    for (let mi = 0; mi < mults.length; mi++) {
+      const tr = stats(pools.get(`${mi}|train`) || []);
+      const va = stats(pools.get(`${mi}|validate`) || []);
+      lines.push(`| ${mults[mi]}×ATR | ${fmtStats(tr)} | ${fmtStats(va)} | ${mults[mi] === 3 ? 'live rule' : ''} |`);
+    }
+    lines.push('');
+    console.log('trail-robustness study evaluated');
+  }
+
   // ---- Cost robustness of the funded daily swing-55 ----
   // Pre-registered as a FRAGILITY report, not an adoption decision: no
   // rule changes can come from it. Live spreads widen at news times, so
