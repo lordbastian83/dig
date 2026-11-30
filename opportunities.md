@@ -3,48 +3,51 @@
 ## ⭐ Best trade to execute: LONG LUV
 - **Setup:** Coiling under 20-day high, score 49; setup history 51% / +0.31R (n=128)
 - **Plan:** Buy Stop order, 5 shares at 47.67, good for 3 sessions (cancel if not filled); attach Stop-Loss 45.15 and Take-Profit 52.73.
-- **Money:** ≈ £182 position, £9.7 at risk, £19.3 if the target hits
+- **Money:** ≈ £182 position, £9.7 at risk, £19.4 if the target hits
 - **Why:** outperforming SPY by 13.4% over 20d; TradingView ideas 13 long / 3 short
 - **ORTEX:** — · **TradingView ideas:** 13 long / 3 short
-- **Social:** StockTwits 3 posts, too few votes · Reddit: not in the top 100 discussed
+- **Social:** StockTwits 4 posts, too few votes · Reddit: not in the top 100 discussed
 - **Latest headlines:**
+  - LUV Dec 2026 46.500 put (LUV261204P00046500) Stock Price, News, Quote & History (Yahoo! Finance Canada)
   - Southwest Airlines Co. $LUV Holdings Raised by Bleakley Financial Group LLC (defenseworld.net)
-  - Southwest Airlines is offering 55 days of buy-one-get-one flights. Here's how to get them (fastcompany.com)
-  - FLY ONE ROUNDTRIP WITH SOUTHWEST AIRLINES OVER THE HOLIDAYS AND EARN A PROMOTIONAL COMPANION PASS (prnewswire.com)
-- **Runners-up:** ▲ AAPL (Coiling under 20-day high, score 33)
+  - (LUV) and the Role of Price-Sensitive Allocations (Stock Traders Daily)
+  - LUV Dec 2026 55.000 call (LUV261211C00055000) Interactive Stock Chart - Yahoo Finance (Yahoo! Finance Canada)
+  - LUV Dec 2026 48.000 call (LUV261224C00048000) stock historical prices and data (Yahoo Finance Singapore)
+  - Southwest Airlines Company Stock Price Forecast. Should You Buy LUV? (StockInvest.us)
+- **Runners-up:** ▲ AAPL (Coiling under 20-day high, score 34)
 
-Universe 167 symbols (core + today's movers + upcoming large-cap earnings). Market regime: **risk-off** (SPY not above its 200-day with 20 > 50 EMA). Sizing: £1000 account, 1% risk (£10) per trade, GBPUSD 1.3080, no leverage.
+Universe 167 symbols (core + today's movers + upcoming large-cap earnings). Market regime: **risk-off** (SPY not above its 200-day with 20 > 50 EMA). Sizing: £1000 account, 1% risk (£10) per trade, GBPUSD 1.3062, no leverage.
 ORTEX short data + stock/short scores on 5 symbols (~23 credits).
 
 ## Macro
 - **S&P 500 (SPY)** 728.32 (+1.62%), trend mixed, RSI 45, 20d -5.3%
 - **Nasdaq 100 (QQQ)** 650.99 (+2.69%), trend mixed, RSI 44, 20d -9.0%
-- **FTSE 100** 10698.81 (+0.84%), trend up, RSI 52, 20d -0.3%
-- **Euro Stoxx 50** 6089.20 (+1.24%), trend mixed, RSI 47, 20d -0.7%
-- **Brent** 92.04 (+1.32%), trend mixed, RSI 42, 20d -12.2%
+- **FTSE 100** 10739.51 (+0.38%), trend up, RSI 54, 20d -0.2%
+- **Euro Stoxx 50** 6120.60 (+0.52%), trend mixed, RSI 48, 20d -0.9%
+- **Brent** 91.61 (+0.85%), trend mixed, RSI 41, 20d -12.6%
 - **WTI proxy (USO)** 137.77 (-1.52%), trend mixed, RSI 41, 20d -18.1%
-- **Gold** 3686.30 (+0.49%), trend down, RSI 40, 20d -7.1%
+- **Gold** 3679.40 (+0.30%), trend down, RSI 40, 20d -7.3%
 - **20y Treasuries (TLT)** 81.27 (-1.18%), trend mixed, RSI 54, 20d -0.3%
 
 **High-impact US data, next 7 days**
 - 2026-12-01 15:00:00 ISM Manufacturing PMI (Nov) (est 55, prev 55.5)
 - 2026-12-01 15:00:00 JOLTs Job Openings (Oct) (est 7.46, prev 7.523)
 - 2026-12-02 13:15:00 ADP Employment Change (Nov) (est 80, prev 86)
-- 2026-12-03 13:30:00 Initial Jobless Claims (Nov/28) (est 195, prev 189)
 - 2026-12-03 13:30:00 Jobless Claims 4-Week Average (Nov/28) (est 197, prev 196)
+- 2026-12-03 13:30:00 Initial Jobless Claims (Nov/28) (est 195, prev 189)
 - 2026-12-03 13:30:00 Continuing Jobless Claims (Nov/21) (est 1705, prev 1697)
-- 2026-12-03 15:00:00 ISM Services PMI (Nov) (est 54.5, prev 54.5)
-- 2026-12-04 13:30:00 U-6 Unemployment Rate (Nov) (est 7.9, prev 7.9)
-- 2026-12-04 13:30:00 Unemployment Rate (Nov) (est 4.1, prev 4.1)
+- 2026-12-03 15:00:00 ISM Services PMI (Nov) (est 54.6, prev 54.5)
 - 2026-12-04 13:30:00 Non Farm Payrolls (Nov) (est 90, prev 165)
+- 2026-12-04 13:30:00 Unemployment Rate (Nov) (est 4.1, prev 4.1)
 - 2026-12-04 13:30:00 Nonfarm Payrolls Private (Nov) (est 85, prev 159)
+- 2026-12-04 13:30:00 U-6 Unemployment Rate (Nov) (est 7.9, prev 7.9)
 - 2026-12-04 15:00:00 Michigan Consumer Sentiment (Dec) (est 52.6, prev 51.5)
 
 ## Actionable longs (setup expectancy >= +0.05R over 100+ trades)
 | # | Symbol | Setup | Score | Close | Entry | Stop | Target | Shares | Cost £ | Risk £ | Setup history (win / exp) | ORTEX (SI 3w Δ, borrow, scores) | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | **LUV** | Coiling under 20-day high (stop order) | 49 | 47.21 | 47.67 | 45.15 | 52.73 | 5 | 182 | 9.7 | 51% / +0.31R (n=128) | — | outperforming SPY by 13.4% over 20d; TradingView ideas 13 long / 3 short |
-| 2 | **AAPL** | Coiling under 20-day high (stop order) | 33 | 358.54 | 361.24 | 348.89 | 385.94 | 1 | 276 | 9.4 | 51% / +0.31R (n=128) | — | outperforming SPY by 8.1% over 20d; StockTwits 22% bullish of 9 votes; Reddit #19 most-discussed (11 mentions, 1.2x yesterday); news positive (+1); TradingView ideas 5 long / 10 short |
+| 2 | **AAPL** | Coiling under 20-day high (stop order) | 34 | 358.54 | 361.24 | 348.89 | 385.94 | 1 | 277 | 9.5 | 51% / +0.31R (n=128) | — | outperforming SPY by 8.1% over 20d; StockTwits 42% bullish of 12 votes; Reddit #15 most-discussed (13 mentions, 1.6x yesterday); TradingView ideas 7 long / 6 short |
 
 ## Actionable shorts (setup expectancy >= +0.05R over 100+ trades)
 _None today — short setups have not shown an edge on this universe in the current regime._
@@ -82,8 +85,8 @@ _None today — short setups have not shown an edge on this universe in the curr
 - 2026-12-02 **SUNC** (EPS est 3.05)
 - 2026-12-02 **AIAGY** — 61.71, trend down (EPS est 1.54)
 - 2026-12-02 **IDEXY** — 16.06, trend up (EPS est 0.1906)
-- 2026-12-03 **ULTA** — 642.50, trend up (EPS est 5.67)
-- 2026-12-03 **CM** — 104.04, trend mixed (EPS est 1.8)
+- 2026-12-03 **ULTA** — 642.50, trend up (EPS est 5.65)
+- 2026-12-03 **CM** — 104.04, trend mixed (EPS est 1.77)
 - 2026-12-03 **DG** — 138.84, trend up (EPS est 1.41)
 - 2026-12-03 **HRL** — 22.72, trend mixed (EPS est 0.3722)
 - 2026-12-03 **KR** — 69.36, trend up (EPS est 1.16)
