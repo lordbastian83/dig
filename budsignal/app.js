@@ -2478,8 +2478,13 @@
         const lret = (live.equity / start - 1) * 100;
         liveNote.hidden = false;
         liveNote.innerHTML = `As it fired — the same account over only the ${live.trades.length} trades recorded live, none backfilled: <span class="${lret >= 0 ? 'move-pos' : 'move-neg'}">£${fmtUsd(live.equity)} (${fmtPct(lret)})</span> · max drawdown −${live.maxDD.toFixed(1)}%. The tiles above pool backfilled history replayed on first run.`;
+        // the header quotes the pooled figure page-wide; its hover carries
+        // the as-it-fired counterpart so the most prominent number on the
+        // page is never the only one a reader sees (2026-11-30)
+        if (tp) tp.title = `Pools ${closed.length} closed ledger trades, most backfilled from history on first run. As it fired (${live.trades.length} live trades only): £${fmtUsd(live.equity)} (${fmtPct(lret)})`;
       } else {
         liveNote.hidden = true;
+        if (tp) tp.removeAttribute('title');
       }
     }
   }
