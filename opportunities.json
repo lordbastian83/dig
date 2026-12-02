@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T07:06:20.061Z",
+  "generated_at": "2026-12-02T12:59:40.764Z",
   "regime": "risk-off",
   "account_gbp": 1000,
   "risk_pct": 1,
-  "gbpusd": 1.30146,
+  "gbpusd": 1.30248,
   "best": {
     "key": "near_breakout_long",
     "side": "long",
@@ -14,10 +14,10 @@
     "risk": 4.1933986377529635,
     "hi20": 111.5,
     "lo20": 102.29,
-    "volRatio": 1.006895712686808,
+    "volRatio": 1.0070721276055223,
     "symbol": "SBUX",
     "label": "Coiling under 20-day high",
-    "score": 41.600587978137504,
+    "score": 41.60058797813751,
     "why": [
       "Coiling under 20-day high",
       "outperforming SPY by 6.6% over 20d",
@@ -26,7 +26,7 @@
     "stat": {
       "n": 129,
       "winRate": 48.837209302325576,
-      "expR": 0.25256354372514683,
+      "expR": 0.2525635437251469,
       "scope": "risk-off"
     },
     "daysToEarn": null,
@@ -38,8 +38,8 @@
       "shortScoreError": "HTTP 403"
     },
     "shares": 3,
-    "costGBP": 257.341247417343,
-    "riskGBP": 9.666217873203088,
+    "costGBP": 257.1397179716965,
+    "riskGBP": 9.65864805084062,
     "edge": true,
     "news": {
       "items": [
@@ -83,7 +83,7 @@
     "social": {
       "bullish": 2,
       "bearish": 0,
-      "posts": 16,
+      "posts": 15,
       "redditMentions": 0,
       "fmp": null,
       "errors": [],
@@ -98,7 +98,7 @@
     "close": 109.47,
     "plan": "Buy Stop order, 3 shares at 111.64, good for 3 sessions (cancel if not filled); attach Stop-Loss 107.45 and Take-Profit 120.03."
   },
-  "universe_size": 166,
+  "universe_size": 165,
   "ortex_symbols": 5,
   "watch": [
     {
@@ -111,10 +111,10 @@
       "risk": 4.633894793338925,
       "hi20": 128.72,
       "lo20": 111.77,
-      "volRatio": 1.3683466210956714,
+      "volRatio": 1.3702742203426737,
       "symbol": "DIS",
       "label": "20-day breakout",
-      "score": 51.042268138279645,
+      "score": 51.04226813827965,
       "why": [
         "20-day breakout",
         "outperforming SPY by 17.5% over 20d"
@@ -122,7 +122,7 @@
       "stat": {
         "n": 73,
         "winRate": 49.31506849315068,
-        "expR": 0.17605670345699115,
+        "expR": 0.17605670345699123,
         "scope": "risk-off"
       },
       "daysToEarn": null,
@@ -134,8 +134,8 @@
         "shortScoreError": "HTTP 403"
       },
       "shares": 2,
-      "costGBP": 201.28163754552577,
-      "riskGBP": 7.121071401870092,
+      "costGBP": 201.124009581721,
+      "riskGBP": 7.1154947382515275,
       "edge": false,
       "close": 130.98
     },
@@ -152,20 +152,20 @@
       "volRatio": 1.1064712827843597,
       "symbol": "DAL",
       "label": "Pullback in uptrend",
-      "score": 0.9190249834300381,
+      "score": 1.0747313860679917,
       "why": [
         "Pullback in uptrend"
       ],
       "stat": {
-        "n": 147,
-        "winRate": 22.448979591836736,
-        "expR": -0.43167163037146083,
+        "n": 146,
+        "winRate": 22.602739726027394,
+        "expR": -0.427778970305512,
         "scope": "risk-off"
       },
       "daysToEarn": null,
       "shares": 2,
-      "costGBP": 128.56330462338275,
-      "riskGBP": 6.915220318782108,
+      "costGBP": 128.46262394443502,
+      "riskGBP": 6.909804861558075,
       "edge": false,
       "close": 83.23
     },
@@ -173,29 +173,29 @@
       "key": "pullback_long",
       "side": "long",
       "entryType": "stop",
-      "trigger": 292.2817014519045,
-      "stop": 281.49659255906556,
-      "target": 313.85191923758236,
-      "risk": 10.785108892838934,
+      "trigger": 292.28380445190453,
+      "stop": 281.4984705590656,
+      "target": 313.8544722375824,
+      "risk": 10.785333892838935,
       "hi20": 302.98,
       "lo20": 279.88,
-      "volRatio": 1.1424706765167163,
+      "volRatio": 1.1433443718405645,
       "symbol": "ABBV",
       "label": "Pullback in uptrend",
-      "score": 0.6940315584734869,
+      "score": 0.8497379611114404,
       "why": [
         "Pullback in uptrend"
       ],
       "stat": {
-        "n": 147,
-        "winRate": 22.448979591836736,
-        "expR": -0.43167163037146083,
+        "n": 146,
+        "winRate": 22.602739726027394,
+        "expR": -0.427778970305512,
         "scope": "risk-off"
       },
       "daysToEarn": null,
       "shares": 1,
-      "costGBP": 224.5798575844855,
-      "riskGBP": 8.286930749188553,
+      "costGBP": 224.40559889741456,
+      "riskGBP": 8.280613823505108,
       "edge": false,
       "close": 284.83
     },
@@ -203,31 +203,31 @@
       "key": "pullback_long",
       "side": "long",
       "entryType": "stop",
-      "trigger": 26.45062475355405,
-      "stop": 24.903768237000342,
-      "target": 29.544337786661462,
-      "risk": 1.5468565165537065,
+      "trigger": 26.420346182125478,
+      "stop": 24.89438252271463,
+      "target": 29.472273500947175,
+      "risk": 1.5259636594108485,
       "hi20": 27.74,
       "lo20": 23.83,
-      "volRatio": 0.9579225714666028,
+      "volRatio": 0.9603965494412802,
       "symbol": "GME",
       "label": "Pullback in uptrend",
-      "score": 0.00733338729994415,
+      "score": 0.1929762156150332,
       "why": [
         "Pullback in uptrend",
         "outperforming SPY by 7.6% over 20d",
         "earnings 2026-12-08 (binary risk)"
       ],
       "stat": {
-        "n": 147,
-        "winRate": 22.448979591836736,
-        "expR": -0.43167163037146083,
+        "n": 146,
+        "winRate": 22.602739726027394,
+        "expR": -0.427778970305512,
         "scope": "risk-off"
       },
       "daysToEarn": 7,
       "shares": 8,
-      "costGBP": 162.59047379745238,
-      "riskGBP": 9.508438317297228,
+      "costGBP": 162.2771708256586,
+      "riskGBP": 9.372665434622249,
       "edge": false,
       "close": 25.61
     },
@@ -235,60 +235,60 @@
       "key": "pullback_long",
       "side": "long",
       "entryType": "stop",
-      "trigger": 139.6328112860514,
-      "stop": 133.04696483219504,
-      "target": 152.80450419376413,
-      "risk": 6.585846453856362,
+      "trigger": 139.73796842890857,
+      "stop": 133.1403362607665,
+      "target": 152.9332327651927,
+      "risk": 6.59763216814207,
       "hi20": 144.61,
       "lo20": 129.95,
-      "volRatio": 1.2312015917147596,
+      "volRatio": 1.2327950106657715,
       "symbol": "DG",
       "label": "Pullback in uptrend",
-      "score": -0.5265296067222778,
+      "score": -0.35569955684163546,
       "why": [
         "Pullback in uptrend",
         "earnings 2026-12-03 (binary risk)"
       ],
       "stat": {
-        "n": 147,
-        "winRate": 22.448979591836736,
-        "expR": -0.43167163037146083,
+        "n": 146,
+        "winRate": 22.602739726027394,
+        "expR": -0.427778970305512,
         "scope": "risk-off"
       },
       "daysToEarn": 2,
       "shares": 1,
-      "costGBP": 107.28936063040847,
-      "riskGBP": 5.0603525685432995,
+      "costGBP": 107.28607612317161,
+      "riskGBP": 5.065438369988076,
       "edge": false,
-      "close": 134.415
+      "close": 134.43
     },
     {
       "key": "pullback_long",
       "side": "long",
       "entryType": "stop",
-      "trigger": 95.67646054805077,
-      "stop": 92.94191944424344,
-      "target": 101.14554275566543,
-      "risk": 2.734541103807331,
+      "trigger": 95.67646411947933,
+      "stop": 92.94165515852914,
+      "target": 101.14608204137971,
+      "risk": 2.7348089609501898,
       "hi20": 100.56,
       "lo20": 93,
-      "volRatio": 1.105599233441089,
+      "volRatio": 1.1109981128545723,
       "symbol": "KO",
       "label": "Pullback in uptrend",
-      "score": -0.7061808701157197,
+      "score": -0.5496981603736764,
       "why": [
         "Pullback in uptrend"
       ],
       "stat": {
-        "n": 147,
-        "winRate": 22.448979591836736,
-        "expR": -0.43167163037146083,
+        "n": 146,
+        "winRate": 22.602739726027394,
+        "expR": -0.427778970305512,
         "scope": "risk-off"
       },
       "daysToEarn": null,
       "shares": 4,
-      "costGBP": 294.05885866042985,
-      "riskGBP": 8.404533689263845,
+      "costGBP": 293.82858583465185,
+      "riskGBP": 8.398774525367575,
       "edge": false,
       "close": 93.98
     },
@@ -296,30 +296,30 @@
       "key": "pullback_long",
       "side": "long",
       "entryType": "stop",
-      "trigger": 67.48778784003784,
-      "stop": 64.65369983719978,
-      "target": 73.15596384571396,
-      "risk": 2.834088002838058,
+      "trigger": 67.50770212575213,
+      "stop": 64.68004269434265,
+      "target": 73.1630209885711,
+      "risk": 2.8276594314094865,
       "hi20": 71.82,
       "lo20": 66.15,
-      "volRatio": 1.1434817011367566,
+      "volRatio": 1.1435544424903847,
       "symbol": "KR",
       "label": "Pullback in uptrend",
-      "score": -2.628694353335778,
+      "score": -2.500752735643953,
       "why": [
         "Pullback in uptrend",
         "earnings 2026-12-03 (binary risk)"
       ],
       "stat": {
-        "n": 147,
-        "winRate": 22.448979591836736,
-        "expR": -0.43167163037146083,
+        "n": 146,
+        "winRate": 22.602739726027394,
+        "expR": -0.427778970305512,
         "scope": "risk-off"
       },
       "daysToEarn": 2,
       "shares": 4,
-      "costGBP": 207.42178119969216,
-      "riskGBP": 8.71048822964381,
+      "costGBP": 207.32050281233379,
+      "riskGBP": 8.6839243025904,
       "edge": false,
       "close": 66.31
     },
@@ -327,30 +327,30 @@
       "key": "pullback_long",
       "side": "long",
       "entryType": "stop",
-      "trigger": 150.43407265616543,
-      "stop": 143.37862344375839,
-      "target": 164.5449710809795,
-      "risk": 7.055449212407041,
+      "trigger": 150.33440122759401,
+      "stop": 143.25430915804412,
+      "target": 164.4945853666938,
+      "risk": 7.080092069549892,
       "hi20": 162.71,
       "lo20": 141.75,
-      "volRatio": 1.1973160986725644,
+      "volRatio": 1.1974077183729823,
       "symbol": "TOL",
       "label": "Pullback in uptrend",
-      "score": -9.403117030034505,
+      "score": -9.3208468704271,
       "why": [
         "Pullback in uptrend",
         "earnings 2026-12-07 (binary risk)"
       ],
       "stat": {
-        "n": 147,
-        "winRate": 22.448979591836736,
-        "expR": -0.43167163037146083,
+        "n": 146,
+        "winRate": 22.602739726027394,
+        "expR": -0.427778970305512,
         "scope": "risk-off"
       },
       "daysToEarn": 6,
       "shares": 1,
-      "costGBP": 115.58870242355925,
-      "riskGBP": 5.421180222524734,
+      "costGBP": 115.42165808887201,
+      "riskGBP": 5.435854730629178,
       "edge": false,
       "close": 147.41
     },
@@ -364,10 +364,10 @@
       "risk": 1.2691521146253457,
       "hi20": 23.83,
       "lo20": 19.16,
-      "volRatio": 1.4716071055173015,
+      "volRatio": 1.4736715617515592,
       "symbol": "CHWY",
       "label": "Sagging onto 20-day low",
-      "score": 39.932217720763525,
+      "score": 39.931186388393634,
       "why": [
         "Sagging onto 20-day low",
         "underperforming SPY by 11.1% over 20d"
@@ -375,7 +375,7 @@
       "stat": {
         "n": 157,
         "winRate": 34.394904458598724,
-        "expR": -0.10239471444336769,
+        "expR": -0.10242049775261497,
         "scope": "risk-off"
       },
       "daysToEarn": 8,
@@ -387,8 +387,8 @@
         "shortScoreError": "HTTP 403"
       },
       "shares": 10,
-      "costGBP": 146.89421825882076,
-      "riskGBP": 9.751756601242802,
+      "costGBP": 146.7791822485757,
+      "riskGBP": 9.74411979166932,
       "edge": false,
       "close": 19.42
     },
@@ -396,16 +396,16 @@
       "key": "near_breakdown_short",
       "side": "short",
       "entryType": "stop",
-      "trigger": 79.52240599380343,
-      "stop": 84.55022617970046,
-      "target": 69.46676562200938,
-      "risk": 5.027820185897028,
+      "trigger": 79.52237027951772,
+      "stop": 84.55126189398618,
+      "target": 69.46458705058079,
+      "risk": 5.0288916144684634,
       "hi20": 95.22,
       "lo20": 79.69,
-      "volRatio": 1.0418128877888595,
+      "volRatio": 1.0431994061908583,
       "symbol": "LEN",
       "label": "Sagging onto 20-day low",
-      "score": 37.74226523215716,
+      "score": 37.74353866488493,
       "why": [
         "Sagging onto 20-day low",
         "underperforming SPY by 10.1% over 20d"
@@ -413,13 +413,13 @@
       "stat": {
         "n": 157,
         "winRate": 34.394904458598724,
-        "expR": -0.10239471444336769,
+        "expR": -0.10242049775261497,
         "scope": "risk-off"
       },
       "daysToEarn": 14,
       "shares": 2,
-      "costGBP": 122.20491754460902,
-      "riskGBP": 7.726430602395813,
+      "costGBP": 122.10916141440592,
+      "riskGBP": 7.722025082102547,
       "edge": false,
       "close": 80.26
     },
@@ -433,10 +433,10 @@
       "risk": 12.561185343167864,
       "hi20": 256.8,
       "lo20": 216.95,
-      "volRatio": 0.8809856994059647,
+      "volRatio": 0.8814972329813252,
       "symbol": "ADBE",
       "label": "Sagging onto 20-day low",
-      "score": 34.20013503720125,
+      "score": 34.19910370483136,
       "why": [
         "Sagging onto 20-day low",
         "underperforming SPY by 9.5% over 20d"
@@ -444,13 +444,13 @@
       "stat": {
         "n": 157,
         "winRate": 34.394904458598724,
-        "expR": -0.10239471444336769,
+        "expR": -0.10242049775261497,
         "scope": "risk-off"
       },
       "daysToEarn": 8,
       "shares": 1,
-      "costGBP": 166.37568102123336,
-      "riskGBP": 9.651610762657219,
+      "costGBP": 166.2453886600135,
+      "riskGBP": 9.644052379436047,
       "edge": false,
       "close": 223.14
     },
@@ -458,23 +458,23 @@
       "key": "rally_short",
       "side": "short",
       "entryType": "stop",
-      "trigger": 248.10262904268788,
-      "stop": 269.6554508410958,
-      "target": 204.99698544587207,
-      "risk": 21.552821798407905,
+      "trigger": 248.18250047125932,
+      "stop": 269.7449651268101,
+      "target": 205.05757116015778,
+      "risk": 21.56246465555077,
       "hi20": 278.27,
       "lo20": 213.22,
-      "volRatio": 0.989878572024761,
+      "volRatio": 0.9901296055835949,
       "symbol": "JBL",
       "label": "Bear-market rally into resistance",
-      "score": 31.97374144947905,
+      "score": 31.968789882327926,
       "why": [
         "Bear-market rally into resistance"
       ],
       "stat": {
         "n": 213,
         "winRate": 30.985915492957744,
-        "expR": -0.2181018110728242,
+        "expR": -0.21810181107282425,
         "scope": "risk-off"
       },
       "daysToEarn": 15,
@@ -488,13 +488,13 @@
       "key": "rally_short",
       "side": "short",
       "entryType": "stop",
-      "trigger": 168.93758414684694,
-      "stop": 176.9937731333243,
-      "target": 152.8252061738922,
-      "risk": 8.056188986477366,
+      "trigger": 168.99274843256126,
+      "stop": 177.0366159904672,
+      "target": 152.90501331674938,
+      "risk": 8.04386755790594,
       "hi20": 179.19,
       "lo20": 155.56,
-      "volRatio": 0.8096978192679796,
+      "volRatio": 0.8114590151726392,
       "symbol": "BA",
       "label": "Bear-market rally into resistance",
       "score": 31.238209450567496,
@@ -504,13 +504,13 @@
       "stat": {
         "n": 213,
         "winRate": 30.985915492957744,
-        "expR": -0.2181018110728242,
+        "expR": -0.21810181107282425,
         "scope": "risk-off"
       },
       "daysToEarn": null,
       "shares": 1,
-      "costGBP": 129.80620545145217,
-      "riskGBP": 6.190116474173133,
+      "costGBP": 129.74690469915947,
+      "riskGBP": 6.175808886052715,
       "edge": false,
       "close": 173.57
     },
@@ -518,29 +518,29 @@
       "key": "rally_short",
       "side": "short",
       "entryType": "stop",
-      "trigger": 12.116987358463222,
-      "stop": 13.092935473721587,
-      "target": 10.165091127946491,
-      "risk": 0.9759481152583653,
+      "trigger": 12.157037358463223,
+      "stop": 13.129235473721588,
+      "target": 10.212641127946492,
+      "risk": 0.9721981152583652,
       "hi20": 14.31,
       "lo20": 10.28,
-      "volRatio": 0.8035916692451341,
+      "volRatio": 0.8041848986680585,
       "symbol": "RIVN",
       "label": "Bear-market rally into resistance",
-      "score": 29.988537172516295,
+      "score": 29.982006994388584,
       "why": [
         "Bear-market rally into resistance"
       ],
       "stat": {
         "n": 213,
         "winRate": 30.985915492957744,
-        "expR": -0.2181018110728242,
+        "expR": -0.21810181107282425,
         "scope": "risk-off"
       },
       "daysToEarn": null,
       "shares": 13,
-      "costGBP": 121.03394315616451,
-      "riskGBP": 9.748532800361708,
+      "costGBP": 121.33889630552629,
+      "riskGBP": 9.703469917663801,
       "edge": false,
       "close": 12.46
     },
@@ -548,43 +548,43 @@
       "key": "rally_short",
       "side": "short",
       "entryType": "stop",
-      "trigger": 118.64548712675222,
-      "stop": 123.85895262033591,
-      "target": 108.21855613958482,
-      "risk": 5.213465493583698,
+      "trigger": 118.65047998389507,
+      "stop": 123.86448119176448,
+      "target": 108.22247756815624,
+      "risk": 5.214001207869416,
       "hi20": 127.6,
       "lo20": 109.99,
-      "volRatio": 1.123647098066512,
+      "volRatio": 1.1336557837269388,
       "symbol": "C",
       "label": "Bear-market rally into resistance",
-      "score": 27.907402176860316,
+      "score": 27.954935411801166,
       "why": [
         "Bear-market rally into resistance"
       ],
       "stat": {
         "n": 213,
         "winRate": 30.985915492957744,
-        "expR": -0.2181018110728242,
+        "expR": -0.21810181107282425,
         "scope": "risk-off"
       },
       "daysToEarn": null,
       "shares": 2,
-      "costGBP": 182.32675168926008,
-      "riskGBP": 8.01171836796167,
+      "costGBP": 182.19163439576047,
+      "riskGBP": 8.0062668261615,
       "edge": false,
-      "close": 119.13
+      "close": 119.09
     },
     {
       "key": "rally_short",
       "side": "short",
       "entryType": "stop",
-      "trigger": 32.69876450954429,
-      "stop": 34.29142629372265,
-      "target": 29.513440941187568,
+      "trigger": 32.68876450954429,
+      "stop": 34.28142629372265,
+      "target": 29.50344094118757,
       "risk": 1.592661784178361,
       "hi20": 35.9,
       "lo20": 30.2,
-      "volRatio": 1.0174395413735304,
+      "volRatio": 1.0179780814304251,
       "symbol": "HAL",
       "label": "Bear-market rally into resistance",
       "score": 27.858068376197288,
@@ -594,13 +594,13 @@
       "stat": {
         "n": 213,
         "winRate": 30.985915492957744,
-        "expR": -0.2181018110728242,
+        "expR": -0.21810181107282425,
         "scope": "risk-off"
       },
       "daysToEarn": null,
       "shares": 8,
-      "costGBP": 200.99743063663448,
-      "riskGBP": 9.790000671113125,
+      "costGBP": 200.77860395273197,
+      "riskGBP": 9.782333911788962,
       "edge": false,
       "close": 32.96
     },
@@ -614,10 +614,10 @@
       "risk": 0.5295066293470843,
       "hi20": 12.86,
       "lo20": 11.05,
-      "volRatio": 1.5204560372879619,
+      "volRatio": 1.526061164928951,
       "symbol": "F",
       "label": "Bear-market rally into resistance",
-      "score": 26.572050506426436,
+      "score": 26.51252669690261,
       "why": [
         "Bear-market rally into resistance",
         "volume 1.5x average"
@@ -625,15 +625,15 @@
       "stat": {
         "n": 213,
         "winRate": 30.985915492957744,
-        "expR": -0.2181018110728242,
+        "expR": -0.21810181107282425,
         "scope": "risk-off"
       },
       "daysToEarn": null,
       "shares": 24,
-      "costGBP": 221.34415032241398,
-      "riskGBP": 9.764540673036453,
+      "costGBP": 221.1708109749162,
+      "riskGBP": 9.756893851982388,
       "edge": false,
-      "close": 12.315
+      "close": 12.32
     },
     {
       "key": "rally_short",
@@ -645,7 +645,7 @@
       "risk": 28.66023909523551,
       "hi20": 476.01,
       "lo20": 388.69,
-      "volRatio": 1.1978070098213138,
+      "volRatio": 1.1979276084827168,
       "symbol": "SNPS",
       "label": "Bear-market rally into resistance",
       "score": 19.375331345651738,
@@ -656,7 +656,7 @@
       "stat": {
         "n": 213,
         "winRate": 30.985915492957744,
-        "expR": -0.2181018110728242,
+        "expR": -0.21810181107282425,
         "scope": "risk-off"
       },
       "daysToEarn": 7,
@@ -678,10 +678,10 @@
       "risk": 4.1933986377529635,
       "hi20": 111.5,
       "lo20": 102.29,
-      "volRatio": 1.006895712686808,
+      "volRatio": 1.0070721276055223,
       "symbol": "SBUX",
       "label": "Coiling under 20-day high",
-      "score": 41.600587978137504,
+      "score": 41.60058797813751,
       "why": [
         "Coiling under 20-day high",
         "outperforming SPY by 6.6% over 20d",
@@ -690,7 +690,7 @@
       "stat": {
         "n": 129,
         "winRate": 48.837209302325576,
-        "expR": 0.25256354372514683,
+        "expR": 0.2525635437251469,
         "scope": "risk-off"
       },
       "daysToEarn": null,
@@ -702,8 +702,8 @@
         "shortScoreError": "HTTP 403"
       },
       "shares": 3,
-      "costGBP": 257.341247417343,
-      "riskGBP": 9.666217873203088,
+      "costGBP": 257.1397179716965,
+      "riskGBP": 9.65864805084062,
       "edge": true,
       "news": {
         "items": [
@@ -747,7 +747,7 @@
       "social": {
         "bullish": 2,
         "bearish": 0,
-        "posts": 16,
+        "posts": 15,
         "redditMentions": 0,
         "fmp": null,
         "errors": [],
@@ -769,26 +769,26 @@
       "key": "near_breakout_long",
       "side": "long",
       "entryType": "stop",
-      "trigger": 412.9668692667892,
-      "stop": 379.4607912631129,
-      "target": 479.9790252741418,
-      "risk": 33.50607800367629,
+      "trigger": 412.9668514096464,
+      "stop": 379.4613091202558,
+      "target": 479.97793598842753,
+      "risk": 33.505542289390576,
       "hi20": 411.85,
       "lo20": 301.28,
-      "volRatio": 0.929802615059117,
+      "volRatio": 0.9304992112531884,
       "symbol": "PANW",
       "label": "Coiling under 20-day high",
-      "score": 38.214406208143444,
+      "score": 36.97722672096396,
       "why": [
         "Coiling under 20-day high",
         "outperforming SPY by 14.8% over 20d",
-        "StockTwits 47% bullish of 15 votes",
-        "TradingView ideas 10 long / 5 short"
+        "StockTwits 38% bullish of 13 votes",
+        "TradingView ideas 10 long / 6 short"
       ],
       "stat": {
         "n": 129,
         "winRate": 48.837209302325576,
-        "expR": 0.25256354372514683,
+        "expR": 0.2525635437251469,
         "scope": "risk-off"
       },
       "daysToEarn": null,
@@ -799,108 +799,68 @@
       "news": {
         "items": [
           {
-            "title": "Michael Burry Says ‘I Will Short PANW Today’ After Waiting For Better Entry — Insiders Line Up Over $19M In Share Sales",
-            "date": "Wed, 02 Dec 2026 06:22:00 GMT",
-            "source": "TradingView"
-          },
-          {
-            "title": "Palo Alto Networks, Inc. (PANW) Stock Forecasts",
-            "date": "Wed, 02 Dec 2026 04:25:04 GMT",
-            "source": "Yahoo Finance"
-          },
-          {
-            "title": "Palo Alto Networks (PANW) officer Joshua Paul proposes selling 900 shares valued at about $364K.",
-            "date": "Tue, 01 Dec 2026 21:33:08 GMT",
-            "source": "Stock Titan"
-          },
-          {
-            "title": "Palo Alto Networks (PANW): Director James Goetz proposes to sell 47,500 PANW shares",
-            "date": "Tue, 01 Dec 2026 21:26:45 GMT",
-            "source": "Quantisnow"
-          },
-          {
-            "title": "After grossing $19.3M in a stock sale, a Palo Alto Networks (PANW) director proposes another.",
-            "date": "Tue, 01 Dec 2026 21:21:31 GMT",
-            "source": "Stock Titan"
-          },
-          {
-            "title": "The One Thing To Settle Before Buying PANW Stock",
-            "date": "Tue, 01 Dec 2026 15:42:18 GMT",
-            "source": "Trefis"
-          },
-          {
-            "title": "Palo Alto Networks Falls 3% as Michael Burry Plans to Bet Against It; Zscaler Declines 3%, Fortinet Slips",
-            "date": "Tue, 01 Dec 2026 14:12:00 GMT",
-            "source": "24/7 Wall St."
-          },
-          {
             "title": "Palo Alto Networks and CrowdStrike Fall 3% as Michael Burry Plans to Bet Against Them; Zscaler Also Declines 3%",
             "date": "2026-12-01 09:12:37",
             "source": "247wallst.com"
           },
           {
-            "title": "Why Did Palo Alto Stock Jump 10% On Monday?",
-            "date": "Tue, 01 Dec 2026 08:23:20 GMT",
-            "source": "Trefis"
+            "title": "Stock Market Today, Nov. 30: AI Stocks Rebound, but S&P 500 and Nasdaq Post Worst November Since 2008",
+            "date": "2026-11-30 16:38:05",
+            "source": "fool.com"
           },
           {
-            "title": "Palo Alto Networks Rebounds Above $400 as Investors Look Past Lawsuit while PANW Stock Targets the Highs",
-            "date": "Tue, 01 Dec 2026 04:01:37 GMT",
-            "source": "FXLeaders"
+            "title": "Head to Head Analysis: Brand Engagement Network (NASDAQ:BNAI) and Palo Alto Networks (NASDAQ:PANW)",
+            "date": "2026-11-30 02:14:48",
+            "source": "defenseworld.net"
           },
           {
-            "title": "ANT, BE, GOOG, SMMT, PANW: 5 Trending Stocks Today - Anthropic (NASDAQ:ANT)",
-            "date": "Tue, 01 Dec 2026 01:13:32 GMT",
-            "source": "Benzinga"
-          },
-          {
-            "title": "Why Did Palo Alto Networks (NASDAQ:PANW) Stock Surge 10% as Cybersecurity Stocks Rally?",
-            "date": "Mon, 30 Nov 2026 22:08:24 GMT",
-            "source": "Stocks Down Under"
+            "title": "Should You Buy SentinelOne Stock Before Dec. 3? Palo Alto Networks Just Gave You a Big Hint.",
+            "date": "2026-11-29 07:05:02",
+            "source": "fool.com"
           }
         ],
         "sentiment": 0
       },
       "tv": {
         "long": 10,
-        "short": 5
+        "short": 6
       },
       "social": {
-        "bullish": 7,
+        "bullish": 5,
         "bearish": 8,
         "posts": 30,
         "redditMentions": 0,
         "fmp": null,
         "errors": [],
         "sample": [
-          "Bullish: https://stocktwits.com/news-articles/markets/equity/michael-burry-short-panw-today-waiting",
-          "Bearish: $PANW what a pump.",
-          "Bullish: $PANW why are AI securities so bulled up on cyber security attacks. Shouldn’t they be prev"
+          "Bearish: $CRWD I expect CRWD to suffer the same fate as $CRWV and $NBIS (although they belong to di",
+          "Bearish: $PANW congrats to all shorts above 400! We’re geniuses",
+          "Bearish: $PANW Today is the day. The greedy for this stock at the maximum. The most expensive PE in"
         ],
         "redditRank": null,
         "redditMentions24hAgo": null,
-        "bullPct": 46.666666666666664
+        "bullPct": 38.46153846153847
       },
       "close": 397.57,
       "rsi": 62.76454239289145,
       "rs20": 14.771079281208333,
-      "atrPct": 5.6184785913887305,
+      "atrPct": 5.618388759948445,
       "earnings": null
     },
     {
       "key": "near_breakout_long",
       "side": "long",
       "entryType": "stop",
-      "trigger": 344.1046861074099,
-      "stop": 328.66410288511196,
-      "target": 374.98585255200584,
-      "risk": 15.44058322229796,
+      "trigger": 344.1036325359813,
+      "stop": 328.69465645654054,
+      "target": 374.9215846948629,
+      "risk": 15.408976079440777,
       "hi20": 343.59,
       "lo20": 306.02,
-      "volRatio": 0.7338557254355242,
+      "volRatio": 0.7397737297317676,
       "symbol": "GE",
       "label": "Coiling under 20-day high",
-      "score": 33.637015125818024,
+      "score": 33.61500226097645,
       "why": [
         "Coiling under 20-day high",
         "outperforming SPY by 8.5% over 20d",
@@ -910,7 +870,7 @@
       "stat": {
         "n": 129,
         "winRate": 48.837209302325576,
-        "expR": 0.25256354372514683,
+        "expR": 0.2525635437251469,
         "scope": "risk-off"
       },
       "daysToEarn": null,
@@ -921,64 +881,19 @@
       "news": {
         "items": [
           {
-            "title": "GE HealthCare (GEHC) Stock Fair Value Edges Higher After Analyst Target Increases",
-            "date": "Wed, 02 Dec 2026 05:15:00 GMT",
-            "source": "Yahoo Finance"
-          },
-          {
-            "title": "Nifty bias bullish above 25,600; Vinay Rajani picks BHEL, GE Vernova",
-            "date": "Wed, 02 Dec 2026 02:18:42 GMT",
-            "source": "Business Standard"
-          },
-          {
-            "title": "GE Vernova (NYSE: GEV) Leads Zacks Four-Stock Spotlight As Tesla (NASDAQ: TSLA), Vertex (NASDAQ: VRTX) And United Bancorp (NASDAQ: UBCP) Draw Analyst Scrutiny",
-            "date": "Tue, 01 Dec 2026 23:17:00 GMT",
-            "source": "Foreign Policy Journal"
-          },
-          {
-            "title": "GE Aerospace stock underperforms Tuesday when compared to competitors despite daily gains",
-            "date": "Tue, 01 Dec 2026 21:32:00 GMT",
-            "source": "MarketWatch"
-          },
-          {
-            "title": "If You Invested $1000 In GE Aerospace Stock 5 Years Ago, You Would Have This Much Today",
-            "date": "Tue, 01 Dec 2026 21:30:25 GMT",
-            "source": "Benzinga"
-          },
-          {
-            "title": "Ge Vernova Inc Stock (GEV) Moved Up by 3.46% on Dec 1: What Investors Need To Know",
-            "date": "Tue, 01 Dec 2026 20:15:31 GMT",
-            "source": "TradingKey"
-          },
-          {
-            "title": "BTIG reiterates GE HealthCare stock Buy rating after RSNA presentation",
-            "date": "Tue, 01 Dec 2026 18:33:40 GMT",
-            "source": "Investing.com"
-          },
-          {
-            "title": "What Just Happened To GE Vernova Stock?",
-            "date": "Tue, 01 Dec 2026 17:59:40 GMT",
-            "source": "Trefis"
-          },
-          {
             "title": "GE Gains From Solid Traction in Commercial Engines Unit: Will It Last?",
             "date": "2026-12-01 09:46:12",
             "source": "zacks.com"
           },
           {
-            "title": "GE Aerospace (NYSE:GE) Stock Crosses Above 200-Day Moving Average - Should You Sell?",
-            "date": "Tue, 01 Dec 2026 07:37:32 GMT",
-            "source": "MarketBeat"
-          },
-          {
-            "title": "Michael Burry is now shorting market's 'big, safe stocks' (GE:NYSE)",
-            "date": "Tue, 01 Dec 2026 06:33:03 GMT",
-            "source": "Seeking Alpha"
-          },
-          {
             "title": "15,982 GE Aerospace $GE Shares Bought by Allworth Financial LP",
             "date": "2026-12-01 03:48:51",
             "source": "defenseworld.net"
+          },
+          {
+            "title": "Benzinga's 'Stock Whisper' Index: Five Stocks Investors Secretly Monitor But Don't Talk About Yet",
+            "date": "2026-11-28 14:49:02",
+            "source": "benzinga.com"
           }
         ],
         "sentiment": 0
@@ -1006,56 +921,81 @@
       "close": 337.01,
       "rsi": 59.46498406407509,
       "rs20": 8.458176627894254,
-      "atrPct": 3.054426322126533,
+      "atrPct": 3.0481738582318636,
       "earnings": null
     }
   ],
   "shorts": [],
   "setup_stats": {
     "pullback_long|all": {
-      "n": 1433,
-      "wins": 527,
-      "sumR": 19.385226459764816
+      "n": 1430,
+      "wins": 526,
+      "sumR": 18.086886607921052
     },
     "pullback_long|risk-on": {
-      "n": 1286,
-      "wins": 494,
-      "sumR": 82.84095612436947
+      "n": 1284,
+      "wins": 493,
+      "sumR": 80.54261627252568
     },
     "near_breakout_long|all": {
-      "n": 1377,
+      "n": 1376,
       "wins": 513,
-      "sumR": 5552.897483902247
+      "sumR": 5553.897483902245
     },
     "near_breakout_long|risk-on": {
-      "n": 1248,
+      "n": 1247,
       "wins": 450,
-      "sumR": 5520.316786761703
+      "sumR": 5521.316786761702
     },
     "breakout_long|all": {
-      "n": 1032,
-      "wins": 413,
-      "sumR": 7.45650168143427
+      "n": 1025,
+      "wins": 412,
+      "sumR": 26.314781009560356
     },
     "breakout_long|risk-on": {
-      "n": 959,
-      "wins": 377,
-      "sumR": -5.395637670926114
+      "n": 952,
+      "wins": 376,
+      "sumR": 13.462641657199994
+    },
+    "oversold_long|all": {
+      "n": 68,
+      "wins": 18,
+      "sumR": 37.361048442931214
+    },
+    "oversold_long|risk-on": {
+      "n": 51,
+      "wins": 13,
+      "sumR": -4.253950935123286
+    },
+    "pullback_long|risk-off": {
+      "n": 146,
+      "wins": 33,
+      "sumR": -62.455729664604746
     },
     "rally_short|all": {
       "n": 895,
       "wins": 278,
-      "sumR": -190.45632185343422
+      "sumR": -190.45632185343413
     },
     "rally_short|risk-off": {
       "n": 213,
       "wins": 66,
-      "sumR": -46.45568575851156
+      "sumR": -46.455685758511564
+    },
+    "rally_short|risk-on": {
+      "n": 682,
+      "wins": 212,
+      "sumR": -144.00063609492258
+    },
+    "near_breakout_long|risk-off": {
+      "n": 129,
+      "wins": 63,
+      "sumR": 32.58069714054395
     },
     "breakdown_short|all": {
-      "n": 536,
+      "n": 535,
       "wins": 165,
-      "sumR": -114.79817828962938
+      "sumR": -114.05429310057276
     },
     "breakdown_short|risk-off": {
       "n": 135,
@@ -1065,27 +1005,22 @@
     "near_breakdown_short|all": {
       "n": 680,
       "wins": 242,
-      "sumR": -80.37660343161082
+      "sumR": -80.3806514111626
     },
     "near_breakdown_short|risk-on": {
       "n": 523,
       "wins": 188,
-      "sumR": -64.30063326400204
+      "sumR": -64.30063326400202
     },
     "near_breakdown_short|risk-off": {
       "n": 157,
       "wins": 54,
-      "sumR": -16.075970167608727
+      "sumR": -16.08001814716055
     },
     "breakdown_short|risk-on": {
-      "n": 401,
+      "n": 400,
       "wins": 130,
-      "sumR": -67.95408300702343
-    },
-    "rally_short|risk-on": {
-      "n": 682,
-      "wins": 212,
-      "sumR": -144.00063609492253
+      "sumR": -67.21019781796682
     },
     "overbought_short|all": {
       "n": 53,
@@ -1097,35 +1032,15 @@
       "wins": 16,
       "sumR": -81.72940645054436
     },
-    "pullback_long|risk-off": {
-      "n": 147,
-      "wins": 33,
-      "sumR": -63.45572966460474
-    },
-    "oversold_long|all": {
-      "n": 75,
-      "wins": 19,
-      "sumR": -567.3868274249687
-    },
-    "oversold_long|risk-off": {
-      "n": 19,
-      "wins": 5,
-      "sumR": 36.46412095008836
-    },
-    "near_breakout_long|risk-off": {
-      "n": 129,
-      "wins": 63,
-      "sumR": 32.58069714054394
-    },
     "breakout_long|risk-off": {
       "n": 73,
       "wins": 36,
-      "sumR": 12.852139352360354
+      "sumR": 12.85213935236036
     },
-    "oversold_long|risk-on": {
-      "n": 56,
-      "wins": 14,
-      "sumR": -603.850948375057
+    "oversold_long|risk-off": {
+      "n": 17,
+      "wins": 5,
+      "sumR": 41.61499937805449
     },
     "overbought_short|risk-off": {
       "n": 5,
@@ -1148,21 +1063,33 @@
     },
     {
       "date": "2026-12-03 13:30:00",
+      "event": "Continuing Jobless Claims (Nov/21)",
+      "estimate": 1720,
+      "previous": 1697
+    },
+    {
+      "date": "2026-12-03 13:30:00",
       "event": "Initial Jobless Claims (Nov/28)",
       "estimate": 195,
       "previous": 189
     },
     {
-      "date": "2026-12-03 13:30:00",
-      "event": "Continuing Jobless Claims (Nov/21)",
-      "estimate": 1705,
-      "previous": 1697
-    },
-    {
       "date": "2026-12-03 15:00:00",
       "event": "ISM Services PMI (Nov)",
-      "estimate": 54.6,
+      "estimate": 54.5,
       "previous": 54.5
+    },
+    {
+      "date": "2026-12-04 13:30:00",
+      "event": "Nonfarm Payrolls Private (Nov)",
+      "estimate": 86,
+      "previous": 159
+    },
+    {
+      "date": "2026-12-04 13:30:00",
+      "event": "U-6 Unemployment Rate (Nov)",
+      "estimate": 7.9,
+      "previous": 7.9
     },
     {
       "date": "2026-12-04 13:30:00",
@@ -1177,21 +1104,9 @@
       "previous": 4.1
     },
     {
-      "date": "2026-12-04 13:30:00",
-      "event": "U-6 Unemployment Rate (Nov)",
-      "estimate": 7.9,
-      "previous": 7.9
-    },
-    {
-      "date": "2026-12-04 13:30:00",
-      "event": "Nonfarm Payrolls Private (Nov)",
-      "estimate": 86,
-      "previous": 159
-    },
-    {
       "date": "2026-12-04 15:00:00",
       "event": "Michigan Consumer Sentiment (Dec)",
-      "estimate": 52.5,
+      "estimate": 53,
       "previous": 51.5
     },
     {
@@ -1214,12 +1129,6 @@
     },
     {
       "date": "2026-12-09 19:00:00",
-      "event": "FOMC Economic Projections",
-      "estimate": null,
-      "previous": null
-    },
-    {
-      "date": "2026-12-09 19:00:00",
       "event": "FOMC Statement",
       "estimate": null,
       "previous": null
@@ -1229,6 +1138,12 @@
       "event": "Fed Interest Rate Decision",
       "estimate": null,
       "previous": 4
+    },
+    {
+      "date": "2026-12-09 19:00:00",
+      "event": "FOMC Economic Projections",
+      "estimate": null,
+      "previous": null
     },
     {
       "date": "2026-12-09 19:30:00",
@@ -1246,8 +1161,8 @@
       "ret20": -5.3291536050156685,
       "rs20": -3.5940120015054866,
       "rsi": 48.73462071144403,
-      "atr": 0.22137124730966543,
-      "atrPct": 7.330173751975676,
+      "atr": 0.22177124730966544,
+      "atrPct": 7.34341878508826,
       "adx": 14.008289027443123,
       "e20": 3.066215503991955,
       "e50": 2.98580654488481,
