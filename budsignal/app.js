@@ -1809,10 +1809,13 @@
       `<li><span class="intel-when">${esc(fmtTime(ev.t))} UTC</span><span class="wchip intel-cur">${esc(ev.cur)}</span>${esc(ev.name)}<span class="wi-right">${inH(ev.t)}</span></li>`).join('') || empty(srcMsg('macro'));
     $('intel-poly').innerHTML = (d.polymarket || []).map((m) =>
       `<li><span class="intel-odds ${m.yes >= 50 ? 'move-pos' : 'move-neg'}">${m.yes}%</span>${esc(m.q)}<span class="wi-right">$${fmtUsd(m.vol)}</span></li>`).join('') || empty(srcMsg('polymarket'));
+    // Some disclosures carry no ticker (non-stock assets, baskets); the
+    // fetcher stores '?' — render a muted dash, not a cryptic question mark.
+    const tickCell = (t) => (!t || t === '?') ? '<td class="no-ticker" title="No ticker in the disclosure (non-stock asset or basket)">—</td>' : `<td>${esc(t)}</td>`;
     $('intel-congress').innerHTML = (d.congress || []).map((g) =>
-      `<tr><td>${esc(String(new Date(g.t).toISOString()).slice(0, 10))}</td><td>${esc(g.ticker)}</td><td>${esc(g.who)}</td><td class="${/p|buy/i.test(g.side) ? 'move-pos' : 'move-neg'}">${esc(g.side)}</td><td class="num">${esc(g.amount || '—').replace(/-/g, '-<wbr>')}</td></tr>`).join('') || emptyRow(5, srcMsg('congress'));
+      `<tr><td>${esc(String(new Date(g.t).toISOString()).slice(0, 10))}</td>${tickCell(g.ticker)}<td>${esc(g.who)}</td><td class="${/p|buy/i.test(g.side) ? 'move-pos' : 'move-neg'}">${esc(g.side)}</td><td class="num">${esc(g.amount || '—').replace(/-/g, '-<wbr>')}</td></tr>`).join('') || emptyRow(5, srcMsg('congress'));
     $('intel-insider').innerHTML = (d.insider || []).map((g) =>
-      `<tr><td>${esc(String(new Date(g.t).toISOString()).slice(0, 10))}</td><td>${esc(g.ticker)}</td><td>${esc(g.who)}</td><td class="${g.side === 'BUY' ? 'move-pos' : 'move-neg'}">${esc(g.side)}</td><td class="num">${g.usd != null ? '$' + fmtUsd(g.usd) : '—'}</td></tr>`).join('') || emptyRow(5, srcMsg('insider'));
+      `<tr><td>${esc(String(new Date(g.t).toISOString()).slice(0, 10))}</td>${tickCell(g.ticker)}<td>${esc(g.who)}</td><td class="${g.side === 'BUY' ? 'move-pos' : 'move-neg'}">${esc(g.side)}</td><td class="num">${g.usd != null ? '$' + fmtUsd(g.usd) : '—'}</td></tr>`).join('') || emptyRow(5, srcMsg('insider'));
   }
 
   // Realtime markets rail on the news floor — same sweep the tape uses.

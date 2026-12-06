@@ -1362,6 +1362,7 @@ a.lead-title:hover { color: var(--amber); }
 .intel-cur { flex: none; }
 .record-table.intel-table { min-width: 0; font-size: 11.5px; }
 .intel-table td, .intel-table th { padding: 6px 8px; }
+.intel-table td.no-ticker { color: var(--text-muted); }
 
 /* ================================================================
    FULL-BLEED WORKSTATION — 2026-09-26. On a wide monitor the desk
