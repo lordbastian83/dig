@@ -493,6 +493,12 @@ a { color: var(--text-primary); }
 }
 
 .record-table td { border-bottom: 1px solid var(--grid); color: var(--text-secondary); }
+/* .record-table td outranks the bare .move-pos/.move-neg classes
+   (specificity 0-1-1 vs 0-1-0), which silently stripped the intended
+   green/red from the track-record MOVE column and the Congress/insider
+   side cells — restate them at matching specificity. */
+.record-table td.move-pos { color: var(--up); }
+.record-table td.move-neg { color: var(--down); }
 .record-table tr:last-child td { border-bottom: none; }
 .record-table tbody tr { transition: background 0.1s ease; }
 .record-table tbody tr:hover { background: rgba(255, 255, 255, 0.025); }
