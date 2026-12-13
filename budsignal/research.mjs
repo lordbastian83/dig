@@ -1009,6 +1009,79 @@ async function main() {
     console.log('trail-robustness study evaluated');
   }
 
+  // ---- Trail-multiplier robustness of the early-swing 20d ----
+  // Pre-registered (2026-12-13) as a ROBUSTNESS report, not an adoption
+  // decision: no rule change can come from it. Mirrors the swing-55 study
+  // above for the early-swing variant, whose live exit trails at 2×ATR
+  // behind the best close (initial 1.5×ATR stop, 18-day window — the CFG
+  // defaults the variant inherited). If the 2× row sits on a plateau next
+  // to 1.5×/2.5×, the exit is robust; if 2× alone stands far above sharply
+  // worse neighbours, the thinner early edge leans on a tuned knob and is
+  // flagged fragile. Raw 20-day Donchian entries (no same-day-55
+  // suppression, matching how the study above pools raw 55-day entries),
+  // same cost model and 70/30 split; only the trail multiplier moves.
+  {
+    const mults = [1.5, 2, 2.5, 3];
+    const simTrail = (arr, i, side, atr, tm) => {
+      const dir = side === 'long' ? 1 : -1;
+      const entry = arr[i].c;
+      let best = entry;
+      const stop0 = entry - dir * 1.5 * atr;
+      const end = Math.min(arr.length - 1, i + 18);
+      let exitP = arr[end].c;
+      for (let k = i + 1; k <= end; k++) {
+        const c = arr[k].c;
+        if (dir * (c - best) > 0) best = c;
+        const trail = best - dir * tm * atr;
+        const s = dir === 1 ? Math.max(stop0, trail) : Math.min(stop0, trail);
+        if (dir * (c - s) <= 0) { exitP = c; break; }
+        exitP = c;
+      }
+      return ((dir * (exitP - entry)) / entry) * 100;
+    };
+    const pools = new Map();
+    const put = (mi, period, m) => {
+      const k = `${mi}|${period}`;
+      if (!pools.has(k)) pools.set(k, []);
+      pools.get(k).push(m);
+    };
+    for (const [asset] of Object.entries(ASSETS)) {
+      const c4 = histories[asset];
+      if (!c4 || c4.length < 800) continue;
+      const daily = E.toDailyCandles(c4);
+      if (daily.length < 400) continue;
+      const ind = E.computeIndicators(daily);
+      const cost = costOf(asset);
+      const splitT = daily[Math.floor(daily.length * 0.7)].t;
+      for (const s of E.computeBreakoutSignals(daily, ind, { lookback: 20 })) {
+        const atr = ind.atr[s.i];
+        if (atr == null || s.i >= daily.length - 1) continue;
+        const period = s.t < splitT ? 'train' : 'validate';
+        for (let mi = 0; mi < mults.length; mi++) {
+          put(mi, period, simTrail(daily, s.i, s.side, atr, mults[mi]) - cost);
+        }
+      }
+    }
+    lines.push(
+      '## Trail-multiplier robustness of the early-swing 20d',
+      '',
+      'Pre-registered as a robustness report, never an adoption decision: no rule change can come from it. ' +
+      'The live early-swing exit trails at 2×ATR behind the best close (initial 1.5×ATR stop, 18-day window); the same raw 20-day Donchian entries are re-run with only that multiplier moved. ' +
+      'Read-out rule, fixed in advance: if the 2× row and its neighbours (1.5×, 2.5×) perform broadly alike in the validate period, the exit choice is robust; ' +
+      'if 2× alone stands far above sharply worse neighbours, the thinner early edge leans on one tuned knob and is flagged fragile. The trade count is the same in every row — only exits differ.',
+      '',
+      '| Trail | Train (net) | Validate (net) | Note |',
+      '|---|---|---|---|',
+    );
+    for (let mi = 0; mi < mults.length; mi++) {
+      const tr = stats(pools.get(`${mi}|train`) || []);
+      const va = stats(pools.get(`${mi}|validate`) || []);
+      lines.push(`| ${mults[mi]}×ATR | ${fmtStats(tr)} | ${fmtStats(va)} | ${mults[mi] === 2 ? 'live rule' : ''} |`);
+    }
+    lines.push('');
+    console.log('early-trail-robustness study evaluated');
+  }
+
   // ---- Cost robustness of the funded daily swing-55 ----
   // Pre-registered as a FRAGILITY report, not an adoption decision: no
   // rule changes can come from it. Live spreads widen at news times, so
