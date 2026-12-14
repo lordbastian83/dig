@@ -1,128 +1,129 @@
 {
-  "generated_at": "2026-12-14T07:11:23.313Z",
+  "generated_at": "2026-12-14T12:56:01.554Z",
   "regime": "risk-off",
   "account_gbp": 1000,
   "risk_pct": 1,
-  "gbpusd": 1.29158,
+  "gbpusd": 1.28767,
   "best": {
-    "key": "near_breakout_long",
-    "side": "long",
+    "key": "near_breakdown_short",
+    "side": "short",
     "entryType": "stop",
-    "trigger": 191.8650455528083,
-    "stop": 182.71367896855932,
-    "target": 210.1677787213063,
-    "risk": 9.15136658424899,
-    "hi20": 191.56,
-    "lo20": 166,
-    "volRatio": 1.050795427390056,
-    "symbol": "ABNB",
-    "label": "Coiling under 20-day high",
-    "score": 53.3691965750107,
+    "trigger": 20.65658392753953,
+    "stop": 23.75906610135375,
+    "target": 14.451619579911089,
+    "risk": 3.10248217381422,
+    "hi20": 29,
+    "lo20": 20.76,
+    "volRatio": 0.8263622650570933,
+    "symbol": "SMCI",
+    "label": "Sagging onto 20-day low",
+    "score": 53.76729843853293,
     "why": [
-      "Coiling under 20-day high",
-      "outperforming SPY by 11.5% over 20d",
-      "StockTwits 83% bullish of 6 votes",
-      "news positive (+3)",
-      "TradingView ideas 18 long / 1 short"
+      "Sagging onto 20-day low",
+      "underperforming SPY by 13.2% over 20d",
+      "StockTwits 36% bullish of 11 votes",
+      "Reddit #85 most-discussed (2 mentions, 2.0x yesterday)",
+      "news negative (-1)",
+      "TradingView ideas 12 long / 5 short"
     ],
     "stat": {
-      "n": 108,
-      "winRate": 50.92592592592593,
-      "expR": 0.28905447577877624,
+      "n": 143,
+      "winRate": 35.66433566433567,
+      "expR": 0.059629851044427654,
       "scope": "risk-off"
     },
     "daysToEarn": null,
-    "shares": 1,
-    "costGBP": 148.5506476972455,
-    "riskGBP": 7.085404376228333,
+    "shares": 4,
+    "costGBP": 64.16732214787804,
+    "riskGBP": 9.63750704392964,
     "edge": true,
     "news": {
       "items": [
         {
-          "title": "Airbnb, GE, Hot Chip Play Lead 5 Stocks To Watch In Tough Market",
-          "date": "2026-12-12 08:00:53",
-          "source": "investors.com"
+          "title": "Super Micro Computer (NASDAQ: SMCI) Bets On 99.9% Uptime Promise To Break Into Recurring AI Services Revenue",
+          "date": "Sun, 13 Dec 2026 22:55:00 GMT",
+          "source": "Foreign Policy Journal"
         },
         {
-          "title": "Airbnb (ABNB) Shares Climbed, What Is Behind The Fresh Attention?",
-          "date": "Sat, 12 Dec 2026 07:08:38 GMT",
-          "source": "Simply Wall St"
+          "title": "Discipline and Rules-Based Execution in SMCI Response",
+          "date": "Sun, 13 Dec 2026 06:28:01 GMT",
+          "source": "Stock Traders Daily"
         },
         {
-          "title": "Airbnb Inc Stock (ABNB) Closed Up by 3.01% on Dec 11: Facts Behind the Movement",
-          "date": "Fri, 11 Dec 2026 21:15:32 GMT",
-          "source": "TradingKey"
-        },
-        {
-          "title": "Airbnb Stock Jumps as JPMorgan Sees More Upside and an Important AI Advantage",
-          "date": "Fri, 11 Dec 2026 20:06:28 GMT",
-          "source": "TipRanks"
-        },
-        {
-          "title": "Airbnb Analysis: Will ABNB Break Out? - Airbnb (NASDAQ:ABNB)",
-          "date": "Fri, 11 Dec 2026 16:19:12 GMT",
-          "source": "Benzinga"
-        },
-        {
-          "title": "Why Is Airbnb Stock Climbing Friday?",
-          "date": "Fri, 11 Dec 2026 16:04:30 GMT",
-          "source": "Benzinga"
-        },
-        {
-          "title": "Advance Auto Parts vs. Airbnb: Which Stock Is a Better Buy for 2027?",
-          "date": "2026-12-11 14:30:01",
-          "source": "fool.com"
-        },
-        {
-          "title": "ABNB Bucks Market Fears as Analysts Raise Price Targets",
-          "date": "2026-12-11 12:30:21",
-          "source": "youtube.com"
-        },
-        {
-          "title": "Airbnb rallies after JPMorgan turns bullish on the 2027 setup (ABNB:NASDAQ)",
-          "date": "Fri, 11 Dec 2026 12:02:13 GMT",
+          "title": "Super Micro: AI Bust That Many Feared Has Already Arrived (NASDAQ:SMCI)",
+          "date": "Fri, 11 Dec 2026 22:43:04 GMT",
           "source": "Seeking Alpha"
         },
         {
-          "title": "Stock of the Day: Is Airbnb About to Break Out?",
-          "date": "2026-12-11 11:19:06",
-          "source": "benzinga.com"
+          "title": "Super Micro Computer, Inc. Common Stock (SMCI) Stock Price and Data",
+          "date": "Fri, 11 Dec 2026 21:15:01 GMT",
+          "source": "Business Insider"
         },
         {
-          "title": "2 Bull Notes Lift Airbnb Stock Near 5-Year Highs",
-          "date": "2026-12-11 10:40:55",
-          "source": "schaeffersresearch.com"
+          "title": "Supermicro integreert DCBBS Proactive Services met de SuperCloud-softwaresuite en AI-gestuurde bedrijfsvoering om een gegarandeerde beschikbaarheid van 99,9% voor GPU's en AI-infrastructuur te bieden",
+          "date": "2026-12-11 21:06:00",
+          "source": "prnewswire.com"
         },
         {
-          "title": "Why Airbnb shares are rising on Friday?",
-          "date": "2026-12-11 10:18:13",
-          "source": "invezz.com"
+          "title": "Super Micro: AI Bust That Many Feared Has Already Arrived",
+          "date": "2026-12-11 17:43:04",
+          "source": "seekingalpha.com"
+        },
+        {
+          "title": "SMCI 261211 14.50C (SMCI261211C14500) Stock Options Chain | Quotes & News",
+          "date": "Fri, 11 Dec 2026 14:30:00 GMT",
+          "source": "Moomoo"
+        },
+        {
+          "title": "Super Micro Is Down 22% in a Month as Dell Sinks 8% Today and AI Server Stocks Reel From NVIDIA's Testimony and a Taiwan Export Probe",
+          "date": "2026-12-11 11:08:19",
+          "source": "247wallst.com"
+        },
+        {
+          "title": "Supermicro Backs AI Services With 99.9% Uptime Guarantee",
+          "date": "Fri, 11 Dec 2026 02:26:00 GMT",
+          "source": "StockTitan"
+        },
+        {
+          "title": "/C O R R E C T I O N - Super Micro Computer, Inc./",
+          "date": "2026-12-11 00:00:00",
+          "source": "gurufocus.com"
+        },
+        {
+          "title": "Supermicro Unifies DCBBS Proactive Services with SuperCloud Software Suite and AI-Driven Operations to Deliver Guaranteed 99.9% GPU and AI Infrastructure Uptime",
+          "date": "2026-12-10 22:00:00",
+          "source": "gurufocus.com"
+        },
+        {
+          "title": "Super Micro Computer (SMCI) Falls More Steeply Than Broader Market: What Investors Need to Know",
+          "date": "2026-12-10 18:45:59",
+          "source": "zacks.com"
         }
       ],
-      "sentiment": 3
+      "sentiment": -1
     },
     "tv": {
-      "long": 18,
-      "short": 1
+      "long": 12,
+      "short": 5
     },
     "social": {
-      "bullish": 5,
-      "bearish": 1,
-      "posts": 20,
-      "redditMentions": 0,
+      "bullish": 4,
+      "bearish": 7,
+      "posts": 30,
+      "redditMentions": 2,
       "fmp": null,
       "errors": [],
       "sample": [
-        "Bullish: $ABNB I think the stock is a little gassed out at this point, but I think it will pop one ",
-        "Bullish: $ABNB $110B mc founder-led $XLY name working its way out of a 5-year base above freshly ri",
-        "Bearish: $ABNB i am a host and the company has increased continuously the service fee to the point "
+        "Bearish: $SMCI",
+        "Bearish: $SMCI end it",
+        "Bearish: $SMCI POS"
       ],
-      "redditRank": null,
-      "redditMentions24hAgo": null,
-      "bullPct": 83.33333333333334
+      "redditRank": 85,
+      "redditMentions24hAgo": 1,
+      "bullPct": 36.36363636363637
     },
-    "close": 189.61,
-    "plan": "Buy Stop order, 1 shares at 191.87, good for 3 sessions (cancel if not filled); attach Stop-Loss 182.71 and Take-Profit 210.17."
+    "close": 21.58,
+    "plan": "Sell Stop order, 4 CFD (Saxo shorts US stocks via CFDs) at 20.66, good for 3 sessions (cancel if not filled); attach Stop-Loss 23.76 and Take-Profit 14.45."
   },
   "universe_size": 135,
   "ortex_symbols": 5,
@@ -140,26 +141,19 @@
       "volRatio": 1.5213027739478684,
       "symbol": "META",
       "label": "20-day breakout",
-      "score": 54.096077657388356,
+      "score": 50.19990207381291,
       "why": [
         "20-day breakout",
         "outperforming SPY by 17.1% over 20d",
         "volume 1.5x average"
       ],
       "stat": {
-        "n": 54,
-        "winRate": 55.55555555555556,
-        "expR": 0.44765063260867444,
+        "n": 55,
+        "winRate": 54.54545454545454,
+        "expR": 0.3502462430192881,
         "scope": "risk-off"
       },
       "daysToEarn": null,
-      "flow": {
-        "symbol": "META",
-        "siError": "HTTP 403",
-        "ctbError": "HTTP 403",
-        "scoreError": "HTTP 403",
-        "shortScoreError": "HTTP 403"
-      },
       "shares": 0,
       "costGBP": 0,
       "riskGBP": 0,
@@ -192,8 +186,8 @@
       },
       "daysToEarn": null,
       "shares": 1,
-      "costGBP": 130.58047964464183,
-      "riskGBP": 6.105074758810438,
+      "costGBP": 130.97698626156273,
+      "riskGBP": 6.123612771117122,
       "edge": false,
       "close": 164.3
     },
@@ -223,8 +217,8 @@
       },
       "daysToEarn": null,
       "shares": 1,
-      "costGBP": 181.68521331344783,
-      "riskGBP": 7.025570118552949,
+      "costGBP": 182.23689905906244,
+      "riskGBP": 7.046903207903125,
       "edge": false,
       "close": 228.63
     },
@@ -302,20 +296,20 @@
       "volRatio": 1.396425905855819,
       "symbol": "CVX",
       "label": "Oversold in long-term uptrend",
-      "score": 16.484019420994077,
+      "score": 16.48401942099408,
       "why": [
         "Oversold in long-term uptrend"
       ],
       "stat": {
         "n": 46,
         "winRate": 28.26086956521739,
-        "expR": 0.3248252842908946,
+        "expR": 0.3248252842908947,
         "scope": "all"
       },
       "daysToEarn": null,
       "shares": 1,
-      "costGBP": 156.59478753849115,
-      "riskGBP": 5.498828312863931,
+      "costGBP": 157.07028640021463,
+      "riskGBP": 5.5155254625244,
       "edge": false,
       "close": 198.47
     },
@@ -345,8 +339,8 @@
       },
       "daysToEarn": null,
       "shares": 4,
-      "costGBP": 139.41910816393494,
-      "riskGBP": 8.793553827144938,
+      "costGBP": 139.84245320802307,
+      "riskGBP": 8.82025538535794,
       "edge": false,
       "close": 43.74
     },
@@ -376,8 +370,8 @@
       },
       "daysToEarn": null,
       "shares": 1,
-      "costGBP": 272.25808269329923,
-      "riskGBP": 9.470635482010922,
+      "costGBP": 273.08479225656527,
+      "riskGBP": 9.499392993434393,
       "edge": false,
       "close": 346.02
     },
@@ -439,8 +433,8 @@
       },
       "daysToEarn": 7,
       "shares": 1,
-      "costGBP": 183.15849091983137,
-      "riskGBP": 6.610723042851372,
+      "costGBP": 183.7146502615078,
+      "riskGBP": 6.630796452263371,
       "edge": false,
       "close": 231.92
     },
@@ -470,9 +464,16 @@
         "scope": "risk-off"
       },
       "daysToEarn": null,
+      "flow": {
+        "symbol": "HBAN",
+        "siError": "HTTP 403",
+        "ctbError": "HTTP 403",
+        "scoreError": "HTTP 403",
+        "shortScoreError": "HTTP 403"
+      },
       "shares": 19,
-      "costGBP": 185.94279874262534,
-      "riskGBP": 9.655750571890907,
+      "costGBP": 186.50741261348017,
+      "riskGBP": 9.685070183853671,
       "edge": false,
       "close": 12.64
     },
@@ -503,8 +504,8 @@
       },
       "daysToEarn": null,
       "shares": 4,
-      "costGBP": 186.96480279967173,
-      "riskGBP": 9.767290286955157,
+      "costGBP": 187.53251997794465,
+      "riskGBP": 9.796948588400397,
       "edge": false,
       "close": 60.37
     },
@@ -535,8 +536,8 @@
       },
       "daysToEarn": null,
       "shares": 7,
-      "costGBP": 150.77656823425573,
-      "riskGBP": 8.848145352290812,
+      "costGBP": 151.23440011804266,
+      "riskGBP": 8.875012677247872,
       "edge": false,
       "close": 27.82
     },
@@ -566,8 +567,8 @@
       },
       "daysToEarn": null,
       "shares": 2,
-      "costGBP": 166.74151039811704,
-      "riskGBP": 7.771624278859119,
+      "costGBP": 167.2478197053593,
+      "riskGBP": 7.795222755899307,
       "edge": false,
       "close": 107.68
     },
@@ -596,8 +597,8 @@
       },
       "daysToEarn": null,
       "shares": 4,
-      "costGBP": 234.1628083432695,
-      "riskGBP": 9.838047979042276,
+      "costGBP": 234.8738419004869,
+      "riskGBP": 9.86792113567251,
       "edge": false,
       "close": 75.61
     },
@@ -614,7 +615,7 @@
       "volRatio": 0.791230711350593,
       "symbol": "RKLB",
       "label": "Bear-market rally into resistance",
-      "score": 26.481787358900583,
+      "score": 26.481675949365943,
       "why": [
         "Bear-market rally into resistance",
         "underperforming SPY by 6.0% over 20d"
@@ -622,13 +623,13 @@
       "stat": {
         "n": 204,
         "winRate": 29.901960784313726,
-        "expR": -0.22856630495303493,
+        "expR": -0.22856909019140084,
         "scope": "risk-off"
       },
       "daysToEarn": null,
       "shares": 1,
-      "costGBP": 41.77350854084836,
-      "riskGBP": 5.003861867503741,
+      "costGBP": 41.9003534765809,
+      "riskGBP": 5.019056055379469,
       "edge": false,
       "close": 55.84
     },
@@ -645,20 +646,20 @@
       "volRatio": 1.1899600652203624,
       "symbol": "LCID",
       "label": "Bear-market rally into resistance",
-      "score": 22.833201969789172,
+      "score": 22.833090560254533,
       "why": [
         "Bear-market rally into resistance"
       ],
       "stat": {
         "n": 204,
         "winRate": 29.901960784313726,
-        "expR": -0.22856630495303493,
+        "expR": -0.22856909019140084,
         "scope": "risk-off"
       },
       "daysToEarn": null,
       "shares": 29,
-      "costGBP": 63.18550461282997,
-      "riskGBP": 9.921914563619339,
+      "costGBP": 63.37736690909855,
+      "riskGBP": 9.952042380485267,
       "edge": false,
       "close": 2.98
     },
@@ -675,7 +676,7 @@
       "volRatio": 1.6207465468098006,
       "symbol": "NFLX",
       "label": "Bear-market rally into resistance",
-      "score": 20.91574028417766,
+      "score": 20.91562887464302,
       "why": [
         "Bear-market rally into resistance",
         "volume 1.6x average"
@@ -683,13 +684,13 @@
       "stat": {
         "n": 204,
         "winRate": 29.901960784313726,
-        "expR": -0.22856630495303493,
+        "expR": -0.22856909019140084,
         "scope": "risk-off"
       },
       "daysToEarn": null,
       "shares": 2,
-      "costGBP": 91.00375974235557,
-      "riskGBP": 6.889556892777361,
+      "costGBP": 91.28009195526151,
+      "riskGBP": 6.91047697901899,
       "edge": false,
       "close": 61.89
     },
@@ -706,20 +707,20 @@
       "volRatio": 1.4641177047891065,
       "symbol": "AAL",
       "label": "Bear-market rally into resistance",
-      "score": 19.869396707795516,
+      "score": 19.869285298260877,
       "why": [
         "Bear-market rally into resistance"
       ],
       "stat": {
         "n": 204,
         "winRate": 29.901960784313726,
-        "expR": -0.22856630495303493,
+        "expR": -0.22856909019140084,
         "scope": "risk-off"
       },
       "daysToEarn": null,
       "shares": 13,
-      "costGBP": 123.27909714897383,
-      "riskGBP": 9.774833930870058,
+      "costGBP": 123.65343317439375,
+      "riskGBP": 9.804515138531725,
       "edge": false,
       "close": 12.92
     },
@@ -736,20 +737,20 @@
       "volRatio": 1.3538759040132091,
       "symbol": "RIVN",
       "label": "Bear-market rally into resistance",
-      "score": 19.785492682540173,
+      "score": 19.785381273005534,
       "why": [
         "Bear-market rally into resistance"
       ],
       "stat": {
         "n": 204,
         "winRate": 29.901960784313726,
-        "expR": -0.22856630495303493,
+        "expR": -0.22856909019140084,
         "scope": "risk-off"
       },
       "daysToEarn": null,
       "shares": 11,
-      "costGBP": 93.82245915113037,
-      "riskGBP": 9.922452213080783,
+      "costGBP": 94.10735032299965,
+      "riskGBP": 9.952581662515145,
       "edge": false,
       "close": 11.98
     }
@@ -801,14 +802,34 @@
             "source": "Kalkine Media"
           },
           {
-            "title": "RCL Dec 2026 385.000 call (RCL261231C00385000) stock price, news, quote and history",
-            "date": "Sun, 13 Dec 2026 16:49:44 GMT",
+            "title": "RCL Dec 2026 335.000 call (RCL261224C00335000) stock historical prices and data",
+            "date": "Sun, 13 Dec 2026 22:39:11 GMT",
             "source": "Yahoo Finance UK"
           },
           {
-            "title": "RCL Mar 2027 390.000 put (RCL270319P00390000) stock historical prices and data",
-            "date": "Sun, 13 Dec 2026 00:29:35 GMT",
+            "title": "RCL Dec 2026 335.000 put (RCL261231P00335000) interactive stock chart",
+            "date": "Sun, 13 Dec 2026 21:54:01 GMT",
             "source": "Yahoo Finance UK"
+          },
+          {
+            "title": "RCL Dec 2026 385.000 call (RCL261231C00385000) stock price, news, quote and history",
+            "date": "Sun, 13 Dec 2026 17:43:30 GMT",
+            "source": "Yahoo Finance Australia"
+          },
+          {
+            "title": "RCL261224P00260000 interactive stock chart | RCL Dec 2026 260.000 put stock",
+            "date": "Sun, 13 Dec 2026 16:46:30 GMT",
+            "source": "Yahoo Finance UK"
+          },
+          {
+            "title": "RCL Dec 2026 375.000 call (RCL261231C00375000) stock historical prices and data",
+            "date": "Sun, 13 Dec 2026 10:55:53 GMT",
+            "source": "Yahoo Finance Australia"
+          },
+          {
+            "title": "RCL Dec 2026 380.000 put (RCL261211P00380000) stock price, news, quote and history",
+            "date": "Sat, 12 Dec 2026 19:48:23 GMT",
+            "source": "Yahoo Finance Australia"
           },
           {
             "title": "RCL Dec 2026 345.000 call (RCL261231C00345000) Stock Historical Prices & Data - Yahoo Finance",
@@ -834,26 +855,6 @@
             "title": "Royal Caribbean Group (RCL) Stock Price, Quote, News & History",
             "date": "Sat, 12 Dec 2026 00:47:00 GMT",
             "source": "Benzinga"
-          },
-          {
-            "title": "RCL Jan 2027 290.000 put (RCL270122P00290000) stock price, news, quote and history",
-            "date": "Sat, 12 Dec 2026 00:08:19 GMT",
-            "source": "Yahoo Finance UK"
-          },
-          {
-            "title": "RCL Jan 2027 290.000 put (RCL270122P00290000) interactive stock chart",
-            "date": "Sat, 12 Dec 2026 00:04:29 GMT",
-            "source": "Yahoo Finance UK"
-          },
-          {
-            "title": "RCL Jan 2027 290.000 put (RCL270122P00290000) stock historical prices and data",
-            "date": "Fri, 11 Dec 2026 23:20:03 GMT",
-            "source": "Yahoo Finance UK"
-          },
-          {
-            "title": "RCL Dec 2026 155.000 put (RCL261211P00155000) stock price, news, quote and history",
-            "date": "Fri, 11 Dec 2026 21:03:40 GMT",
-            "source": "Yahoo Finance Australia"
           }
         ],
         "sentiment": 0
@@ -912,8 +913,8 @@
       },
       "daysToEarn": null,
       "shares": 1,
-      "costGBP": 148.5506476972455,
-      "riskGBP": 7.085404376228333,
+      "costGBP": 149.00172059053043,
+      "riskGBP": 7.10691915183936,
       "edge": true,
       "news": {
         "items": [
@@ -939,7 +940,7 @@
           },
           {
             "title": "Airbnb Analysis: Will ABNB Break Out? - Airbnb (NASDAQ:ABNB)",
-            "date": "Fri, 11 Dec 2026 16:19:12 GMT",
+            "date": "Fri, 11 Dec 2026 16:19:06 GMT",
             "source": "Benzinga"
           },
           {
@@ -987,7 +988,7 @@
       "social": {
         "bullish": 5,
         "bearish": 1,
-        "posts": 20,
+        "posts": 18,
         "redditMentions": 0,
         "fmp": null,
         "errors": [],
@@ -1019,11 +1020,11 @@
       "volRatio": 1.4043485165973115,
       "symbol": "GE",
       "label": "Coiling under 20-day high",
-      "score": 49.50954745220368,
+      "score": 46.50954745220368,
       "why": [
         "Coiling under 20-day high",
         "outperforming SPY by 11.5% over 20d",
-        "news positive (+4)",
+        "news positive (+2)",
         "TradingView ideas 17 long / 2 short"
       ],
       "stat": {
@@ -1040,9 +1041,19 @@
       "news": {
         "items": [
           {
-            "title": "S&P 500 Stock in Focus: GE Aerospace (NYSE:GE) Declares a Dividend Near Record Year End",
-            "date": "Mon, 14 Dec 2026 04:46:00 GMT",
-            "source": "Kalkine Media"
+            "title": "Why is GE Aerospace stock sliding today? By Investing.com",
+            "date": "Mon, 14 Dec 2026 12:45:44 GMT",
+            "source": "Investing.com Canada"
+          },
+          {
+            "title": "Is GE Aerospace Stock Paying You Enough For The Swings?",
+            "date": "Mon, 14 Dec 2026 12:11:51 GMT",
+            "source": "Yahoo Finance"
+          },
+          {
+            "title": "What's Going On With Boeing Stock Monday? - GE Aerospace (NYSE:GE), Boeing (NYSE:BA)",
+            "date": "Mon, 14 Dec 2026 10:00:32 GMT",
+            "source": "Benzinga"
           },
           {
             "title": "GE Aerospace to revise engine seal design for Boeing 777X, The Air Current reports",
@@ -1070,6 +1081,11 @@
             "source": "Investor's Business Daily"
           },
           {
+            "title": "GE Aerospace (GE) Stock Up 3.3% but GF Value Says Overvalued -- GF Score: 80/100",
+            "date": "Fri, 11 Dec 2026 22:34:52 GMT",
+            "source": "GuruFocus"
+          },
+          {
             "title": "Did Engine Demand Just Shift GE Stock's Investment Narrative?",
             "date": "Fri, 11 Dec 2026 22:09:56 GMT",
             "source": "Yahoo Finance"
@@ -1083,24 +1099,9 @@
             "title": "GE Aerospace Declares Quarterly Dividend of $0.47 Per Share",
             "date": "Fri, 11 Dec 2026 18:50:00 GMT",
             "source": "Quiver Quantitative"
-          },
-          {
-            "title": "GE Aerospace Declares $0.47 Quarterly Dividend",
-            "date": "Fri, 11 Dec 2026 18:41:00 GMT",
-            "source": "StockTitan"
-          },
-          {
-            "title": "Jim Cramer Buys GE Vernova Stock Below $700, 42% Off Its High",
-            "date": "Fri, 11 Dec 2026 16:42:39 GMT",
-            "source": "Yahoo Finance"
-          },
-          {
-            "title": "Stock Of The Day GE Aerospace Surges. Analysts Tout These Markets.",
-            "date": "2026-12-11 13:57:31",
-            "source": "investors.com"
           }
         ],
-        "sentiment": 4
+        "sentiment": 2
       },
       "tv": {
         "long": 17,
@@ -1132,137 +1133,6 @@
       "key": "near_breakdown_short",
       "side": "short",
       "entryType": "stop",
-      "trigger": 123.99536049490673,
-      "stop": 139.13454564770464,
-      "target": 93.71699018931092,
-      "risk": 15.139185152797907,
-      "hi20": 171.5,
-      "lo20": 124.5,
-      "volRatio": 0.7477064689762365,
-      "symbol": "NVDA",
-      "label": "Sagging onto 20-day low",
-      "score": 50.74783140441447,
-      "why": [
-        "Sagging onto 20-day low",
-        "underperforming SPY by 16.4% over 20d",
-        "StockTwits 69% bullish of 13 votes",
-        "Reddit #1 most-discussed (240 mentions, 2.1x yesterday)",
-        "news positive (+1)",
-        "TradingView ideas 8 long / 6 short"
-      ],
-      "stat": {
-        "n": 143,
-        "winRate": 35.66433566433567,
-        "expR": 0.05962985104442763,
-        "scope": "risk-off"
-      },
-      "daysToEarn": null,
-      "flow": {
-        "symbol": "NVDA",
-        "siError": "HTTP 403",
-        "ctbError": "HTTP 403",
-        "scoreError": "HTTP 403",
-        "shortScoreError": "HTTP 403"
-      },
-      "shares": 0,
-      "costGBP": 0,
-      "riskGBP": 0,
-      "edge": true,
-      "news": {
-        "items": [
-          {
-            "title": "Beth Kindig Flags A ‘Buying Spree’ At NVDA’s 13-Year Valuation Low — Nomura Sees 52% AI Chip Supply Surge In 2027",
-            "date": "Mon, 14 Dec 2026 06:26:00 GMT",
-            "source": "Yahoo Finance"
-          },
-          {
-            "title": "Nvidia investors may be walking into a dangerous trap",
-            "date": "Mon, 14 Dec 2026 05:21:00 GMT",
-            "source": "Yahoo Finance"
-          },
-          {
-            "title": "NVDA, MSFT, ORCL: Fed’s Kashkari Dismisses “AI Bubble” Fears — Which AI Stock Has the Most Upside?",
-            "date": "Mon, 14 Dec 2026 05:15:00 GMT",
-            "source": "TipRanks"
-          },
-          {
-            "title": "Asia stocks rally into rate decisions, Nvidia test",
-            "date": "Mon, 14 Dec 2026 04:45:20 GMT",
-            "source": "Reuters"
-          },
-          {
-            "title": "Nvidia Stock (NVDA) Rises 1.6% as Chip Stocks Rebound (Dec 11)",
-            "date": "Mon, 14 Dec 2026 03:00:00 GMT",
-            "source": "Gotrade"
-          },
-          {
-            "title": "Omantel-led consortium to build $1.5 billion AI data center designed for Nvidia chips",
-            "date": "2026-12-14 01:47:28",
-            "source": "reuters.com"
-          },
-          {
-            "title": "Nvidia should do the chip sector a favor and cut its guidance, Klay's Aadil Ebrahim says",
-            "date": "2026-12-14 00:46:19",
-            "source": "cnbc.com"
-          },
-          {
-            "title": "Ranking the \"Magnificent Seven\" by Upside Into 2027: Here's Where Nvidia Lands",
-            "date": "2026-12-14 00:05:01",
-            "source": "fool.com"
-          },
-          {
-            "title": "Jensen Huang’s Nvidia gets a doubling call despite open probes",
-            "date": "Sun, 13 Dec 2026 23:47:00 GMT",
-            "source": "TheStreet"
-          },
-          {
-            "title": "Amazon Just Reiterated Its Plan to Deploy 2 Million More Nvidia GPUs. Here's What I Think of Nvidia Stock Now.",
-            "date": "2026-12-13 23:13:01",
-            "source": "fool.com"
-          },
-          {
-            "title": "Congress advances AI chip-tracking legislation to combat smuggling into China (NVDA)",
-            "date": "Sun, 13 Dec 2026 20:24:35 GMT",
-            "source": "Seeking Alpha"
-          },
-          {
-            "title": "Could Nvidia Really Go to $0? My Honest Answer.",
-            "date": "2026-12-13 19:47:02",
-            "source": "fool.com"
-          }
-        ],
-        "sentiment": 1
-      },
-      "tv": {
-        "long": 8,
-        "short": 6
-      },
-      "social": {
-        "bullish": 9,
-        "bearish": 4,
-        "posts": 30,
-        "redditMentions": 240,
-        "fmp": null,
-        "errors": [],
-        "sample": [
-          "Bearish: $NVDA Lets go to 111!",
-          "Bullish: $LAES Realistically speaking this is a safe haven against many risks that are now in the m",
-          "Bullish: $NVDA $AMD $MU $SKHY $AVGO 2AM EST ~"
-        ],
-        "redditRank": 1,
-        "redditMentions24hAgo": 117,
-        "bullPct": 69.23076923076923
-      },
-      "close": 127.53,
-      "rsi": 32.59730570221532,
-      "rs20": -16.416852478095798,
-      "atrPct": 7.914051675578504,
-      "earnings": null
-    },
-    {
-      "key": "near_breakdown_short",
-      "side": "short",
-      "entryType": "stop",
       "trigger": 20.65658392753953,
       "stop": 23.75906610135375,
       "target": 14.451619579911089,
@@ -1272,28 +1142,33 @@
       "volRatio": 0.8263622650570933,
       "symbol": "SMCI",
       "label": "Sagging onto 20-day low",
-      "score": 50.7369954082299,
+      "score": 53.76729843853293,
       "why": [
         "Sagging onto 20-day low",
         "underperforming SPY by 13.2% over 20d",
-        "StockTwits 67% bullish of 12 votes",
-        "Reddit #82 most-discussed (2 mentions, 2.0x yesterday)",
+        "StockTwits 36% bullish of 11 votes",
+        "Reddit #85 most-discussed (2 mentions, 2.0x yesterday)",
         "news negative (-1)",
         "TradingView ideas 12 long / 5 short"
       ],
       "stat": {
         "n": 143,
         "winRate": 35.66433566433567,
-        "expR": 0.05962985104442763,
+        "expR": 0.059629851044427654,
         "scope": "risk-off"
       },
       "daysToEarn": null,
       "shares": 4,
-      "costGBP": 63.97306842019706,
-      "riskGBP": 9.608331419855434,
+      "costGBP": 64.16732214787804,
+      "riskGBP": 9.63750704392964,
       "edge": true,
       "news": {
         "items": [
+          {
+            "title": "Super Micro Computer (NASDAQ: SMCI) Bets On 99.9% Uptime Promise To Break Into Recurring AI Services Revenue",
+            "date": "Sun, 13 Dec 2026 22:55:00 GMT",
+            "source": "Foreign Policy Journal"
+          },
           {
             "title": "Discipline and Rules-Based Execution in SMCI Response",
             "date": "Sun, 13 Dec 2026 06:28:01 GMT",
@@ -1348,11 +1223,6 @@
             "title": "Super Micro Computer (SMCI) Falls More Steeply Than Broader Market: What Investors Need to Know",
             "date": "2026-12-10 18:45:59",
             "source": "zacks.com"
-          },
-          {
-            "title": "Super Micro Computer Sees AI Boom Extending Beyond 2027, Backs $72 Billion Revenue Outlook",
-            "date": "2026-12-10 18:12:50",
-            "source": "marketbeat.com"
           }
         ],
         "sentiment": -1
@@ -1362,25 +1232,156 @@
         "short": 5
       },
       "social": {
-        "bullish": 8,
-        "bearish": 4,
+        "bullish": 4,
+        "bearish": 7,
         "posts": 30,
         "redditMentions": 2,
         "fmp": null,
         "errors": [],
         "sample": [
-          "Bearish: $SMCI It sounds like CPU manufacturers will pivot into building file servers themselves be",
-          "Bullish: $SMCI Last Sunday 9PM - 1AM EST Volume - 196K Tonight 9PM - 1AM EST Volume - 105K",
-          "Bearish: $SMCI LETS GET ITTTTT"
+          "Bearish: $SMCI",
+          "Bearish: $SMCI end it",
+          "Bearish: $SMCI POS"
         ],
-        "redditRank": 82,
+        "redditRank": 85,
         "redditMentions24hAgo": 1,
-        "bullPct": 66.66666666666666
+        "bullPct": 36.36363636363637
       },
       "close": 21.58,
       "rsi": 36.614592210079856,
       "rs20": -13.198782551347254,
       "atrPct": 9.584436743324748,
+      "earnings": null
+    },
+    {
+      "key": "near_breakdown_short",
+      "side": "short",
+      "entryType": "stop",
+      "trigger": 123.99536049490673,
+      "stop": 139.13454564770464,
+      "target": 93.71699018931092,
+      "risk": 15.139185152797907,
+      "hi20": 171.5,
+      "lo20": 124.5,
+      "volRatio": 0.7477064689762365,
+      "symbol": "NVDA",
+      "label": "Sagging onto 20-day low",
+      "score": 52.41116806775113,
+      "why": [
+        "Sagging onto 20-day low",
+        "underperforming SPY by 16.4% over 20d",
+        "StockTwits 45% bullish of 11 votes",
+        "Reddit #1 most-discussed (283 mentions, 2.7x yesterday)",
+        "news positive (+1)",
+        "TradingView ideas 9 long / 5 short"
+      ],
+      "stat": {
+        "n": 143,
+        "winRate": 35.66433566433567,
+        "expR": 0.059629851044427654,
+        "scope": "risk-off"
+      },
+      "daysToEarn": null,
+      "flow": {
+        "symbol": "NVDA",
+        "siError": "HTTP 403",
+        "ctbError": "HTTP 403",
+        "scoreError": "HTTP 403",
+        "shortScoreError": "HTTP 403"
+      },
+      "shares": 0,
+      "costGBP": 0,
+      "riskGBP": 0,
+      "edge": true,
+      "news": {
+        "items": [
+          {
+            "title": "NVIDIA Stock Is Gaining Monday: What's Going On? - NVIDIA (NASDAQ:NVDA)",
+            "date": "Mon, 14 Dec 2026 12:38:32 GMT",
+            "source": "Benzinga"
+          },
+          {
+            "title": "Nvidia Paid $21.2B for 10 Deals; in NVDA Stock, $451B Now",
+            "date": "Mon, 14 Dec 2026 11:43:50 GMT",
+            "source": "FourWeekMBA"
+          },
+          {
+            "title": "Prediction: This Will Be the World's Largest Company By Year-End 2027 (Hint: It's Not Apple or Nvidia)",
+            "date": "Mon, 14 Dec 2026 11:41:02 GMT",
+            "source": "The Motley Fool"
+          },
+          {
+            "title": "Nvidia investors may be walking into a dangerous trap",
+            "date": "Mon, 14 Dec 2026 11:33:04 GMT",
+            "source": "Yahoo Finance"
+          },
+          {
+            "title": "Bill Ackman is steering clear of Nvidia’s stock — and says these three tech giants are much easier to bet on",
+            "date": "Mon, 14 Dec 2026 11:15:00 GMT",
+            "source": "MarketWatch"
+          },
+          {
+            "title": "Nvidia’s Washington Blame Game Is Just Beginning",
+            "date": "Mon, 14 Dec 2026 11:06:00 GMT",
+            "source": "Barron's"
+          },
+          {
+            "title": "Nvidia Paid $7.13B for Mellanox; in NVDA Stock, $122B Now",
+            "date": "Mon, 14 Dec 2026 08:54:56 GMT",
+            "source": "FourWeekMBA"
+          },
+          {
+            "title": "Nvidia vs. AMD: Which Is the Better AI Chip Stock to Own for 2027?",
+            "date": "2026-12-14 07:45:02",
+            "source": "fool.com"
+          },
+          {
+            "title": "Banking giant just slashed Nvidia stock price target by $100",
+            "date": "2026-12-14 07:32:00",
+            "source": "finbold.com"
+          },
+          {
+            "title": "Nvidia's 10-Q Filing Is a Mess, but There's a Bigger Problem for Jensen Huang Beyond the Numbers",
+            "date": "2026-12-14 07:01:02",
+            "source": "fool.com"
+          },
+          {
+            "title": "NVDA, MSFT, ORCL: Fed’s Kashkari Dismisses “AI Bubble” Fears. Which AI Stock Has the Most Upside?",
+            "date": "Mon, 14 Dec 2026 06:31:11 GMT",
+            "source": "TipRanks"
+          },
+          {
+            "title": "Beth Kindig Flags A ‘Buying Spree’ At NVDA’s 13-Year Valuation Low — Nomura Sees 52% AI Chip Supply Surge In 2027",
+            "date": "Mon, 14 Dec 2026 06:26:00 GMT",
+            "source": "Yahoo Finance"
+          }
+        ],
+        "sentiment": 1
+      },
+      "tv": {
+        "long": 9,
+        "short": 5
+      },
+      "social": {
+        "bullish": 5,
+        "bearish": 6,
+        "posts": 30,
+        "redditMentions": 283,
+        "fmp": null,
+        "errors": [],
+        "sample": [
+          "Bullish: $AMZN $MU $NVDA I thought Amazon was making their own chips?",
+          "Bearish: $NVDA Bank of America slashes Nvidia’s price target from $280 to $180, a massive reduction",
+          "Bullish: $AMZN $MU $NVDA 🚀🚀🚀"
+        ],
+        "redditRank": 1,
+        "redditMentions24hAgo": 103,
+        "bullPct": 45.45454545454545
+      },
+      "close": 127.53,
+      "rsi": 32.59730570221532,
+      "rs20": -16.416852478095798,
+      "atrPct": 7.914051675578504,
       "earnings": null
     },
     {
@@ -1396,17 +1397,17 @@
       "volRatio": 0.764916832050573,
       "symbol": "TSM",
       "label": "Sagging onto 20-day low",
-      "score": 45.72075459141734,
+      "score": 45.054087924750675,
       "why": [
         "Sagging onto 20-day low",
         "underperforming SPY by 11.5% over 20d",
-        "StockTwits 83% bullish of 12 votes",
+        "StockTwits 90% bullish of 10 votes",
         "TradingView ideas 7 long / 4 short"
       ],
       "stat": {
         "n": 143,
         "winRate": 35.66433566433567,
-        "expR": 0.05962985104442763,
+        "expR": 0.059629851044427654,
         "scope": "risk-off"
       },
       "daysToEarn": null,
@@ -1416,6 +1417,11 @@
       "edge": true,
       "news": {
         "items": [
+          {
+            "title": "TSMC Reportedly Plans 10% Price Hike As Chip Demand Tightens, Stock Ticks Higher Overnight",
+            "date": "Mon, 14 Dec 2026 08:19:42 GMT",
+            "source": "Yahoo Finance"
+          },
           {
             "title": "The 5 Best Stocks to Buy for 2027",
             "date": "2026-12-13 12:45:01",
@@ -1442,19 +1448,14 @@
             "source": "StockInvest.us"
           },
           {
-            "title": "Taiwan Semiconductor (TSM)",
-            "date": "Fri, 11 Dec 2026 21:00:00 GMT",
-            "source": "Moomoo"
-          },
-          {
-            "title": "Taiwan Semiconductor Manufacturing Co Ltd (TSM) Stock Price, Quote, News & History",
-            "date": "Fri, 11 Dec 2026 20:50:00 GMT",
-            "source": "Benzinga"
-          },
-          {
             "title": "TSMC (TSM) Exceeds Market Returns: Some Facts to Consider",
             "date": "2026-12-11 18:46:01",
             "source": "zacks.com"
+          },
+          {
+            "title": "TSM Stock Falls 5% to $324 the Day TSMC Posts 63.5% Sales Growth",
+            "date": "Fri, 11 Dec 2026 18:36:39 GMT",
+            "source": "FinanceFeeds"
           },
           {
             "title": "Wedbush Has a Strong Message for TSMC Stock Fans",
@@ -1484,20 +1485,20 @@
         "short": 4
       },
       "social": {
-        "bullish": 10,
-        "bearish": 2,
+        "bullish": 9,
+        "bearish": 1,
         "posts": 30,
         "redditMentions": 0,
         "fmp": null,
         "errors": [],
         "sample": [
+          "Bullish: $TSM hike those fuckers up lets gooo",
           "Bearish: $TSM BEARISH",
-          "Bullish: $TSM see you at $400+ in the coming weeks, drop way overdone!!!",
-          "Bullish: $SMH is down 35% from its high but still up 21% this year. I own it and I&#39;m still bull"
+          "Bullish: $TSM see you at $400+ in the coming weeks, drop way overdone!!!"
         ],
         "redditRank": null,
         "redditMentions24hAgo": null,
-        "bullPct": 83.33333333333334
+        "bullPct": 90
       },
       "close": 330.97,
       "rsi": 39.306372949306464,
@@ -1526,7 +1527,7 @@
       "stat": {
         "n": 143,
         "winRate": 35.66433566433567,
-        "expR": 0.05962985104442763,
+        "expR": 0.059629851044427654,
         "scope": "risk-off"
       },
       "daysToEarn": null,
@@ -1562,13 +1563,13 @@
       "stat": {
         "n": 143,
         "winRate": 35.66433566433567,
-        "expR": 0.05962985104442763,
+        "expR": 0.059629851044427654,
         "scope": "risk-off"
       },
       "daysToEarn": 3,
       "shares": 1,
-      "costGBP": 71.17785417458505,
-      "riskGBP": 7.853337118632394,
+      "costGBP": 71.3939851785089,
+      "riskGBP": 7.87718371607883,
       "edge": true,
       "close": 97.18,
       "rsi": 37.373907387495244,
@@ -1601,7 +1602,7 @@
       "stat": {
         "n": 143,
         "winRate": 35.66433566433567,
-        "expR": 0.05962985104442763,
+        "expR": 0.059629851044427654,
         "scope": "risk-off"
       },
       "daysToEarn": null,
@@ -1635,13 +1636,13 @@
       "stat": {
         "n": 143,
         "winRate": 35.66433566433567,
-        "expR": 0.05962985104442763,
+        "expR": 0.059629851044427654,
         "scope": "risk-off"
       },
       "daysToEarn": null,
       "shares": 3,
-      "costGBP": 307.29427317692193,
-      "riskGBP": 9.868439821408396,
+      "costGBP": 308.22736986172606,
+      "riskGBP": 9.898405262633016,
       "edge": true,
       "close": 133.97,
       "rsi": 36.32432310959942,
@@ -1670,13 +1671,13 @@
       "stat": {
         "n": 143,
         "winRate": 35.66433566433567,
-        "expR": 0.05962985104442763,
+        "expR": 0.059629851044427654,
         "scope": "risk-off"
       },
       "daysToEarn": 5,
       "shares": 2,
-      "costGBP": 116.90037397742165,
-      "riskGBP": 7.2890950210231304,
+      "costGBP": 117.25534105924517,
+      "riskGBP": 7.311228301702341,
       "edge": true,
       "close": 75.91,
       "rsi": 39.02281716241791,
@@ -1709,13 +1710,13 @@
       "stat": {
         "n": 143,
         "winRate": 35.66433566433567,
-        "expR": 0.05962985104442763,
+        "expR": 0.059629851044427654,
         "scope": "risk-off"
       },
       "daysToEarn": null,
       "shares": 3,
-      "costGBP": 206.4712149468235,
-      "riskGBP": 8.26680962035003,
+      "costGBP": 207.09816319477682,
+      "riskGBP": 8.291911723851367,
       "edge": true,
       "close": 90.36,
       "rsi": 43.08854903580556,
@@ -1744,13 +1745,13 @@
       "stat": {
         "n": 143,
         "winRate": 35.66433566433567,
-        "expR": 0.05962985104442763,
+        "expR": 0.059629851044427654,
         "scope": "risk-off"
       },
       "daysToEarn": 6,
       "shares": 7,
-      "costGBP": 168.79291738001243,
-      "riskGBP": 9.06897993907183,
+      "costGBP": 169.3054557686957,
+      "riskGBP": 9.096517826544373,
       "edge": true,
       "close": 31.54,
       "rsi": 34.16826563201283,
@@ -1768,7 +1769,7 @@
     "near_breakout_long|all": {
       "n": 1134,
       "wins": 412,
-      "sumR": -18.853569377139085
+      "sumR": -18.85356937713907
     },
     "near_breakout_long|risk-on": {
       "n": 1026,
@@ -1783,27 +1784,27 @@
     "pullback_long|risk-on": {
       "n": 1088,
       "wins": 407,
-      "sumR": 38.434874350482104
+      "sumR": 38.434874350482076
     },
     "breakout_long|all": {
-      "n": 818,
+      "n": 819,
       "wins": 330,
-      "sumR": 116.925565647473
+      "sumR": 112.01597485266542
     },
     "breakout_long|risk-on": {
       "n": 764,
       "wins": 300,
-      "sumR": 92.75243148660456
+      "sumR": 92.75243148660454
     },
     "rally_short|all": {
       "n": 812,
       "wins": 254,
-      "sumR": -142.94897949456083
+      "sumR": -151.66932418311885
     },
     "rally_short|risk-off": {
       "n": 204,
       "wins": 61,
-      "sumR": -46.62752621041913
+      "sumR": -46.62809439904577
     },
     "breakdown_short|all": {
       "n": 465,
@@ -1815,35 +1816,10 @@
       "wins": 30,
       "sumR": -31.942333378671698
     },
-    "oversold_long|all": {
-      "n": 46,
-      "wins": 13,
-      "sumR": 14.941963077381152
-    },
-    "oversold_long|risk-on": {
-      "n": 35,
-      "wins": 11,
-      "sumR": 26.447085949210418
-    },
-    "pullback_long|risk-off": {
-      "n": 115,
-      "wins": 30,
-      "sumR": -34.789586513655685
-    },
-    "rally_short|risk-on": {
-      "n": 608,
-      "wins": 193,
-      "sumR": -96.3214532841417
-    },
-    "near_breakout_long|risk-off": {
-      "n": 108,
-      "wins": 55,
-      "sumR": 31.217883384107832
-    },
     "near_breakdown_short|all": {
       "n": 608,
       "wins": 214,
-      "sumR": -22.44275835749151
+      "sumR": -22.442758357491538
     },
     "near_breakdown_short|risk-on": {
       "n": 465,
@@ -1853,32 +1829,57 @@
     "near_breakdown_short|risk-off": {
       "n": 143,
       "wins": 51,
-      "sumR": 8.527068699353151
+      "sumR": 8.527068699353155
     },
     "breakdown_short|risk-on": {
       "n": 347,
       "wins": 111,
       "sumR": -55.45977372750611
     },
+    "rally_short|risk-on": {
+      "n": 608,
+      "wins": 193,
+      "sumR": -105.04122978407295
+    },
     "overbought_short|all": {
       "n": 43,
       "wins": 14,
-      "sumR": -0.3446794821735448
+      "sumR": -0.3446794821735457
     },
     "overbought_short|risk-on": {
       "n": 41,
       "wins": 14,
       "sumR": 1.6553205178264543
     },
-    "breakout_long|risk-off": {
-      "n": 54,
+    "pullback_long|risk-off": {
+      "n": 115,
       "wins": 30,
-      "sumR": 24.17313416086842
+      "sumR": -34.789586513655685
+    },
+    "oversold_long|all": {
+      "n": 46,
+      "wins": 13,
+      "sumR": 14.941963077381155
+    },
+    "oversold_long|risk-on": {
+      "n": 35,
+      "wins": 11,
+      "sumR": 26.447085949210418
+    },
+    "near_breakout_long|risk-off": {
+      "n": 108,
+      "wins": 55,
+      "sumR": 31.217883384107832
     },
     "oversold_long|risk-off": {
       "n": 11,
       "wins": 2,
       "sumR": -11.505122871829267
+    },
+    "breakout_long|risk-off": {
+      "n": 55,
+      "wins": 30,
+      "sumR": 19.263543366060844
     },
     "overbought_short|risk-off": {
       "n": 2,
@@ -1896,20 +1897,14 @@
     {
       "date": "2026-12-15 13:30:00",
       "event": "Producer Price Index MoM (Nov)",
-      "estimate": -0.1,
+      "estimate": -0.2,
       "previous": 0.3
     },
     {
       "date": "2026-12-15 13:30:00",
       "event": "NY Empire State Manufacturing Index (Dec)",
-      "estimate": 10.3,
+      "estimate": 9.5,
       "previous": 7.8
-    },
-    {
-      "date": "2026-12-16 13:30:00",
-      "event": "Retail Sales Control Group MoM (Nov)",
-      "estimate": 0.3,
-      "previous": 0.6
     },
     {
       "date": "2026-12-16 13:30:00",
@@ -1919,21 +1914,27 @@
     },
     {
       "date": "2026-12-16 13:30:00",
-      "event": "Retail Sales Ex Autos MoM (Nov)",
-      "estimate": -0.1,
-      "previous": 0.6
-    },
-    {
-      "date": "2026-12-16 13:30:00",
       "event": "Retail Sales Ex Gas/Autos MoM (Nov)",
       "estimate": 0.2,
       "previous": 0.5
     },
     {
       "date": "2026-12-16 13:30:00",
+      "event": "Retail Sales Ex Autos MoM (Nov)",
+      "estimate": -0.1,
+      "previous": 0.6
+    },
+    {
+      "date": "2026-12-16 13:30:00",
       "event": "Retail Sales MoM (Nov)",
       "estimate": -0.1,
       "previous": 0.2
+    },
+    {
+      "date": "2026-12-16 13:30:00",
+      "event": "Retail Sales Control Group MoM (Nov)",
+      "estimate": 0.3,
+      "previous": 0.6
     },
     {
       "date": "2026-12-16 14:45:00",
@@ -1950,7 +1951,7 @@
     {
       "date": "2026-12-17 13:30:00",
       "event": "Housing Starts (Nov)",
-      "estimate": 1.255,
+      "estimate": 1.25,
       "previous": 1.309
     }
   ],
