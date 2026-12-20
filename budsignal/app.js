@@ -1814,7 +1814,10 @@
     const tickCell = (t) => (!t || t === '?') ? '<td class="no-ticker" title="No ticker in the disclosure (non-stock asset or basket)">—</td>' : `<td>${esc(t)}</td>`;
     $('intel-congress').innerHTML = (d.congress || []).map((g) =>
       `<tr><td>${esc(String(new Date(g.t).toISOString()).slice(0, 10))}</td>${tickCell(g.ticker)}<td>${esc(g.who)}</td><td class="${/p|buy/i.test(g.side) ? 'move-pos' : 'move-neg'}">${esc(g.side)}</td><td class="num">${esc(g.amount || '—').replace(/-/g, '-<wbr>')}</td></tr>`).join('') || emptyRow(5, srcMsg('congress'));
-    $('intel-insider').innerHTML = (d.insider || []).map((g) =>
+    // Rows dated >48h ahead are feed glitches (FMP has shipped 2028-dated
+    // disclosures); intel.mjs drops them at fetch time, this guards data
+    // published before that fix or any future regression.
+    $('intel-insider').innerHTML = (d.insider || []).filter((g) => g.t <= Date.now() + 2 * 86400000).map((g) =>
       `<tr><td>${esc(String(new Date(g.t).toISOString()).slice(0, 10))}</td>${tickCell(g.ticker)}<td>${esc(g.who)}</td><td class="${g.side === 'BUY' ? 'move-pos' : 'move-neg'}">${esc(g.side)}</td><td class="num">${g.usd != null ? '$' + fmtUsd(g.usd) : '—'}</td></tr>`).join('') || emptyRow(5, srcMsg('insider'));
   }
 
