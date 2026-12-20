@@ -66,13 +66,20 @@ async function fetchMacro() {
   throw new Error('calendar unavailable');
 }
 
+/* 2026-12-20: FMP occasionally ships disclosure rows with impossible
+   future transaction dates (a live batch led with 2028-10-15 and
+   2027-10-15 insider rows, which a date-sorted table pins to the top).
+   Disclosures are always about the past, so every mapper drops rows
+   dated more than 48h ahead (the slack covers feed/UTC clock skew). */
+const futureCutoff = () => Date.now() + 2 * 86400000;
+
 /* ---------- Congress trades via ORTEX (global us_government_trades) ---------- */
 
 export function mapGov(rows) {
   const out = [];
   for (const g of rows || []) {
     const t = Date.parse(String(pick(g, 'transactionDate', 'reportDate', 'date') || ''));
-    if (!Number.isFinite(t)) continue;
+    if (!Number.isFinite(t) || t > futureCutoff()) continue;
     const who = String(pick(g, 'filerName', 'politician', 'name') || 'unknown').slice(0, 40);
     const party = String(pick(g, 'party') || '').slice(0, 1); // R / D / I
     out.push({
@@ -93,7 +100,7 @@ export function mapCongressFmp(rows) {
   const out = [];
   for (const r of rows || []) {
     const t = Date.parse(String(pick(r, 'transactionDate', 'disclosureDate', 'dateRecieved') || ''));
-    if (!Number.isFinite(t)) continue;
+    if (!Number.isFinite(t) || t > futureCutoff()) continue;
     const who = String(pick(r, 'representative') ||
       `${r.firstName || ''} ${r.lastName || ''}`.trim() || 'unknown').slice(0, 40);
     out.push({
@@ -149,7 +156,7 @@ export function mapInsider(rows) {
   const out = [];
   for (const r of rows || []) {
     const t = Date.parse(String(pick(r, 'transactionDate', 'filingDate') || ''));
-    if (!Number.isFinite(t)) continue;
+    if (!Number.isFinite(t) || t > futureCutoff()) continue;
     const type = String(pick(r, 'transactionType', 'acquistionOrDisposition', 'acquisitionOrDisposition') || '?');
     const shares = +pick(r, 'securitiesTransacted', 'shares') || 0;
     const price = +pick(r, 'price') || 0;
@@ -240,7 +247,11 @@ const FIXTURES = {
     { transactionDate: '2026-10-02', symbol: 'MSFT', firstName: 'Jane', lastName: 'Senator', type: 'Purchase', amount: '$15,001 - $50,000' },
     { transactionDate: '2026-10-01', symbol: 'NVDA', representative: 'John Rep', type: 'Sale (Partial)', amount: '$1,001 - $15,000' },
   ],
-  insider: [{ transactionDate: '2026-09-24', symbol: 'NVDA', reportingName: 'SOME EXEC', transactionType: 'S-Sale', securitiesTransacted: 1000, price: 190 }],
+  insider: [
+    { transactionDate: '2026-09-24', symbol: 'NVDA', reportingName: 'SOME EXEC', transactionType: 'S-Sale', securitiesTransacted: 1000, price: 190 },
+    // Impossible future date (seen live from FMP, 2026-12-20) — must be dropped.
+    { transactionDate: new Date(Date.now() + 400 * 86400000).toISOString().slice(0, 10), symbol: 'RAVE', reportingName: 'BOGUS DATE', transactionType: 'S-Sale', securitiesTransacted: 1, price: 1 },
+  ],
   poly: [{ question: 'Will the Fed cut rates in October?', outcomePrices: '["0.62","0.38"]', volumeNum: 1234567, endDate: new Date(Date.now() + 30 * 86400000).toISOString() }, { question: 'Will X win the 2028 election?', outcomePrices: '["0.01","0.99"]', volumeNum: 99999999, endDate: '2028-11-07T00:00:00Z' }],
 };
 
