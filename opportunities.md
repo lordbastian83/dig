@@ -4,61 +4,61 @@
 - **Setup:** Sagging onto 20-day low, score 60; setup history 40% / +0.13R (n=136)
 - **Plan:** Sell Stop order, 1 CFD (Saxo shorts US stocks via CFDs) at 87.59, good for 3 sessions (cancel if not filled); attach Stop-Loss 94.15 and Take-Profit 74.48.
 - **Money:** ≈ £69 position, £5.1 at risk, £10.3 if the target hits
-- **Why:** underperforming SPY by 15.7% over 20d; StockTwits 40% bullish of 10 votes; news negative (-3); TradingView ideas 12 long / 5 short
+- **Why:** underperforming SPY by 15.7% over 20d; StockTwits 40% bullish of 10 votes; news negative (-4); TradingView ideas 12 long / 5 short
 - **ORTEX:** — · **TradingView ideas:** 12 long / 5 short
-- **Social:** StockTwits 40% bullish (4/10 votes, 27 posts in 3d) · Reddit: not in the top 100 discussed
+- **Social:** StockTwits 40% bullish (4/10 votes, 25 posts in 3d) · Reddit: not in the top 100 discussed
   - Bearish: $LULU Burry tricked y&#39;all
   - Bullish: $LULU good summary https://www.youtube.com/watch?v=SXuRpeL-vbU
   - Bearish: $LULU Checked the weekend Chart Read on ₿ull Board after Friday&#39;s close and still all 
 - **Latest headlines:**
   - Lulu's Fashion Lounge Stock: 3 Key Takeaways Investors Should Know (The Motley Fool)
-  - lululemon athletica inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - LULU (prnewswire.com)
+  - LULU Stock Drop Investor Notice: Lululemon's 17% Stock Drop after Growth Issues Disclosed Triggers Securities Fraud Class Action – Contact BFA Law (globenewswire.com)
+  - lululemon athletica inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - LULU (gurufocus.com)
   - LULU Investors Have Opportunity to Lead lululemon athletica inc. Securities Fraud Lawsuit with SBS Law (prnewswire.com)
   - LULU EQUITY ACTION REMINDER: Faruqi & Faruqi, LLP Reminds lululemon (LULU) Investors of Securities Class Action Lawsuit Deadline on January 4, 2027 (newsfilecorp.com)
   - LULU DEADLINE: ROSEN, HIGHLY REGARDED INVESTOR COUNSEL, Encourages lululemon athletica inc. Investors with Losses in Excess of $100K to Secure Counsel Before Important Deadline in Securities Class Action - LULU (newsfilecorp.com)
-  - LULU Stock Slips Overnight: BMO Capital Sees 32% Downside For Lululemon Even As It Begins New CEO-Led Reset (Stocktwits)
 
-Universe 122 symbols (core + today's movers + upcoming large-cap earnings). Market regime: **risk-off** (SPY not above its 200-day with 20 > 50 EMA). Sizing: £1000 account, 1% risk (£10) per trade, GBPUSD 1.2777, no leverage.
+Universe 122 symbols (core + today's movers + upcoming large-cap earnings). Market regime: **risk-off** (SPY not above its 200-day with 20 > 50 EMA). Sizing: £1000 account, 1% risk (£10) per trade, GBPUSD 1.2783, no leverage.
 ORTEX short data + stock/short scores on 5 symbols (~23 credits).
 
 ## Macro
 - **S&P 500 (SPY)** 727.39 (+1.15%), trend mixed, RSI 51, 20d +1.6%
 - **Nasdaq 100 (QQQ)** 677.90 (+1.57%), trend mixed, RSI 56, 20d +5.1%
-- **FTSE 100** 10684.84 (+0.84%), trend mixed, RSI 48, 20d +3.3%
-- **Euro Stoxx 50** 6120.59 (+1.15%), trend mixed, RSI 50, 20d +3.0%
-- **Brent** 87.78 (-2.49%), trend mixed, RSI 43, 20d -5.2%
+- **FTSE 100** 10727.56 (+0.40%), trend up, RSI 50, 20d +2.4%
+- **Euro Stoxx 50** 6172.11 (+0.84%), trend up, RSI 53, 20d +1.6%
+- **Brent** 88.21 (-2.01%), trend mixed, RSI 44, 20d -4.7%
 - **WTI proxy (USO)** 136.62 (+0.44%), trend mixed, RSI 48, 20d -1.1%
-- **Gold** 3677.90 (-1.52%), trend down, RSI 43, 20d -0.2%
+- **Gold** 3653.20 (-0.67%), trend down, RSI 42, 20d +3.9%
 - **20y Treasuries (TLT)** 80.34 (-0.30%), trend down, RSI 45, 20d -0.0%
 
 **High-impact US data, next 7 days**
 - 2026-12-22 13:15:00 ADP Employment Change (Dec)
-- 2026-12-23 13:30:00 Personal Income MoM (Nov) (est 0.3, prev 0.7)
-- 2026-12-23 13:30:00 Durable Goods Orders MoM (Nov) (est 0.1, prev 0.2)
+- 2026-12-23 13:30:00 Core PCE Price Index MoM (Nov) (est 0.2, prev 0.3)
 - 2026-12-23 13:30:00 Durable Goods Orders Ex Transp MoM (Nov) (est 0.3, prev 0.5)
 - 2026-12-23 13:30:00 Core PCE Price Index YoY (Nov) (est 3.3, prev 3.3)
+- 2026-12-23 13:30:00 Personal Income MoM (Nov) (est 0.3, prev 0.7)
 - 2026-12-23 13:30:00 Durable Goods Orders Ex Defense MoM (Nov) (est 0.2, prev 0.4)
+- 2026-12-23 13:30:00 Durable Goods Orders MoM (Nov) (est 0.1, prev 0.2)
 - 2026-12-23 13:30:00 Personal Spending MoM (Nov) (est 0.3, prev 0.3)
-- 2026-12-23 13:30:00 Core PCE Price Index MoM (Nov) (est 0.2, prev 0.3)
 - 2026-12-23 15:00:00 New Home Sales MoM (Nov) (est -5.8, prev 14.2)
 - 2026-12-23 15:00:00 New Home Sales (Nov) (est 0.66, prev 0.701)
-- 2026-12-24 13:30:00 Jobless Claims 4-Week Average (Dec/19) (est 186, prev 187)
-- 2026-12-24 13:30:00 Continuing Jobless Claims (Dec/12) (est 1695, prev 1683)
 - 2026-12-24 13:30:00 Initial Jobless Claims (Dec/19) (est 190, prev 181)
+- 2026-12-24 13:30:00 Continuing Jobless Claims (Dec/12) (est 1695, prev 1683)
+- 2026-12-24 13:30:00 Jobless Claims 4-Week Average (Dec/19) (est 186, prev 187)
 - 2026-12-28 13:30:00 Goods Trade Balance (Nov) (est -0.16, prev -149.7)
 
 ## Actionable longs (setup expectancy >= +0.05R over 100+ trades)
 | # | Symbol | Setup | Score | Close | Entry | Stop | Target | Shares | Cost £ | Risk £ | Setup history (win / exp) | ORTEX (SI 3w Δ, borrow, scores) | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | **SHOP** | Coiling under 20-day high (stop order) | 50 | 165.71 | 172.50 | 159.08 | 199.33 | too big | 0 | 0.0 | 47% / +0.19R (n=108) | — | outperforming SPY by 24.0% over 20d; volume 1.9x average; TradingView ideas 14 long / 1 short |
-| 2 | **NET** | Coiling under 20-day high (stop order) | 30 | 374.83 | 390.27 | 352.03 | 466.76 | too big | 0 | 0.0 | 47% / +0.19R (n=108) | — | outperforming SPY by 21.8% over 20d; StockTwits 93% bullish (crowded, contrarian caution); TradingView ideas 9 long / 7 short |
+| 1 | **SHOP** | Coiling under 20-day high (stop order) | 53 | 165.71 | 172.50 | 159.08 | 199.33 | too big | 0 | 0.0 | 47% / +0.19R (n=108) | — | outperforming SPY by 24.0% over 20d; volume 1.9x average; news positive (+1); TradingView ideas 14 long / 1 short |
+| 2 | **NET** | Coiling under 20-day high (stop order) | 30 | 374.83 | 390.27 | 352.03 | 466.76 | too big | 0 | 0.0 | 47% / +0.19R (n=108) | — | outperforming SPY by 21.8% over 20d; StockTwits 93% bullish (crowded, contrarian caution); Reddit #87 most-discussed (2 mentions, 2.0x yesterday); TradingView ideas 9 long / 7 short |
 
 ## Actionable shorts (setup expectancy >= +0.05R over 100+ trades)
 | # | Symbol | Setup | Score | Close | Entry | Stop | Target | Shares | Cost £ | Risk £ | Setup history (win / exp) | ORTEX (SI 3w Δ, borrow, scores) | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | **LULU** | Sagging onto 20-day low (stop order) | 60 | 90.66 | 87.59 | 94.15 | 74.48 | 1 | 69 | 5.1 | 40% / +0.13R (n=136) | — | underperforming SPY by 15.7% over 20d; StockTwits 40% bullish of 10 votes; news negative (-3); TradingView ideas 12 long / 5 short |
-| 2 | **SOXS** | Sagging onto 20-day low (stop order) | 38 | 32.47 | 31.60 | 45.35 | 4.107 | too big | 0 | 0.0 | 40% / +0.13R (n=136) | — | underperforming SPY by 50.2% over 20d; StockTwits 67% bullish of 6 votes; TradingView ideas 16 long / 1 short |
-| 3 | **NVO** | Sagging onto 20-day low (stop order) | 19 | 38.49 | 37.70 | 39.27 | 34.55 | 8 | 236 | 9.9 | 40% / +0.13R (n=136) | — | volume 1.9x average; StockTwits 91% bullish of 11 votes; Reddit #77 most-discussed (2 mentions, 2.0x yesterday); news positive (+7); TradingView ideas 17 long / 2 short |
+| 1 | **LULU** | Sagging onto 20-day low (stop order) | 60 | 90.66 | 87.59 | 94.15 | 74.48 | 1 | 69 | 5.1 | 40% / +0.13R (n=136) | — | underperforming SPY by 15.7% over 20d; StockTwits 40% bullish of 10 votes; news negative (-4); TradingView ideas 12 long / 5 short |
+| 2 | **SOXS** | Sagging onto 20-day low (stop order) | 39 | 32.47 | 31.60 | 45.35 | 4.107 | too big | 0 | 0.0 | 40% / +0.13R (n=136) | — | underperforming SPY by 50.2% over 20d; StockTwits 63% bullish of 8 votes; TradingView ideas 16 long / 1 short |
+| 3 | **NVO** | Sagging onto 20-day low (stop order) | 19 | 38.49 | 37.70 | 39.27 | 34.55 | 8 | 236 | 9.8 | 40% / +0.13R (n=136) | — | volume 1.9x average; StockTwits 90% bullish of 10 votes; Reddit #61 most-discussed (3 mentions, 3.0x yesterday); news positive (+7); TradingView ideas 17 long / 2 short |
 
 ## Watch only (setup fired but has no measured edge)
 - ▲ **PANW** 20-day breakout, score 60, trigger 487.45 — history 54% / +0.41R (n=54); outperforming SPY by 33.1% over 20d; volume 1.7x average
