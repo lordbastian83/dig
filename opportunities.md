@@ -1,57 +1,57 @@
 # Opportunity scan — 2026-12-22
 
 ## ⭐ Best trade to execute: LONG CCL
-- **Setup:** Coiling under 20-day high, score 49; setup history 48% / +0.20R (n=107)
+- **Setup:** Coiling under 20-day high, score 48; setup history 48% / +0.20R (n=107)
 - **Plan:** Buy Stop order, 7 shares at 31.82, good for 3 sessions (cancel if not filled); attach Stop-Loss 30.19 and Take-Profit 35.09.
-- **Money:** ≈ £175 position, £9.0 at risk, £17.9 if the target hits
-- **Why:** outperforming SPY by 10.9% over 20d; StockTwits 88% bullish of 8 votes; news positive (+3); TradingView ideas 12 long / 5 short
+- **Money:** ≈ £174 position, £8.9 at risk, £17.9 if the target hits
+- **Why:** outperforming SPY by 10.9% over 20d; StockTwits 75% bullish of 8 votes; news positive (+3); TradingView ideas 12 long / 5 short
 - **ORTEX:** — · **TradingView ideas:** 12 long / 5 short
-- **Social:** StockTwits 88% bullish (7/8 votes, 30 posts in 3d) · Reddit: not in the top 100 discussed
+- **Social:** StockTwits 75% bullish (6/8 votes, 30 posts in 3d) · Reddit: not in the top 100 discussed
+  - Bearish: $CCL $28
   - Bullish: $CCL upgrades are coming in. 😊
   - Bullish: $PBR $SON Y $VFC $RBLX $CCL
-  - Bullish: $CCL Need to hold $31
 - **Latest headlines:**
   - CCL Dec 2026 24.500 put (CCL261218P00024500) Stock Historical Prices & Data - Yahoo Finance (Yahoo! Finance Canada)
   - Carnival Stock Forecast – Goldman Sachs Raises Price Target to $40, Calls CCL a Top Pick for 2027 (TipRanks)
-  - CCL Industries Inc. Cl B stock rises Monday, still underperforms market (MarketWatch)
   - Carnical Analysis - Will CCL Head Lower? - Carnival (NYSE:CCL) (Benzinga)
   - CCL Maintained at Outperform by Mizuho, PT Raised to $42 (GuruFocus)
   - Carnival announces nearly two-thirds of 2027 cruises already sold — despite ‘historic high prices' (nypost.com)
+  - CCL, to January 12: The Balcony Upgrade (Quantisnow)
 
-Universe 116 symbols (core + today's movers + upcoming large-cap earnings). Market regime: **risk-off** (SPY not above its 200-day with 20 > 50 EMA). Sizing: £1000 account, 1% risk (£10) per trade, GBPUSD 1.2743, no leverage.
+Universe 116 symbols (core + today's movers + upcoming large-cap earnings). Market regime: **risk-off** (SPY not above its 200-day with 20 > 50 EMA). Sizing: £1000 account, 1% risk (£10) per trade, GBPUSD 1.2791, no leverage.
 ORTEX short data + stock/short scores on 5 symbols (~23 credits).
 
 ## Macro
 - **S&P 500 (SPY)** 731.48 (+0.56%), trend mixed, RSI 53, 20d +6.0%
 - **Nasdaq 100 (QQQ)** 677.99 (+0.01%), trend mixed, RSI 56, 20d +11.4%
-- **FTSE 100** 10753.45 (+0.64%), trend up, RSI 51, 20d +2.6%
-- **Euro Stoxx 50** 6160.26 (+0.65%), trend up, RSI 52, 20d +1.4%
-- **Brent** 88.36 (-2.48%), trend mixed, RSI 44, 20d -1.1%
+- **FTSE 100** 10778.96 (+0.24%), trend up, RSI 52, 20d +3.0%
+- **Euro Stoxx 50** 6169.65 (+0.15%), trend up, RSI 53, 20d +2.8%
+- **Brent** 90.37 (-0.26%), trend mixed, RSI 48, 20d +1.1%
 - **WTI proxy (USO)** 137.94 (+0.97%), trend mixed, RSI 49, 20d -1.2%
-- **Gold** 3613.70 (-0.61%), trend down, RSI 40, 20d -1.0%
+- **Gold** 3599.30 (-1.01%), trend down, RSI 39, 20d -1.4%
 - **20y Treasuries (TLT)** 79.98 (-0.45%), trend down, RSI 42, 20d -1.8%
 
 **High-impact US data, next 7 days**
 - 2026-12-22 13:15:00 ADP Employment Change (Dec)
-- 2026-12-23 13:30:00 Durable Goods Orders Ex Transp MoM (Nov) (est 0.4, prev 0.5)
 - 2026-12-23 13:30:00 Personal Spending MoM (Nov) (est 0.3, prev 0.3)
 - 2026-12-23 13:30:00 Durable Goods Orders MoM (Nov) (est -0.5, prev 0.2)
 - 2026-12-23 13:30:00 Durable Goods Orders Ex Defense MoM (Nov) (est 0.2, prev 0.4)
-- 2026-12-23 13:30:00 Core PCE Price Index YoY (Nov) (est 3.3, prev 3.3)
 - 2026-12-23 13:30:00 Core PCE Price Index MoM (Nov) (est 0.2, prev 0.3)
 - 2026-12-23 13:30:00 Personal Income MoM (Nov) (est 0.3, prev 0.7)
-- 2026-12-23 15:00:00 New Home Sales MoM (Nov) (est -5.8, prev 14.2)
+- 2026-12-23 13:30:00 Core PCE Price Index YoY (Nov) (est 3.3, prev 3.3)
+- 2026-12-23 13:30:00 Durable Goods Orders Ex Transp MoM (Nov) (est 0.4, prev 0.5)
 - 2026-12-23 15:00:00 New Home Sales (Nov) (est 0.66, prev 0.701)
-- 2026-12-24 13:30:00 Continuing Jobless Claims (Dec/12) (est 1695, prev 1683)
+- 2026-12-23 15:00:00 New Home Sales MoM (Nov) (est -5.8, prev 14.2)
 - 2026-12-24 13:30:00 Initial Jobless Claims (Dec/19) (est 190, prev 181)
 - 2026-12-24 13:30:00 Jobless Claims 4-Week Average (Dec/19) (est 186, prev 187)
+- 2026-12-24 13:30:00 Continuing Jobless Claims (Dec/12) (est 1695, prev 1683)
 - 2026-12-28 13:30:00 Goods Trade Balance (Nov) (est -0.16, prev -149.7)
 
 ## Actionable longs (setup expectancy >= +0.05R over 100+ trades)
 | # | Symbol | Setup | Score | Close | Entry | Stop | Target | Shares | Cost £ | Risk £ | Setup history (win / exp) | ORTEX (SI 3w Δ, borrow, scores) | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | **PANW** | Coiling under 20-day high (stop order) | 52 | 493.26 | 504.75 | 467.19 | 579.87 | too big | 0 | 0.0 | 48% / +0.20R (n=107) | — | outperforming SPY by 37.6% over 20d; StockTwits 60% bullish of 5 votes; Reddit #47 most-discussed (7 mentions, 3.5x yesterday); news positive (+2); TradingView ideas 14 long / 5 short |
-| 2 | **CCL** | Coiling under 20-day high (stop order) | 49 | 31.09 | 31.82 | 30.19 | 35.09 | 7 | 175 | 9.0 | 48% / +0.20R (n=107) | — | outperforming SPY by 10.9% over 20d; StockTwits 88% bullish of 8 votes; news positive (+3); TradingView ideas 12 long / 5 short |
+| 1 | **CCL** | Coiling under 20-day high (stop order) | 48 | 31.09 | 31.82 | 30.19 | 35.09 | 7 | 174 | 8.9 | 48% / +0.20R (n=107) | — | outperforming SPY by 10.9% over 20d; StockTwits 75% bullish of 8 votes; news positive (+3); TradingView ideas 12 long / 5 short |
+| 2 | **PANW** | Coiling under 20-day high (stop order) | 48 | 493.26 | 504.75 | 467.19 | 579.87 | too big | 0 | 0.0 | 48% / +0.20R (n=107) | — | outperforming SPY by 37.6% over 20d; StockTwits 17% bullish of 6 votes; Reddit #47 most-discussed (7 mentions, 2.3x yesterday); news positive (+2); TradingView ideas 14 long / 5 short |
 
 ## Actionable shorts (setup expectancy >= +0.05R over 100+ trades)
 _None today — short setups have not shown an edge on this universe in the current regime._
@@ -69,7 +69,7 @@ _None today — short setups have not shown an edge on this universe in the curr
 - ▼ **IWM** Bear-market rally into resistance, score 27, trigger 265.73 — history 29% / -0.26R (n=179)
 
 ## Your holdings
-- **AMC** 3.530: trend up, RSI 55, 20d 37.4%, trailing stop idea 3.149 (22d high close − 3 ATR); ORTEX —
+- **AMC** 3.530: trend up, RSI 55, 20d 37.4%, trailing stop idea 3.147 (22d high close − 3 ATR); ORTEX —
 - **SNDL** 1.230: trend down, RSI 39, 20d 5.1%, trailing stop idea 1.167 (22d high close − 3 ATR); ORTEX —
 
 ## Large-cap earnings, next 14 days
