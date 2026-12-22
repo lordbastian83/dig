@@ -1961,7 +1961,7 @@
   // 2026-11-25: + secures (plural-verb form only, like "pops": bare "secure"
   // would tag "secure messaging") — read in "American Bitcoin secures
   // $150 million loan" in that day's live batch.
-  const LEX_POS = /\b(rall(?:y|ies|ied|ying)|surg(?:e|es|ed|ing)|gain(?:s|ed)?|jump(?:s|ed)?|beat[s]?|record (?:\w+ )?(?:highs?|profits?|revenue)|profits? (?:nearly |almost )?(?:double[sd]?|triple[sd]?)|boost(?:s|ed)?|upgrade[sd]?|soar(?:s|ed|ing)?|rise[sn]?|rising|rose|strong(?:er)?|growth|bullish|optimis\w+|ease[sd]?|climb(?:s|ed)?|rebound(?:s|ed)?|recover\w*|higher|pops|boom(?:s|ing)?|milestone[s]?|success(?:ful|fully)?|enthusiasm|secures|triumph[s]?|pay(?:s|ing)? off|paid off|improv(?:e|es|ed|ing)|surprise[sd]? to the upside|resilien(?:ce|t)|trounc(?:e|es|ed|ing)|reassur(?:e|es|ed|ing|ance|ances))\b/gi;
+  const LEX_POS = /\b(rall(?:y|ies|ied|ying)|surg(?:e|es|ed|ing)|gain(?:s|ed)?|jump(?:s|ed)?|beat[s]?|record (?:\w+ )?(?:highs?|profits?|revenue)|profits? (?:nearly |almost )?(?:double[sd]?|triple[sd]?)|boost(?:s|ed)?|upgrade[sd]?|soar(?:s|ed|ing)?|rise[sn]?|rising|rose|strong(?:er)?|growth|bullish|optimis\w+|ease[sd]?|climb(?:s|ed)?|rebound(?:s|ed)?|recover\w*|higher|pops|boom(?:s|ing)?|milestone[s]?|success(?:ful|fully)?|enthusiasm|secures|triumph[s]?|pay(?:s|ing)? off|paid off|improv(?:e|es|ed|ing)|surprise[sd]? to the upside|resilien(?:ce|t)|trounc(?:e|es|ed|ing)|reassur(?:e|es|ed|ing|ance|ances)|turnaround[s]?|windfall[s]?)\b/gi;
   // 2026-11-09: the Nvidia probe story dominated the batch and was
   // lexicon-silent — added scandal, probe/probing, investigat-, setback,
   // shutdown, threat(s/en-). All 8 tagged headlines were read in context.
@@ -2097,6 +2097,20 @@
   // flips by metric). "eerie" and "disinformation" were considered and
   // left out (tone words, not market direction). Every added word was
   // read in a headline of that day's live batch.
+  // 2026-12-22: the Nike-Durant termination, ASML "in the firing line"
+  // and the Dunesday expectations miss were lexicon-silent — added
+  // terminat(e/es/ed/ing/ion/ions), the phrase in the firing line,
+  // cautious(ly) (risk-appetite word: "cautious consumer spending"),
+  // and the negation-anchored phrase didn't/doesn't/don't live up to
+  // (bare "live up to" stays out: "lives up to the hype" is positive —
+  // guard verified). Positive side gained turnaround(s) ("Wall Street's
+  // remarkable turnaround") and windfall(s) ("Record 2026 Windfall").
+  // Rejected with in-batch evidence: "truce" (the Crimea-bridge war
+  // headline ends "Ahead of Holiday Truce" and must not read +1),
+  // "jolt" (direction depends on source: "much-needed jolt" is good,
+  // "jolted by fears" is bad) and "heats up" (a race heating up is
+  // good, inflation heating up is bad). Every added word was read in a
+  // headline of that day's live batch.
   // 2026-12-21: "Asian stocks rallied" exposed a participle gap — rally
   // widened to rall(y/ies/ied/ying) like surge/soar. Also silent and
   // one-sided: resilien(ce/t) ("signs of market resilience"),
@@ -2112,7 +2126,7 @@
   // widened to death cross(es); that headline now nets 0 (death crosses
   // + resilience), matching its explicitly mixed framing. Every added
   // word was read in a headline of that day's live batch.
-  const LEX_NEG =/\b(fall(?:s|ing)?|fell|drop(?:s|ped)?|slump(?:s|ed)?|plunge[sd]?|miss(?:es|ed)?|cut[s]?|downgrade[sd]?|fear[s]?|weak\w*|recession|crash\w*|bearish|tumble[sd]?|warn(?:s|ing|ings)?|strike[s]?|sanction[s]?|sell-?off|slide[s]?|slid|loss(?:es)?|declin(?:e|es|ed|ing)|worr\w+|crisis|lower|hack(?:s|ed|er|ers)?|breach(?:es|ed)?|stolen|theft|worst|despair|concern(?:s|ed)?|shrink(?:s|ing)?|shrank|resign(?:s|ed|ation)?|downward|sink(?:s|ing)?|sank|rattle[sd]?|disaster[s]?|falter(?:s|ed|ing)?|slip(?:s|ped|ping)?|crunch|freefall|crush(?:ed|ing)|retreat(?:s|ed)?|depress\w*|scandal[s]?|probe[sd]?|probing|investigat\w*|setback[s]?|shutdown[s]?|threat(?:s|en|ens|ened|ening)?|oust(?:s|ed|ing)?|turmoil|outage[s]?|slash(?:es|ed|ing)?|dip(?:s|ped)|stumble[sd]?|disappoint(?:s|ed|ing|ment)?|outflow[s]?|attack(?:s|ed|ing)?|war[s]?|headwind[s]?|bleak|losing|(?<!think[ -])tank(?:s|ed|ing)|correction[s]?|drain(?:s|ed|ing)?|fraud[s]?|convict(?:s|ed|ion|ions)?|scrutiny|(?:break(?:s)?|broke|close[sd]?) below|pull(?:s|ed|ing)? the plug|bankrupt(?:cy|cies)?|fail(?:s|ed|ing|ure|ures)?|deadlock(?:s|ed)?|death cross(?:es)?|cutting(?![ -]edge)|los(?:e|es|t)|(?<!short[ -])squeez(?:e|es|ed|ing)|lawsuit[s]?|illegal|scare[sd]?|loom(?:s|ed|ing)|hobble[sd]?|takes? (?:a|another) hit|nosedive[sd]?|margin call[s]?|stress(?:es|ed)?(?![ -]test)|sentenced|prison[s]?|crackdown[s]?|shortage[s]?|blackout[s]?|cyber-?attack[s]?|stall(?:s|ed)?|drubbing|brac(?:e|es|ed|ing) for|smuggl(?:e|es|ed|ing|er|ers)|conspirac(?:y|ies)|wipe[sd]? out|kill(?:s|ed)|deadly|quarantine[sd]?|pain|rout[s]?|perfect storm[s]?|bleed(?:s|ing)?(?![ -]edge)|bled|struggl(?:e|es|ed|ing)|fade[sd]?|in limbo|harsh(?:er|est)?|regret(?:s|ted|ting)?|pull(?:s|ed|ing)? out (?:of|from)|deteriorat(?:e|es|ed|ing|ion)|disruption[s]?|cash-?strapped|bust[s]?|under fire|starv(?:e|es|ed|ing)|tricky|blacklist(?:s|ed|ing)?|backlash(?:es)?|subdued|fatal(?:ly)?|pan(?:s|ned)(?![ -]out)|abort(?:s|ed|ing)?|skepticism)\b/gi;
+  const LEX_NEG =/\b(fall(?:s|ing)?|fell|drop(?:s|ped)?|slump(?:s|ed)?|plunge[sd]?|miss(?:es|ed)?|cut[s]?|downgrade[sd]?|fear[s]?|weak\w*|recession|crash\w*|bearish|tumble[sd]?|warn(?:s|ing|ings)?|strike[s]?|sanction[s]?|sell-?off|slide[s]?|slid|loss(?:es)?|declin(?:e|es|ed|ing)|worr\w+|crisis|lower|hack(?:s|ed|er|ers)?|breach(?:es|ed)?|stolen|theft|worst|despair|concern(?:s|ed)?|shrink(?:s|ing)?|shrank|resign(?:s|ed|ation)?|downward|sink(?:s|ing)?|sank|rattle[sd]?|disaster[s]?|falter(?:s|ed|ing)?|slip(?:s|ped|ping)?|crunch|freefall|crush(?:ed|ing)|retreat(?:s|ed)?|depress\w*|scandal[s]?|probe[sd]?|probing|investigat\w*|setback[s]?|shutdown[s]?|threat(?:s|en|ens|ened|ening)?|oust(?:s|ed|ing)?|turmoil|outage[s]?|slash(?:es|ed|ing)?|dip(?:s|ped)|stumble[sd]?|disappoint(?:s|ed|ing|ment)?|outflow[s]?|attack(?:s|ed|ing)?|war[s]?|headwind[s]?|bleak|losing|(?<!think[ -])tank(?:s|ed|ing)|correction[s]?|drain(?:s|ed|ing)?|fraud[s]?|convict(?:s|ed|ion|ions)?|scrutiny|(?:break(?:s)?|broke|close[sd]?) below|pull(?:s|ed|ing)? the plug|bankrupt(?:cy|cies)?|fail(?:s|ed|ing|ure|ures)?|deadlock(?:s|ed)?|death cross(?:es)?|cutting(?![ -]edge)|los(?:e|es|t)|(?<!short[ -])squeez(?:e|es|ed|ing)|lawsuit[s]?|illegal|scare[sd]?|loom(?:s|ed|ing)|hobble[sd]?|takes? (?:a|another) hit|nosedive[sd]?|margin call[s]?|stress(?:es|ed)?(?![ -]test)|sentenced|prison[s]?|crackdown[s]?|shortage[s]?|blackout[s]?|cyber-?attack[s]?|stall(?:s|ed)?|drubbing|brac(?:e|es|ed|ing) for|smuggl(?:e|es|ed|ing|er|ers)|conspirac(?:y|ies)|wipe[sd]? out|kill(?:s|ed)|deadly|quarantine[sd]?|pain|rout[s]?|perfect storm[s]?|bleed(?:s|ing)?(?![ -]edge)|bled|struggl(?:e|es|ed|ing)|fade[sd]?|in limbo|harsh(?:er|est)?|regret(?:s|ted|ting)?|pull(?:s|ed|ing)? out (?:of|from)|deteriorat(?:e|es|ed|ing|ion)|disruption[s]?|cash-?strapped|bust[s]?|under fire|starv(?:e|es|ed|ing)|tricky|blacklist(?:s|ed|ing)?|backlash(?:es)?|subdued|fatal(?:ly)?|pan(?:s|ned)(?![ -]out)|abort(?:s|ed|ing)?|skepticism|terminat(?:e|es|ed|ing|ion|ions)|in the firing line|cautious(?:ly)?|(?:did|does|do)n[\u2019']t live up to)\b/gi;
   const MKT_TAGS = [
     ['GOLD', /\bgold\b|\bxau\b|bullion/i],
     ['OIL', /\boil\b|crude|opec|\bwti\b|brent|petroleum|\beia\b|\blng\b|gasoline|diesel|natural gas/i],
