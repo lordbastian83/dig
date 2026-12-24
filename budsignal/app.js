@@ -53,6 +53,18 @@
     v.toLocaleString('en-US', { minimumFractionDigits: digits, maximumFractionDigits: digits });
   // Adaptive decimals so sub-dollar assets (XRP) and FX stay readable.
   const fmtPrice = (v) => fmtUsd(v, v >= 1000 ? 0 : v >= 10 ? 2 : 4);
+  // Signed £ display. Whole pounds normally, but sub-pound values keep
+  // pence so a sign never sits on a rounded zero ("−£0"); a true zero
+  // after rounding drops the sign entirely.
+  const fmtGbpSigned = (v) => {
+    const d = Math.abs(v) < 0.995 ? 2 : 0;
+    const s = fmtUsd(Math.abs(v), d);
+    if (parseFloat(s.replace(/,/g, '')) === 0) return '£0';
+    return (v >= 0 ? '+£' : '−£') + s;
+  };
+  // The numeric value fmtGbpSigned displays, at the same precision, so a
+  // total summed from these can never disagree with the cells on screen.
+  const gbpAsDisplayed = (v) => (Math.abs(v) < 0.995 ? Math.round(v * 100) / 100 : Math.round(v));
   const fmtPct = (v) => `${v >= 0 ? '+' : ''}${v.toFixed(2)}%`;
   const fmtTime = (t) => {
     const d = new Date(t);
@@ -1221,9 +1233,9 @@
       const funded = E.fundedSide(r) && (r.strategy === 'swing' || r.strategy === 'scalp' ||
         (r.strategy === 'breakout' && edgeStatus?.assets?.[r.asset]?.edge === true));
       const gbp = R != null && funded ? acctGbp() * 0.01 * E.riskMultiplier(r) * R : null;
-      // rounded to the pound BEFORE summing, so the total always equals the
-      // sum of the £ cells as they are displayed
-      if (funded) { fundedN++; if (gbp != null) fundedGbp += Math.round(gbp); else fundedUnmarked++; }
+      // rounded to display precision BEFORE summing, so the total always
+      // equals the sum of the £ cells as they are displayed
+      if (funded) { fundedN++; if (gbp != null) fundedGbp += gbpAsDisplayed(gbp); else fundedUnmarked++; }
       // live chandelier level, replayed from the row's own entry/stop over
       // the stream's candles (4h breakout, daily swing). Scalp runs on 1h
       // candles the sweep doesn't carry; cross exits are target/stop with a
@@ -1247,7 +1259,7 @@
         <td class="num"${stopNow ? ` title="chandelier ratcheted from the initial stop $${fmtPrice(r.stop)} over closed candles${stopNow.hit ? ' — a closed candle already traded through it; the ledger resolves this row on its next run' : ''}"` : ''}>${stopNow ? '$' + fmtPrice(stopNow.stop) + (stopNow.hit ? ' <span class="move-neg">hit</span>' : '') : '—'}</td>
         <td class="num ${movePct != null ? cls(movePct) : ''}">${movePct != null ? fmtPct(movePct) : '—'}</td>
         <td class="num ${R != null ? cls(R) : ''}">${R != null ? (R >= 0 ? '+' : '') + R.toFixed(2) + 'R' : '—'}</td>
-        <td class="num ${gbp != null ? cls(gbp) : ''}">${gbp != null ? (gbp >= 0 ? '+£' : '−£') + fmtUsd(Math.abs(gbp)) : '—'}</td>
+        <td class="num ${gbp != null ? cls(gbp) : ''}">${gbp != null ? fmtGbpSigned(gbp) : '—'}</td>
         <td class="num${ageH > maxHoldH(r) ? ' move-neg' : ''}" title="time in trade vs this stream's hard-exit window${ageH > maxHoldH(r) ? ' — past the window by wall clock. Windows count CLOSED candles, so market breaks (nights, weekends) stretch the hours: the stream closes this once the window\'s final candle closes and the next run records it' : ''}">${ageH < 48 ? ageH.toFixed(0) + 'h' : (ageH / 24).toFixed(1) + 'd'} <span class="radar-dist">/ ${maxHoldH(r) >= 48 ? maxHoldH(r) / 24 + 'd' : maxHoldH(r) + 'h'}</span></td>
       </tr>`;
     }).join('') + (() => {
@@ -1258,7 +1270,7 @@
       if (!fundedN) return '';
       const marked = fundedN - fundedUnmarked;
       return `<tr><td colspan="10" class="table-empty">Open funded P&amp;L: ${marked
-        ? `<span class="${fundedGbp >= 0 ? 'move-pos' : 'move-neg'}">${fundedGbp >= 0 ? '+£' : '−£'}${fmtUsd(Math.abs(fundedGbp))}</span> at current marks across ${marked} funded position${marked > 1 ? 's' : ''}`
+        ? `<span class="${fundedGbp >= 0 ? 'move-pos' : 'move-neg'}">${fmtGbpSigned(fundedGbp)}</span> at current marks across ${marked} funded position${marked > 1 ? 's' : ''}`
         : 'no live marks right now'}${fundedUnmarked ? ` · ${fundedUnmarked} funded position${fundedUnmarked > 1 ? 's' : ''} without a live feed excluded` : ''} · paper rows never counted.</td></tr>`;
     })() + orphanNote;
   }
@@ -2616,8 +2628,8 @@
     retEl.classList.add(ret >= 0 ? 'pos' : 'neg');
     $('paper-trades').textContent = `${closed.length} closed trades, 1% risk each`;
     $('paper-dd').textContent = `−${maxDD.toFixed(1)}%`;
-    $('paper-best').textContent = best != null ? `+£${fmtUsd(Math.max(best, 0))}` : '—';
-    $('paper-worst').textContent = worst != null ? `worst −£${fmtUsd(Math.abs(Math.min(worst, 0)))}` : '—';
+    $('paper-best').textContent = best != null ? fmtGbpSigned(Math.max(best, 0)) : '—';
+    $('paper-worst').textContent = worst != null ? `worst ${fmtGbpSigned(Math.min(worst, 0))}` : '—';
     // The as-it-fired re-run: same arithmetic, only rows recorded live
     // (no backfill), so the pooled tiles above can never read stronger
     // than the record the bot actually produced while running.
