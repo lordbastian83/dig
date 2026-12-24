@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T21:24:30.138Z",
+  "generated_at": "2026-12-24T06:54:41.725Z",
   "regime": "risk-off",
   "account_gbp": 1000,
   "risk_pct": 1,
-  "gbpusd": 1.27509,
+  "gbpusd": 1.2767,
   "best": {
     "key": "near_breakout_long",
     "side": "long",
@@ -14,38 +14,46 @@
     "risk": 12.524716909240055,
     "hi20": 210.97,
     "lo20": 151.51,
-    "volRatio": 0.643208109599566,
+    "volRatio": 0.8834735312699918,
     "symbol": "PLTR",
     "label": "Coiling under 20-day high",
-    "score": 45.158830684462636,
+    "score": 41.55454464059829,
     "why": [
       "Coiling under 20-day high",
       "outperforming SPY by 26.8% over 20d",
-      "StockTwits 89% bullish of 9 votes",
-      "Reddit #29 most-discussed (9 mentions, 1.1x yesterday)",
+      "StockTwits 69% bullish of 13 votes",
+      "Reddit #65 most-discussed (4 mentions, 0.4x yesterday)",
       "news positive (+1)",
       "TradingView ideas 13 long / 6 short"
     ],
     "stat": {
-      "n": 107,
-      "winRate": 46.728971962616825,
-      "expR": 0.17151522017842036,
+      "n": 110,
+      "winRate": 45.45454545454545,
+      "expR": 0.1305533682271107,
       "scope": "risk-off"
     },
     "daysToEarn": null,
-    "flow": {
-      "symbol": "PLTR",
-      "siError": "HTTP 403",
-      "ctbError": "HTTP 403",
-      "scoreError": "HTTP 403",
-      "shortScoreError": "HTTP 403"
-    },
     "shares": 1,
-    "costGBP": 165.7824079583726,
-    "riskGBP": 9.822614018806558,
+    "costGBP": 165.5733457849466,
+    "riskGBP": 9.810227077026754,
     "edge": true,
     "news": {
       "items": [
+        {
+          "title": "What Palantir Technologies (PLTR) Doubters Overlooked",
+          "date": "Thu, 24 Dec 2026 04:20:00 GMT",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "Palantir Stock Forecast: Michael Burry Bets Against PLTR Again Near $208",
+          "date": "Thu, 24 Dec 2026 00:37:41 GMT",
+          "source": "Coinpaper"
+        },
+        {
+          "title": "Palantir Technologies (PLTR) Up 1.0% and Still Undervalued",
+          "date": "2026-12-23 20:13:00",
+          "source": "gurufocus.com"
+        },
         {
           "title": "Palantir Stock Nears a Record High. Its Next Earnings Report Could Be Crucial",
           "date": "Wed, 23 Dec 2026 18:34:54 GMT",
@@ -77,11 +85,6 @@
           "source": "Yahoo Finance"
         },
         {
-          "title": "Palantir Stock: I'm Starting To See The Appeal (NASDAQ:PLTR)",
-          "date": "Wed, 23 Dec 2026 09:58:04 GMT",
-          "source": "Seeking Alpha"
-        },
-        {
           "title": "Palantir: I'm Starting To See The Appeal",
           "date": "Wed, 23 Dec 2026 09:58:04 GMT",
           "source": "Seeking Alpha"
@@ -95,16 +98,6 @@
           "title": "Palantir (PLTR) Stock Could Be 31% Overvalued As Defense AI News Builds",
           "date": "Wed, 23 Dec 2026 09:10:54 GMT",
           "source": "Yahoo Finance"
-        },
-        {
-          "title": "Cathie Wood Dumps Nearly 8,000 More Palantir Shares",
-          "date": "2026-12-23 08:41:00",
-          "source": "gurufocus.com"
-        },
-        {
-          "title": "Josh Brown Just Bought Palantir Stock and Sees a “Fresh High” Within Days",
-          "date": "2026-12-23 07:13:18",
-          "source": "247wallst.com"
         }
       ],
       "sentiment": 1
@@ -114,48 +107,48 @@
       "short": 6
     },
     "social": {
-      "bullish": 8,
-      "bearish": 1,
+      "bullish": 9,
+      "bearish": 4,
       "posts": 30,
-      "redditMentions": 9,
+      "redditMentions": 4,
       "fmp": null,
       "errors": [],
       "sample": [
-        "Bullish: $PLTR This is just the warm up bears !!!",
-        "Bullish: $PLTR I have a bridge to sell you in the middle of the desert..🐪 🌵 Took PLTR 20+ years t",
-        "Bullish: $PLTR Tutes gonna be loading up to cover those losses in AI"
+        "Bearish: $PLTR your a clown, who say it can’t see $300? Definitely gonna see lower $100S before goi",
+        "Bearish: $PLTR if burry is shorting this shit , I will do the same here !",
+        "Bullish: $PLTR per AI PLTR overnight trading volume Palantir (PLTR) had an overnight trading volume"
       ],
-      "redditRank": 29,
-      "redditMentions24hAgo": 8,
-      "bullPct": 88.88888888888889
+      "redditRank": 65,
+      "redditMentions24hAgo": 9,
+      "bullPct": 69.23076923076923
     },
     "close": 207.83,
     "plan": "Buy Stop order, 1 shares at 211.39, good for 3 sessions (cancel if not filled); attach Stop-Loss 198.86 and Take-Profit 236.44."
   },
-  "universe_size": 122,
-  "ortex_symbols": 10,
+  "universe_size": 124,
+  "ortex_symbols": 5,
   "watch": [
     {
       "key": "pullback_long",
       "side": "long",
       "entryType": "stop",
-      "trigger": 313.2224250335869,
-      "stop": 296.54054751457096,
-      "target": 346.58618007161874,
-      "risk": 16.681877519015927,
+      "trigger": 313.20239646215833,
+      "stop": 296.5226618002853,
+      "target": 346.56186578590444,
+      "risk": 16.679734661873056,
       "hi20": 345.81,
       "lo20": 302.01,
-      "volRatio": 0.4563796507887205,
+      "volRatio": 0.46292656110950875,
       "symbol": "RCL",
       "label": "Pullback in uptrend",
-      "score": -6.0006762350604355,
+      "score": -3.523682090073347,
       "why": [
         "Pullback in uptrend"
       ],
       "stat": {
-        "n": 116,
-        "winRate": 24.137931034482758,
-        "expR": -0.39856503543330096,
+        "n": 121,
+        "winRate": 25.6198347107438,
+        "expR": -0.33664018180862365,
         "scope": "risk-off"
       },
       "daysToEarn": null,
@@ -164,6 +157,44 @@
       "riskGBP": 0,
       "edge": false,
       "close": 309.61
+    },
+    {
+      "key": "near_breakdown_short",
+      "side": "short",
+      "entryType": "stop",
+      "trigger": 1.1869245402058086,
+      "stop": 1.279188334031548,
+      "target": 1.00239695255433,
+      "risk": 0.09226379382573935,
+      "hi20": 1.38,
+      "lo20": 1.19,
+      "volRatio": 1.181390246096278,
+      "symbol": "SNDL",
+      "label": "Sagging onto 20-day low",
+      "score": 38.256337049517896,
+      "why": [
+        "Sagging onto 20-day low",
+        "underperforming SPY by 5.4% over 20d"
+      ],
+      "stat": {
+        "n": 143,
+        "winRate": 37.76223776223776,
+        "expR": 0.025622217159468216,
+        "scope": "risk-off"
+      },
+      "daysToEarn": null,
+      "flow": {
+        "symbol": "SNDL",
+        "siError": "HTTP 403",
+        "ctbError": "HTTP 403",
+        "scoreError": "HTTP 403",
+        "shortScoreError": "HTTP 403"
+      },
+      "shares": 138,
+      "costGBP": 128.2960652842497,
+      "riskGBP": 9.972901658926945,
+      "edge": false,
+      "close": 1.19
     },
     {
       "key": "rally_short",
@@ -175,30 +206,23 @@
       "risk": 2.136418548295886,
       "hi20": 50.43,
       "lo20": 41.65,
-      "volRatio": 0.6514636815990079,
+      "volRatio": 0.6642842842016496,
       "symbol": "SLB",
       "label": "Bear-market rally into resistance",
-      "score": 31.1379058811968,
+      "score": 31.531552618626485,
       "why": [
         "Bear-market rally into resistance"
       ],
       "stat": {
-        "n": 199,
-        "winRate": 29.64824120603015,
-        "expR": -0.21627089158815527,
+        "n": 197,
+        "winRate": 30.456852791878177,
+        "expR": -0.20642972315241312,
         "scope": "risk-off"
       },
       "daysToEarn": null,
-      "flow": {
-        "symbol": "SLB",
-        "siError": "HTTP 403",
-        "ctbError": "HTTP 403",
-        "scoreError": "HTTP 403",
-        "shortScoreError": "HTTP 403"
-      },
       "shares": 5,
-      "costGBP": 178.69920719069262,
-      "riskGBP": 8.377520599706239,
+      "costGBP": 178.4738561108955,
+      "riskGBP": 8.36695601275118,
       "edge": false,
       "close": 46.38
     },
@@ -212,23 +236,23 @@
       "risk": 0.7476310553104728,
       "hi20": 13.07,
       "lo20": 11.22,
-      "volRatio": 0.5720557423849563,
+      "volRatio": 0.5725540606849704,
       "symbol": "AAL",
       "label": "Bear-market rally into resistance",
-      "score": 29.405922754476414,
+      "score": 29.799569491906098,
       "why": [
         "Bear-market rally into resistance"
       ],
       "stat": {
-        "n": 199,
-        "winRate": 29.64824120603015,
-        "expR": -0.21627089158815527,
+        "n": 197,
+        "winRate": 30.456852791878177,
+        "expR": -0.20642972315241312,
         "scope": "risk-off"
       },
       "daysToEarn": null,
       "shares": 17,
-      "costGBP": 160.58908544557346,
-      "riskGBP": 9.967710467714465,
+      "costGBP": 160.38657238254586,
+      "riskGBP": 9.955140550072874,
       "edge": false,
       "close": 12.28
     },
@@ -242,23 +266,23 @@
       "risk": 1.477384755361033,
       "hi20": 33.47,
       "lo20": 26.36,
-      "volRatio": 0.3810358610083478,
+      "volRatio": 1.1280894951823701,
       "symbol": "HAL",
       "label": "Bear-market rally into resistance",
-      "score": 27.702858786950344,
+      "score": 28.096505524380028,
       "why": [
         "Bear-market rally into resistance"
       ],
       "stat": {
-        "n": 199,
-        "winRate": 29.64824120603015,
-        "expR": -0.21627089158815527,
+        "n": 197,
+        "winRate": 30.456852791878177,
+        "expR": -0.20642972315241312,
         "scope": "risk-off"
       },
       "daysToEarn": null,
       "shares": 8,
-      "costGBP": 188.09841838047626,
-      "riskGBP": 9.269210834441697,
+      "costGBP": 187.86121429682893,
+      "riskGBP": 9.25752176931798,
       "edge": false,
       "close": 30.51
     },
@@ -266,29 +290,29 @@
       "key": "rally_short",
       "side": "short",
       "entryType": "stop",
-      "trigger": 78.12200443591885,
-      "stop": 80.97167174200511,
-      "target": 72.42266982374633,
-      "risk": 2.8496673060862605,
+      "trigger": 78.13202586449027,
+      "stop": 80.9800860277194,
+      "target": 72.43590553803203,
+      "risk": 2.848060163229121,
       "hi20": 83.69,
       "lo20": 72.52,
-      "volRatio": 0.7886752816730198,
+      "volRatio": 0.8967009486737891,
       "symbol": "WFC",
       "label": "Bear-market rally into resistance",
-      "score": 25.94448217200341,
+      "score": 26.33618974194676,
       "why": [
         "Bear-market rally into resistance"
       ],
       "stat": {
-        "n": 199,
-        "winRate": 29.64824120603015,
-        "expR": -0.21627089158815527,
+        "n": 197,
+        "winRate": 30.456852791878177,
+        "expR": -0.20642972315241312,
         "scope": "risk-off"
       },
       "daysToEarn": null,
       "shares": 4,
-      "costGBP": 245.0713422140205,
-      "riskGBP": 8.939501701326998,
+      "costGBP": 244.79368955742234,
+      "riskGBP": 8.923193117346663,
       "edge": false,
       "close": 79.41
     },
@@ -302,23 +326,23 @@
       "risk": 0.923742478268375,
       "hi20": 14.09,
       "lo20": 11.7,
-      "volRatio": 0.7621208070266011,
+      "volRatio": 0.8411856368348083,
       "symbol": "SOFI",
       "label": "Bear-market rally into resistance",
-      "score": 23.723060593653784,
+      "score": 24.116707331083468,
       "why": [
         "Bear-market rally into resistance"
       ],
       "stat": {
-        "n": 199,
-        "winRate": 29.64824120603015,
-        "expR": -0.21627089158815527,
+        "n": 197,
+        "winRate": 30.456852791878177,
+        "expR": -0.20642972315241312,
         "scope": "risk-off"
       },
       "daysToEarn": null,
       "shares": 13,
-      "costGBP": 130.68088106494454,
-      "riskGBP": 9.417885966864201,
+      "costGBP": 130.51608415218934,
+      "riskGBP": 9.406009412930896,
       "edge": false,
       "close": 13.305
     },
@@ -332,23 +356,23 @@
       "risk": 11.953827696434303,
       "hi20": 181.46,
       "lo20": 145.82,
-      "volRatio": 0.5032690579728508,
+      "volRatio": 0.5469672430601344,
       "symbol": "QCOM",
       "label": "Bear-market rally into resistance",
-      "score": 21.317371582591825,
+      "score": 21.71101832002151,
       "why": [
         "Bear-market rally into resistance"
       ],
       "stat": {
-        "n": 199,
-        "winRate": 29.64824120603015,
-        "expR": -0.21627089158815527,
+        "n": 197,
+        "winRate": 30.456852791878177,
+        "expR": -0.20642972315241312,
         "scope": "risk-off"
       },
       "daysToEarn": null,
       "shares": 1,
-      "costGBP": 125.54456205500334,
-      "riskGBP": 9.374889377561036,
+      "costGBP": 125.38624236759945,
+      "riskGBP": 9.363067045064858,
       "edge": false,
       "close": 164.19
     },
@@ -362,23 +386,23 @@
       "risk": 6.432985028799635,
       "hi20": 114,
       "lo20": 98.68,
-      "volRatio": 0.7238178594186201,
+      "volRatio": 0.7285918804328521,
       "symbol": "UAL",
       "label": "Bear-market rally into resistance",
-      "score": 21.312934683063474,
+      "score": 21.70658142049316,
       "why": [
         "Bear-market rally into resistance"
       ],
       "stat": {
-        "n": 199,
-        "winRate": 29.64824120603015,
-        "expR": -0.21627089158815527,
+        "n": 197,
+        "winRate": 30.456852791878177,
+        "expR": -0.20642972315241312,
         "scope": "risk-off"
       },
       "daysToEarn": null,
       "shares": 1,
-      "costGBP": 82.10732329975349,
-      "riskGBP": 5.045122327678544,
+      "costGBP": 82.00378073649462,
+      "riskGBP": 5.038760107150964,
       "edge": false,
       "close": 107.3
     },
@@ -386,29 +410,29 @@
       "key": "rally_short",
       "side": "short",
       "entryType": "stop",
-      "trigger": 42.135543434475146,
-      "stop": 43.9697858488387,
-      "target": 38.46705860574804,
-      "risk": 1.8342424143635512,
+      "trigger": 42.1756005773323,
+      "stop": 44.005557277410134,
+      "target": 38.51568717717662,
+      "risk": 1.8299567000778367,
       "hi20": 45.67,
       "lo20": 39.31,
-      "volRatio": 0.5578072390644523,
+      "volRatio": 0.8562481830401903,
       "symbol": "DVN",
       "label": "Bear-market rally into resistance",
-      "score": 18.198452214047848,
+      "score": 18.59384955343177,
       "why": [
         "Bear-market rally into resistance"
       ],
       "stat": {
-        "n": 199,
-        "winRate": 29.64824120603015,
-        "expR": -0.21627089158815527,
+        "n": 197,
+        "winRate": 30.456852791878177,
+        "expR": -0.20642972315241312,
         "scope": "risk-off"
       },
       "daysToEarn": null,
       "shares": 6,
-      "costGBP": 198.27091468590518,
-      "riskGBP": 8.631119753257657,
+      "costGBP": 198.2091356340517,
+      "riskGBP": 8.600094149343636,
       "edge": false,
       "close": 42.86
     },
@@ -422,17 +446,17 @@
       "risk": 34.698605804823444,
       "hi20": 473.93,
       "lo20": 393.88,
-      "volRatio": 0.5684162465218497,
+      "volRatio": 0.6845427370543503,
       "symbol": "SMH",
       "label": "Bear-market rally into resistance",
-      "score": 16.095024362342947,
+      "score": 16.530850361635565,
       "why": [
         "Bear-market rally into resistance"
       ],
       "stat": {
-        "n": 199,
-        "winRate": 29.64824120603015,
-        "expR": -0.21627089158815527,
+        "n": 197,
+        "winRate": 30.456852791878177,
+        "expR": -0.20642972315241312,
         "scope": "risk-off"
       },
       "daysToEarn": null,
@@ -440,431 +464,10 @@
       "costGBP": 0,
       "riskGBP": 0,
       "edge": false,
-      "close": 451.8
-    },
-    {
-      "key": "rally_short",
-      "side": "short",
-      "entryType": "stop",
-      "trigger": 163.14320732582078,
-      "stop": 171.1526578892628,
-      "target": 147.12430619893675,
-      "risk": 8.009450563442016,
-      "hi20": 169.67,
-      "lo20": 148.39,
-      "volRatio": 0.5033533112548233,
-      "symbol": "XLK",
-      "label": "Bear-market rally into resistance",
-      "score": 16.040874052492207,
-      "why": [
-        "Bear-market rally into resistance"
-      ],
-      "stat": {
-        "n": 199,
-        "winRate": 29.64824120603015,
-        "expR": -0.21627089158815527,
-        "scope": "risk-off"
-      },
-      "daysToEarn": null,
-      "shares": 1,
-      "costGBP": 127.9464252137659,
-      "riskGBP": 6.281478612052495,
-      "edge": false,
-      "close": 166.81
+      "close": 451.68
     }
   ],
   "longs": [
-    {
-      "key": "near_breakout_long",
-      "side": "long",
-      "entryType": "stop",
-      "trigger": 211.38749056364134,
-      "stop": 198.86277365440128,
-      "target": 236.43692438212145,
-      "risk": 12.524716909240055,
-      "hi20": 210.97,
-      "lo20": 151.51,
-      "volRatio": 0.643208109599566,
-      "symbol": "PLTR",
-      "label": "Coiling under 20-day high",
-      "score": 45.158830684462636,
-      "why": [
-        "Coiling under 20-day high",
-        "outperforming SPY by 26.8% over 20d",
-        "StockTwits 89% bullish of 9 votes",
-        "Reddit #29 most-discussed (9 mentions, 1.1x yesterday)",
-        "news positive (+1)",
-        "TradingView ideas 13 long / 6 short"
-      ],
-      "stat": {
-        "n": 107,
-        "winRate": 46.728971962616825,
-        "expR": 0.17151522017842036,
-        "scope": "risk-off"
-      },
-      "daysToEarn": null,
-      "flow": {
-        "symbol": "PLTR",
-        "siError": "HTTP 403",
-        "ctbError": "HTTP 403",
-        "scoreError": "HTTP 403",
-        "shortScoreError": "HTTP 403"
-      },
-      "shares": 1,
-      "costGBP": 165.7824079583726,
-      "riskGBP": 9.822614018806558,
-      "edge": true,
-      "news": {
-        "items": [
-          {
-            "title": "Palantir Stock Nears a Record High. Its Next Earnings Report Could Be Crucial",
-            "date": "Wed, 23 Dec 2026 18:34:54 GMT",
-            "source": "TradingView"
-          },
-          {
-            "title": "Palantir Stock Flashing Can't-Miss Signal To Start 2027",
-            "date": "2026-12-23 15:48:42",
-            "source": "schaeffersresearch.com"
-          },
-          {
-            "title": "Palantir Technologies Stock: Is PLTR Underperforming the Technology Sector?",
-            "date": "Wed, 23 Dec 2026 12:17:54 GMT",
-            "source": "Yahoo Finance"
-          },
-          {
-            "title": "Josh Brown Just Bought Palantir Stock and Sees a \"Fresh High\" Within Days",
-            "date": "Wed, 23 Dec 2026 12:13:00 GMT",
-            "source": "24/7 Wall St."
-          },
-          {
-            "title": "What's Going On With Palantir Technologies Stock Wednesday?",
-            "date": "Wed, 23 Dec 2026 11:55:51 GMT",
-            "source": "Benzinga"
-          },
-          {
-            "title": "Stock Futures Mixed Ahead Of Key Inflation Data — NVDA, PLTR, ANT, CSCO In Focus",
-            "date": "Wed, 23 Dec 2026 11:08:50 GMT",
-            "source": "Yahoo Finance"
-          },
-          {
-            "title": "Palantir Stock: I'm Starting To See The Appeal (NASDAQ:PLTR)",
-            "date": "Wed, 23 Dec 2026 09:58:04 GMT",
-            "source": "Seeking Alpha"
-          },
-          {
-            "title": "Palantir: I'm Starting To See The Appeal",
-            "date": "Wed, 23 Dec 2026 09:58:04 GMT",
-            "source": "Seeking Alpha"
-          },
-          {
-            "title": "PLTR Stock Nears Record High — Palantir’s European AI Ambitions Reportedly Face A Trust Test",
-            "date": "Wed, 23 Dec 2026 09:26:10 GMT",
-            "source": "TradingView"
-          },
-          {
-            "title": "Palantir (PLTR) Stock Could Be 31% Overvalued As Defense AI News Builds",
-            "date": "Wed, 23 Dec 2026 09:10:54 GMT",
-            "source": "Yahoo Finance"
-          },
-          {
-            "title": "Cathie Wood Dumps Nearly 8,000 More Palantir Shares",
-            "date": "2026-12-23 08:41:00",
-            "source": "gurufocus.com"
-          },
-          {
-            "title": "Josh Brown Just Bought Palantir Stock and Sees a “Fresh High” Within Days",
-            "date": "2026-12-23 07:13:18",
-            "source": "247wallst.com"
-          }
-        ],
-        "sentiment": 1
-      },
-      "tv": {
-        "long": 13,
-        "short": 6
-      },
-      "social": {
-        "bullish": 8,
-        "bearish": 1,
-        "posts": 30,
-        "redditMentions": 9,
-        "fmp": null,
-        "errors": [],
-        "sample": [
-          "Bullish: $PLTR This is just the warm up bears !!!",
-          "Bullish: $PLTR I have a bridge to sell you in the middle of the desert..🐪 🌵 Took PLTR 20+ years t",
-          "Bullish: $PLTR Tutes gonna be loading up to cover those losses in AI"
-        ],
-        "redditRank": 29,
-        "redditMentions24hAgo": 8,
-        "bullPct": 88.88888888888889
-      },
-      "close": 207.83,
-      "rsi": 68.56817271434909,
-      "rs20": 26.764105201061383,
-      "atrPct": 4.017615971143095,
-      "earnings": null
-    },
-    {
-      "key": "near_breakout_long",
-      "side": "long",
-      "entryType": "stop",
-      "trigger": 399.1829510032101,
-      "stop": 363.6944209069057,
-      "target": 470.160011195819,
-      "risk": 35.48853009630443,
-      "hi20": 398,
-      "lo20": 265.74,
-      "volRatio": 0.2677211398586398,
-      "symbol": "NET",
-      "label": "Coiling under 20-day high",
-      "score": 44.688094983296196,
-      "why": [
-        "Coiling under 20-day high",
-        "outperforming SPY by 35.5% over 20d",
-        "StockTwits 88% bullish of 8 votes",
-        "Reddit #67 most-discussed (4 mentions, 4.0x yesterday)",
-        "news positive (+2)",
-        "TradingView ideas 9 long / 7 short"
-      ],
-      "stat": {
-        "n": 107,
-        "winRate": 46.728971962616825,
-        "expR": 0.17151522017842036,
-        "scope": "risk-off"
-      },
-      "daysToEarn": null,
-      "flow": {
-        "symbol": "NET",
-        "siError": "HTTP 403",
-        "ctbError": "HTTP 403",
-        "scoreError": "HTTP 403",
-        "shortScoreError": "HTTP 403"
-      },
-      "shares": 0,
-      "costGBP": 0,
-      "riskGBP": 0,
-      "edge": true,
-      "news": {
-        "items": [
-          {
-            "title": "Cloudflare (NET) Stock Could Be Overvalued Following Its Record AI Deal",
-            "date": "Wed, 23 Dec 2026 15:09:48 GMT",
-            "source": "Yahoo Finance"
-          },
-          {
-            "title": "Cloudflare Publishes 2026 Impact Report on Election Security",
-            "date": "Wed, 23 Dec 2026 14:00:00 GMT",
-            "source": "StockTitan"
-          },
-          {
-            "title": "Hong Kong Stocks Rebound but Southbound Funds Flee: Net Selling of HK$1.923 Billion in a Single Day, SMIC Hit with HK$243 Million in Outflows",
-            "date": "Wed, 23 Dec 2026 12:35:00 GMT",
-            "source": "BigGo Finance"
-          },
-          {
-            "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-            "date": "2026-12-23 11:43:29",
-            "source": "techcrunch.com"
-          },
-          {
-            "title": "Cloudflare Publishes Sixth Annual Impact Report",
-            "date": "2026-12-23 09:00:00",
-            "source": "businesswire.com"
-          },
-          {
-            "title": "Swara Baby Products shares hit 10% upper circuit as Q2 FY27 net profit, revenue rise; check all numbers",
-            "date": "Wed, 23 Dec 2026 08:44:08 GMT",
-            "source": "Upstox"
-          },
-          {
-            "title": "Cloudflare, Inc. (NET) Stock Forecasts",
-            "date": "Wed, 23 Dec 2026 04:19:38 GMT",
-            "source": "Yahoo Finance"
-          },
-          {
-            "title": "Cloudflare (NET) Falls More Steeply Than Broader Market: What Investors Need to Know",
-            "date": "2026-12-22 19:01:11",
-            "source": "zacks.com"
-          },
-          {
-            "title": "Cloudflare tokenized stock (Backpack) price today, NET to USD live price, marketcap and chart",
-            "date": "Tue, 22 Dec 2026 17:39:44 GMT",
-            "source": "CoinMarketCap"
-          },
-          {
-            "title": "Post-Quantum Cryptography Gains Urgency: 3 Stocks Poised to Benefit",
-            "date": "2026-12-22 16:01:10",
-            "source": "zacks.com"
-          },
-          {
-            "title": "Good Times Restaurants Stock Dips Post Q4 Earnings, Net Loss Widens Y/Y",
-            "date": "Tue, 22 Dec 2026 15:06:00 GMT",
-            "source": "Nasdaq"
-          },
-          {
-            "title": "Cloudflare Stock Has Doubled in 2026 and Is $2 From $400. Time to Take Profits?",
-            "date": "2026-12-22 09:37:27",
-            "source": "247wallst.com"
-          }
-        ],
-        "sentiment": 2
-      },
-      "tv": {
-        "long": 9,
-        "short": 7
-      },
-      "social": {
-        "bullish": 7,
-        "bearish": 1,
-        "posts": 30,
-        "redditMentions": 4,
-        "fmp": null,
-        "errors": [],
-        "sample": [
-          "Bullish: $NET",
-          "Bullish: $NET 10 bagger stock",
-          "Bullish: $NET With cyber issues abounding, this is a short term and long term win"
-        ],
-        "redditRank": 67,
-        "redditMentions24hAgo": 1,
-        "bullPct": 87.5
-      },
-      "close": 395.3988,
-      "rsi": 63.44554809936225,
-      "rs20": 35.45185585837021,
-      "atrPct": 5.98358418492999,
-      "earnings": null
-    },
-    {
-      "key": "near_breakout_long",
-      "side": "long",
-      "entryType": "stop",
-      "trigger": 232.3917032684584,
-      "stop": 215.5406052147066,
-      "target": 266.093899375962,
-      "risk": 16.851098053751798,
-      "hi20": 231.83,
-      "lo20": 154.51,
-      "volRatio": 0.597132402991193,
-      "symbol": "ANET",
-      "label": "Coiling under 20-day high",
-      "score": 44.56861478726455,
-      "why": [
-        "Coiling under 20-day high",
-        "outperforming SPY by 35.4% over 20d",
-        "StockTwits 63% bullish of 8 votes",
-        "TradingView ideas 19 long / 1 short"
-      ],
-      "stat": {
-        "n": 107,
-        "winRate": 46.728971962616825,
-        "expR": 0.17151522017842036,
-        "scope": "risk-off"
-      },
-      "daysToEarn": null,
-      "flow": {
-        "symbol": "ANET",
-        "siError": "HTTP 403",
-        "ctbError": "HTTP 403",
-        "scoreError": "HTTP 403",
-        "shortScoreError": "HTTP 403"
-      },
-      "shares": 0,
-      "costGBP": 0,
-      "riskGBP": 0,
-      "edge": true,
-      "news": {
-        "items": [
-          {
-            "title": "Why Is Arista Networks Stock Gaining Wednesday?",
-            "date": "Wed, 23 Dec 2026 17:55:31 GMT",
-            "source": "Benzinga"
-          },
-          {
-            "title": "Arista Stock Nears Its High as AI Networking Heads Toward $7 Billion",
-            "date": "Wed, 23 Dec 2026 17:49:59 GMT",
-            "source": "TradingView"
-          },
-          {
-            "title": "2 Sectors Poised for a Boom in 2027 With 4 Top-Ranked Stocks to Buy",
-            "date": "2026-12-23 16:00:58",
-            "source": "zacks.com"
-          },
-          {
-            "title": "Arista Networks (NYSE:ANET) Stock Slips Again Today as Trump's Export-Bill Doubts Only Partly Calm AI Networking Names",
-            "date": "Wed, 23 Dec 2026 14:32:00 GMT",
-            "source": "kalkine.com"
-          },
-          {
-            "title": "Arista Networks, Inc. (ANET) Stock Forecasts",
-            "date": "Wed, 23 Dec 2026 13:50:16 GMT",
-            "source": "Yahoo Finance"
-          },
-          {
-            "title": "ANET Dec 2026 265.000 put (ANET261231P00265000) interactive stock chart",
-            "date": "Wed, 23 Dec 2026 02:11:24 GMT",
-            "source": "Yahoo Finance Australia"
-          },
-          {
-            "title": "ANET Dec 2026 147.000 call (ANET261224C00147000) stock historical prices and data",
-            "date": "Wed, 23 Dec 2026 02:02:06 GMT",
-            "source": "Yahoo Finance Australia"
-          },
-          {
-            "title": "ANET Feb 2027 140.000 call (ANET270219C00140000) interactive stock chart",
-            "date": "Wed, 23 Dec 2026 01:16:30 GMT",
-            "source": "Yahoo Finance UK"
-          },
-          {
-            "title": "ANET Dec 2026 222.500 call (ANET261224C00222500) Interactive Stock Chart - Yahoo Finance",
-            "date": "Wed, 23 Dec 2026 00:31:31 GMT",
-            "source": "Yahoo! Finance Canada"
-          },
-          {
-            "title": "ANET Feb 2027 155.000 put (ANET270219P00155000) interactive stock chart",
-            "date": "Tue, 22 Dec 2026 23:43:01 GMT",
-            "source": "Yahoo Finance UK"
-          },
-          {
-            "title": "ANET Feb 2027 190.000 put (ANET270219P00190000) interactive stock chart",
-            "date": "Tue, 22 Dec 2026 23:39:37 GMT",
-            "source": "Yahoo Finance Australia"
-          },
-          {
-            "title": "ANET Dec 2026 225.000 put (ANET261231P00225000) stock price, news, quote and history",
-            "date": "Tue, 22 Dec 2026 23:36:49 GMT",
-            "source": "Yahoo Finance Singapore"
-          }
-        ],
-        "sentiment": 0
-      },
-      "tv": {
-        "long": 19,
-        "short": 1
-      },
-      "social": {
-        "bullish": 5,
-        "bearish": 3,
-        "posts": 30,
-        "redditMentions": 0,
-        "fmp": null,
-        "errors": [],
-        "sample": [
-          "Bearish: $ANET $ANT ai bubble , -75% easy job",
-          "Bearish: $ANET shorted anet and ant, ai bubble! Same as year2000!",
-          "Bullish: $ANET strength. Wow."
-        ],
-        "redditRank": null,
-        "redditMentions24hAgo": null,
-        "bullPct": 62.5
-      },
-      "close": 231.83,
-      "rsi": 68.45556299275681,
-      "rs20": 35.35690396160249,
-      "atrPct": 4.845820372327939,
-      "earnings": null
-    },
     {
       "key": "near_breakout_long",
       "side": "long",
@@ -875,20 +478,22 @@
       "risk": 34.83832085662095,
       "hi20": 503.5,
       "lo20": 337.23,
-      "volRatio": 0.4481910460208431,
+      "volRatio": 0.45270537931103844,
       "symbol": "PANW",
       "label": "Coiling under 20-day high",
-      "score": 41.50750351014284,
+      "score": 50.77379133685236,
       "why": [
         "Coiling under 20-day high",
         "outperforming SPY by 38.5% over 20d",
-        "StockTwits 14% bullish of 7 votes",
+        "StockTwits 33% bullish of 9 votes",
+        "Reddit #63 most-discussed (4 mentions, 0.7x yesterday)",
+        "news positive (+3)",
         "TradingView ideas 13 long / 6 short"
       ],
       "stat": {
-        "n": 107,
-        "winRate": 46.728971962616825,
-        "expR": 0.17151522017842036,
+        "n": 110,
+        "winRate": 45.45454545454545,
+        "expR": 0.1305533682271107,
         "scope": "risk-off"
       },
       "daysToEarn": null,
@@ -906,13 +511,28 @@
       "news": {
         "items": [
           {
+            "title": "Any Investor Could Have Made Money on Palo Alto's Earnings, If They Looked",
+            "date": "2026-12-23 21:36:51",
+            "source": "247wallst.com"
+          },
+          {
+            "title": "Palo Alto Networks (PANW) Gets 169% YTD Jump From Growing AI Threats",
+            "date": "Wed, 23 Dec 2026 21:12:23 GMT",
+            "source": "Yahoo Finance"
+          },
+          {
+            "title": "Palo Alto Networks (PANW) Jumps 0.8%, GF Score 75/100",
+            "date": "2026-12-23 20:16:00",
+            "source": "gurufocus.com"
+          },
+          {
             "title": "Palo Alto Networks (NASDAQ:PANW) Stock Edges Higher Today After Plan to Acquire Terra Security",
             "date": "Wed, 23 Dec 2026 19:33:00 GMT",
             "source": "kalkine.ca"
           },
           {
-            "title": "Palo Alto Networks (PANW), What Is Behind The Fresh Attention?",
-            "date": "Wed, 23 Dec 2026 19:10:10 GMT",
+            "title": "Why Palo Alto Networks Stock Is Still Hot for 2027 After Hitting New Record Highs",
+            "date": "Wed, 23 Dec 2026 16:00:04 GMT",
             "source": "Yahoo Finance"
           },
           {
@@ -949,44 +569,29 @@
             "title": "Palo Alto Networks to buy Terra Security as AI cyber threats accelerate",
             "date": "2026-12-23 11:12:37",
             "source": "proactiveinvestors.com"
-          },
-          {
-            "title": "Michael Burry shorts Palo Alto Networks and CrowdStrike: Will the bet pay off?",
-            "date": "2026-12-23 10:04:00",
-            "source": "invezz.com"
-          },
-          {
-            "title": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",
-            "date": "2026-12-23 09:00:00",
-            "source": "prnewswire.com"
-          },
-          {
-            "title": "Casey’s General Stores (NASDAQ:CASY) Stock Bought by Rep. Jared Moskowitz",
-            "date": "2026-12-23 02:34:42",
-            "source": "defenseworld.net"
           }
         ],
-        "sentiment": 0
+        "sentiment": 3
       },
       "tv": {
         "long": 13,
         "short": 6
       },
       "social": {
-        "bullish": 1,
+        "bullish": 3,
         "bearish": 6,
         "posts": 30,
-        "redditMentions": 0,
+        "redditMentions": 4,
         "fmp": null,
         "errors": [],
         "sample": [
-          "Bearish: $CRWD $PANW every time we get a few red candles some volume comes into to generate a big g",
-          "Bearish: $PANW And yet another Israeli acquisition at a hefty premium. What a surprise...",
-          "Bearish: $PANW"
+          "Bearish: $ANT $NET $PANW $QQQ $SPY 3,000% off a base of what? what a worthless metric.",
+          "Bullish: $PANW $ACON $CDNS $ALC $CS",
+          "Bearish: $PANW no innovations only acquisitions can’t save the fundamentals.."
         ],
-        "redditRank": null,
-        "redditMentions24hAgo": null,
-        "bullPct": 14.285714285714285
+        "redditRank": 63,
+        "redditMentions24hAgo": 6,
+        "bullPct": 33.33333333333333
       },
       "close": 496.6,
       "rsi": 71.43208280636898,
@@ -998,28 +603,406 @@
       "key": "near_breakout_long",
       "side": "long",
       "entryType": "stop",
-      "trigger": 737.0719114813087,
-      "stop": 701.3145670420472,
-      "target": 808.5866003598317,
-      "risk": 35.75734443926149,
+      "trigger": 399.1829510032101,
+      "stop": 363.6944209069057,
+      "target": 470.160011195819,
+      "risk": 35.48853009630443,
+      "hi20": 398,
+      "lo20": 265.74,
+      "volRatio": 0.2677211398586398,
+      "symbol": "NET",
+      "label": "Coiling under 20-day high",
+      "score": 44.79962090524381,
+      "why": [
+        "Coiling under 20-day high",
+        "outperforming SPY by 35.5% over 20d",
+        "StockTwits 75% bullish of 8 votes",
+        "Reddit #82 most-discussed (3 mentions, 3.0x yesterday)",
+        "news positive (+3)",
+        "TradingView ideas 9 long / 7 short"
+      ],
+      "stat": {
+        "n": 110,
+        "winRate": 45.45454545454545,
+        "expR": 0.1305533682271107,
+        "scope": "risk-off"
+      },
+      "daysToEarn": null,
+      "shares": 0,
+      "costGBP": 0,
+      "riskGBP": 0,
+      "edge": true,
+      "news": {
+        "items": [
+          {
+            "title": "46 firms now explain half of net U.S. stock wealth since 1926; count was 89 in 2016, Cullen Roche notes",
+            "date": "Thu, 24 Dec 2026 00:31:10 GMT",
+            "source": "Traders Union"
+          },
+          {
+            "title": "New Batangas-Odiongan-Caticlan trips start Christmas Eve",
+            "date": "Thu, 24 Dec 2026 00:29:00 GMT",
+            "source": "Inquirer.net"
+          },
+          {
+            "title": "Goosehead Q3 2026 Revenue Rises 17% as Net Income Falls",
+            "date": "Wed, 23 Dec 2026 22:13:00 GMT",
+            "source": "StockTitan"
+          },
+          {
+            "title": "GOWell Swings to $26.6 Million Net Loss in Q3 2026",
+            "date": "Wed, 23 Dec 2026 21:30:00 GMT",
+            "source": "StockTitan"
+          },
+          {
+            "title": "Cloudflare says cyberattack help requests rose 3,000% as AI attacks surge",
+            "date": "2026-12-23 19:29:45",
+            "source": "businessinsider.com"
+          },
+          {
+            "title": "Cloudflare (NET) Stock Could Be Overvalued Following Its Record AI Deal",
+            "date": "Wed, 23 Dec 2026 15:09:48 GMT",
+            "source": "Yahoo Finance"
+          },
+          {
+            "title": "Cloudflare Publishes 2026 Impact Report on Election Security",
+            "date": "Wed, 23 Dec 2026 14:00:00 GMT",
+            "source": "StockTitan"
+          },
+          {
+            "title": "Hong Kong Stocks Rebound but Southbound Funds Flee: Net Selling of HK$1.923 Billion in a Single Day, SMIC Hit with HK$243 Million in Outflows",
+            "date": "Wed, 23 Dec 2026 12:35:00 GMT",
+            "source": "BigGo Finance"
+          },
+          {
+            "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+            "date": "2026-12-23 11:43:29",
+            "source": "techcrunch.com"
+          },
+          {
+            "title": "Cloudflare Publishes Sixth Annual Impact Report",
+            "date": "2026-12-23 09:00:00",
+            "source": "businesswire.com"
+          },
+          {
+            "title": "Cloudflare, Inc. (NET) Stock Forecasts",
+            "date": "Wed, 23 Dec 2026 04:19:38 GMT",
+            "source": "Yahoo Finance"
+          },
+          {
+            "title": "Cloudflare (NET) Falls More Steeply Than Broader Market: What Investors Need to Know",
+            "date": "2026-12-22 19:01:11",
+            "source": "zacks.com"
+          }
+        ],
+        "sentiment": 3
+      },
+      "tv": {
+        "long": 9,
+        "short": 7
+      },
+      "social": {
+        "bullish": 6,
+        "bearish": 2,
+        "posts": 30,
+        "redditMentions": 3,
+        "fmp": null,
+        "errors": [],
+        "sample": [
+          "Bearish: $ANT $NET $PANW $QQQ $SPY 3,000% off a base of what? what a worthless metric.",
+          "Bullish: $NET",
+          "Bullish: $NET 10 bagger stock"
+        ],
+        "redditRank": 82,
+        "redditMentions24hAgo": 1,
+        "bullPct": 75
+      },
+      "close": 395.3988,
+      "rsi": 63.44554809936225,
+      "rs20": 35.45185585837021,
+      "atrPct": 5.98358418492999,
+      "earnings": null
+    },
+    {
+      "key": "near_breakout_long",
+      "side": "long",
+      "entryType": "stop",
+      "trigger": 211.38749056364134,
+      "stop": 198.86277365440128,
+      "target": 236.43692438212145,
+      "risk": 12.524716909240055,
+      "hi20": 210.97,
+      "lo20": 151.51,
+      "volRatio": 0.8834735312699918,
+      "symbol": "PLTR",
+      "label": "Coiling under 20-day high",
+      "score": 41.55454464059829,
+      "why": [
+        "Coiling under 20-day high",
+        "outperforming SPY by 26.8% over 20d",
+        "StockTwits 69% bullish of 13 votes",
+        "Reddit #65 most-discussed (4 mentions, 0.4x yesterday)",
+        "news positive (+1)",
+        "TradingView ideas 13 long / 6 short"
+      ],
+      "stat": {
+        "n": 110,
+        "winRate": 45.45454545454545,
+        "expR": 0.1305533682271107,
+        "scope": "risk-off"
+      },
+      "daysToEarn": null,
+      "shares": 1,
+      "costGBP": 165.5733457849466,
+      "riskGBP": 9.810227077026754,
+      "edge": true,
+      "news": {
+        "items": [
+          {
+            "title": "What Palantir Technologies (PLTR) Doubters Overlooked",
+            "date": "Thu, 24 Dec 2026 04:20:00 GMT",
+            "source": "Yahoo Finance"
+          },
+          {
+            "title": "Palantir Stock Forecast: Michael Burry Bets Against PLTR Again Near $208",
+            "date": "Thu, 24 Dec 2026 00:37:41 GMT",
+            "source": "Coinpaper"
+          },
+          {
+            "title": "Palantir Technologies (PLTR) Up 1.0% and Still Undervalued",
+            "date": "2026-12-23 20:13:00",
+            "source": "gurufocus.com"
+          },
+          {
+            "title": "Palantir Stock Nears a Record High. Its Next Earnings Report Could Be Crucial",
+            "date": "Wed, 23 Dec 2026 18:34:54 GMT",
+            "source": "TradingView"
+          },
+          {
+            "title": "Palantir Stock Flashing Can't-Miss Signal To Start 2027",
+            "date": "2026-12-23 15:48:42",
+            "source": "schaeffersresearch.com"
+          },
+          {
+            "title": "Palantir Technologies Stock: Is PLTR Underperforming the Technology Sector?",
+            "date": "Wed, 23 Dec 2026 12:17:54 GMT",
+            "source": "Yahoo Finance"
+          },
+          {
+            "title": "Josh Brown Just Bought Palantir Stock and Sees a \"Fresh High\" Within Days",
+            "date": "Wed, 23 Dec 2026 12:13:00 GMT",
+            "source": "24/7 Wall St."
+          },
+          {
+            "title": "What's Going On With Palantir Technologies Stock Wednesday?",
+            "date": "Wed, 23 Dec 2026 11:55:51 GMT",
+            "source": "Benzinga"
+          },
+          {
+            "title": "Stock Futures Mixed Ahead Of Key Inflation Data — NVDA, PLTR, ANT, CSCO In Focus",
+            "date": "Wed, 23 Dec 2026 11:08:50 GMT",
+            "source": "Yahoo Finance"
+          },
+          {
+            "title": "Palantir: I'm Starting To See The Appeal",
+            "date": "Wed, 23 Dec 2026 09:58:04 GMT",
+            "source": "Seeking Alpha"
+          },
+          {
+            "title": "PLTR Stock Nears Record High — Palantir’s European AI Ambitions Reportedly Face A Trust Test",
+            "date": "Wed, 23 Dec 2026 09:26:10 GMT",
+            "source": "TradingView"
+          },
+          {
+            "title": "Palantir (PLTR) Stock Could Be 31% Overvalued As Defense AI News Builds",
+            "date": "Wed, 23 Dec 2026 09:10:54 GMT",
+            "source": "Yahoo Finance"
+          }
+        ],
+        "sentiment": 1
+      },
+      "tv": {
+        "long": 13,
+        "short": 6
+      },
+      "social": {
+        "bullish": 9,
+        "bearish": 4,
+        "posts": 30,
+        "redditMentions": 4,
+        "fmp": null,
+        "errors": [],
+        "sample": [
+          "Bearish: $PLTR your a clown, who say it can’t see $300? Definitely gonna see lower $100S before goi",
+          "Bearish: $PLTR if burry is shorting this shit , I will do the same here !",
+          "Bullish: $PLTR per AI PLTR overnight trading volume Palantir (PLTR) had an overnight trading volume"
+        ],
+        "redditRank": 65,
+        "redditMentions24hAgo": 9,
+        "bullPct": 69.23076923076923
+      },
+      "close": 207.83,
+      "rsi": 68.56817271434909,
+      "rs20": 26.764105201061383,
+      "atrPct": 4.017615971143095,
+      "earnings": null
+    },
+    {
+      "key": "near_breakout_long",
+      "side": "long",
+      "entryType": "stop",
+      "trigger": 232.3917032684584,
+      "stop": 215.5406052147066,
+      "target": 266.093899375962,
+      "risk": 16.851098053751798,
+      "hi20": 231.83,
+      "lo20": 154.51,
+      "volRatio": 0.6016715378290528,
+      "symbol": "ANET",
+      "label": "Coiling under 20-day high",
+      "score": 36.93014070921217,
+      "why": [
+        "Coiling under 20-day high",
+        "outperforming SPY by 35.4% over 20d",
+        "StockTwits 63% bullish of 8 votes",
+        "news negative (-2)",
+        "TradingView ideas 19 long / 1 short"
+      ],
+      "stat": {
+        "n": 110,
+        "winRate": 45.45454545454545,
+        "expR": 0.1305533682271107,
+        "scope": "risk-off"
+      },
+      "daysToEarn": null,
+      "flow": {
+        "symbol": "ANET",
+        "siError": "HTTP 403",
+        "ctbError": "HTTP 403",
+        "scoreError": "HTTP 403",
+        "shortScoreError": "HTTP 403"
+      },
+      "shares": 0,
+      "costGBP": 0,
+      "riskGBP": 0,
+      "edge": true,
+      "news": {
+        "items": [
+          {
+            "title": "Arista Networks, Inc. (ANET) Stock forecasts",
+            "date": "Thu, 24 Dec 2026 03:02:08 GMT",
+            "source": "Yahoo Finance UK"
+          },
+          {
+            "title": "Arista Networks (ANET) COO Todd Nightingale Sells 1,250 Shares",
+            "date": "Thu, 24 Dec 2026 02:37:01 GMT",
+            "source": "GuruFocus"
+          },
+          {
+            "title": "ANET Nov 2027 140.000 put (ANET271119P00140000) stock historical prices and data",
+            "date": "Thu, 24 Dec 2026 00:06:19 GMT",
+            "source": "Yahoo Finance Australia"
+          },
+          {
+            "title": "Arista Networks President and COO Nightingale Sells 1,250 Shares",
+            "date": "Thu, 24 Dec 2026 00:05:00 GMT",
+            "source": "StockTitan"
+          },
+          {
+            "title": "Arista Networks President Duda Exercises Options, Sells Shares",
+            "date": "Thu, 24 Dec 2026 00:05:00 GMT",
+            "source": "StockTitan"
+          },
+          {
+            "title": "ANET Dec 2027 125.000 put (ANET271217P00125000) interactive stock chart",
+            "date": "Wed, 23 Dec 2026 21:02:59 GMT",
+            "source": "Yahoo Finance UK"
+          },
+          {
+            "title": "Why Is Arista Networks Stock Gaining Wednesday?",
+            "date": "Wed, 23 Dec 2026 17:55:31 GMT",
+            "source": "Benzinga"
+          },
+          {
+            "title": "Arista Networks vs. IBM: Which Stock Is a Better Buy for 2027?",
+            "date": "2026-12-23 17:50:01",
+            "source": "fool.com"
+          },
+          {
+            "title": "Arista Stock Nears Its High as AI Networking Heads Toward $7 Billion",
+            "date": "Wed, 23 Dec 2026 17:49:59 GMT",
+            "source": "TradingView"
+          },
+          {
+            "title": "ANET Feb 2027 140.000 put (ANET270219P00140000) stock historical prices and data",
+            "date": "Wed, 23 Dec 2026 17:25:57 GMT",
+            "source": "Yahoo Finance Australia"
+          },
+          {
+            "title": "ANET Jan 2027 210.000 call (ANET270122C00210000) stock price, news, quote and history",
+            "date": "Wed, 23 Dec 2026 17:12:57 GMT",
+            "source": "Yahoo Finance UK"
+          },
+          {
+            "title": "ANET Dec 2026 240.000 put (ANET261224P00240000) interactive stock chart",
+            "date": "Wed, 23 Dec 2026 16:16:27 GMT",
+            "source": "Yahoo Finance Australia"
+          }
+        ],
+        "sentiment": -2
+      },
+      "tv": {
+        "long": 19,
+        "short": 1
+      },
+      "social": {
+        "bullish": 5,
+        "bearish": 3,
+        "posts": 30,
+        "redditMentions": 0,
+        "fmp": null,
+        "errors": [],
+        "sample": [
+          "Bullish: $RKLB 🤔I believe I saw on CNBC that the market is 0-3 last few years with having a Xmas r",
+          "Bearish: $ANET $ANT ai bubble , -75% easy job",
+          "Bearish: $ANET shorted anet and ant, ai bubble! Same as year2000!"
+        ],
+        "redditRank": null,
+        "redditMentions24hAgo": null,
+        "bullPct": 62.5
+      },
+      "close": 231.83,
+      "rsi": 68.45556299275681,
+      "rs20": 35.35690396160249,
+      "atrPct": 4.845820372327939,
+      "earnings": null
+    },
+    {
+      "key": "near_breakout_long",
+      "side": "long",
+      "entryType": "stop",
+      "trigger": 737.0717686241659,
+      "stop": 701.31870989919,
+      "target": 808.5778860741176,
+      "risk": 35.75305872497586,
       "hi20": 735.88,
       "lo20": 567.75,
-      "volRatio": 0.5385180863890222,
+      "volRatio": 0.5406615310775534,
       "symbol": "META",
       "label": "Coiling under 20-day high",
-      "score": 36.079858750037516,
+      "score": 33.26194844761863,
       "why": [
         "Coiling under 20-day high",
         "outperforming SPY by 21.6% over 20d",
-        "StockTwits 20% bullish of 15 votes",
-        "Reddit #12 most-discussed (31 mentions, 1.8x yesterday)",
-        "news negative (-1)",
-        "TradingView ideas 14 long / 2 short"
+        "StockTwits 44% bullish of 9 votes",
+        "Reddit #12 most-discussed (27 mentions, 1.2x yesterday)",
+        "news negative (-2)",
+        "TradingView ideas 13 long / 3 short"
       ],
       "stat": {
-        "n": 107,
-        "winRate": 46.728971962616825,
-        "expR": 0.17151522017842036,
+        "n": 110,
+        "winRate": 45.45454545454545,
+        "expR": 0.1305533682271107,
         "scope": "risk-off"
       },
       "daysToEarn": null,
@@ -1037,19 +1020,44 @@
       "news": {
         "items": [
           {
+            "title": "Why Is Meta Stock Down? Shares Fall 0.2% to $730.22 (Dec 23)",
+            "date": "Thu, 24 Dec 2026 03:30:00 GMT",
+            "source": "Gotrade"
+          },
+          {
+            "title": "US markets today: Nvidia to Meta - How did Magnificent Seven stocks performed amid Santa rally?",
+            "date": "Thu, 24 Dec 2026 02:59:11 GMT",
+            "source": "Livemint"
+          },
+          {
+            "title": "Meta Platforms (NASDAQ:META) COO Javier Olivan Sells 837 Shares of Company Stock",
+            "date": "Thu, 24 Dec 2026 00:13:48 GMT",
+            "source": "MarketBeat"
+          },
+          {
+            "title": "Meta Platforms Chief Operating Officer Olivan Sells 1,466 Shares",
+            "date": "Wed, 23 Dec 2026 23:38:06 GMT",
+            "source": "StockTitan"
+          },
+          {
+            "title": "Senator Blumenthal Warns Meta, Google, OpenAI, SpaceX Chiefs Against Silencing Whistleblowers",
+            "date": "Wed, 23 Dec 2026 22:47:41 GMT",
+            "source": "TradingView"
+          },
+          {
             "title": "Meta Faces a Competition Review Over WhatsApp AI Access in a 500 Million-User Market",
             "date": "Wed, 23 Dec 2026 20:27:11 GMT",
             "source": "TradingView"
           },
           {
-            "title": "Meta Platforms (NASDAQ:META) Faces Mounting Legal Troubles in Book Piracy, Smart Glasses",
-            "date": "Wed, 23 Dec 2026 17:06:33 GMT",
-            "source": "TipRanks"
+            "title": "Meta headlines Citi’s list of top tech picks for 2027 — alongside these under-the-radar stocks",
+            "date": "Wed, 23 Dec 2026 19:51:00 GMT",
+            "source": "MarketWatch"
           },
           {
-            "title": "Citi calls 2027 'the year of personal agents' — and Google, Meta, and Amazon could cash in",
-            "date": "Wed, 23 Dec 2026 16:39:38 GMT",
-            "source": "Yahoo Finance"
+            "title": "Meta Stock: What the EU's TikTok Addictive-Design Fine Means for Meta Platforms",
+            "date": "2026-12-23 17:00:03",
+            "source": "fool.com"
           },
           {
             "title": "Morgan Stanley ties Meta stock’s 2027 test to an AT&T bond gap",
@@ -1070,59 +1078,34 @@
             "title": "Meta Platforms (META) Is Drawing Fresh Attention So What Is Behind It?",
             "date": "Wed, 23 Dec 2026 15:09:42 GMT",
             "source": "Yahoo Finance"
-          },
-          {
-            "title": "Meta headlines Citi's list of top tech picks for 2027 — alongside these under-the-radar stocks",
-            "date": "2026-12-23 14:51:00",
-            "source": "marketwatch.com"
-          },
-          {
-            "title": "Ca$htag$: META Is Lapping the Competition in Digital Advertising",
-            "date": "2026-12-23 14:00:29",
-            "source": "youtube.com"
-          },
-          {
-            "title": "Meta Just Gained 11% in a Week as AI Stocks Bounced: Take Profits, or Buy More?",
-            "date": "Wed, 23 Dec 2026 13:51:30 GMT",
-            "source": "TIKR.com"
-          },
-          {
-            "title": "Why Is Meta Stock Up? 5 Straight Gains Despite a Target Cut",
-            "date": "Wed, 23 Dec 2026 13:14:43 GMT",
-            "source": "FinanceFeeds"
-          },
-          {
-            "title": "Meta Allegedly Shared 90 Terabytes of Pirated Books",
-            "date": "Wed, 23 Dec 2026 13:11:49 GMT",
-            "source": "Yahoo Finance"
           }
         ],
-        "sentiment": -1
+        "sentiment": -2
       },
       "tv": {
-        "long": 14,
-        "short": 2
+        "long": 13,
+        "short": 3
       },
       "social": {
-        "bullish": 3,
-        "bearish": 12,
+        "bullish": 4,
+        "bearish": 5,
         "posts": 30,
-        "redditMentions": 31,
+        "redditMentions": 27,
         "fmp": null,
         "errors": [],
         "sample": [
-          "Bearish: $META 🤯🤯",
-          "Bearish: $META .",
-          "Bearish: $META"
+          "Bearish: $NVDA $GOOGL $META $MSFT",
+          "Bearish: $SPCX $DJT $GOOG $META Right guys ??",
+          "Bearish: $SPCX $NVDA $DJT $GOOG $META Can&#39;t wait to get all the Epstein&#39;s files !!! and all"
         ],
         "redditRank": 12,
-        "redditMentions24hAgo": 17,
-        "bullPct": 20
+        "redditMentions24hAgo": 22,
+        "bullPct": 44.44444444444444
       },
       "close": 730.22,
       "rsi": 67.45513814772013,
       "rs20": 21.625180695841227,
-      "atrPct": 3.264527077616931,
+      "atrPct": 3.264135806101888,
       "earnings": null
     },
     {
@@ -1135,18 +1118,18 @@
       "risk": 0.3514271689145283,
       "hi20": 3.92,
       "lo20": 2.81,
-      "volRatio": 1.0270277910895402,
+      "volRatio": 1.0319773153800118,
       "symbol": "AMC",
       "label": "Coiling under 20-day high",
-      "score": 33.61073335215044,
+      "score": 31.972259274098054,
       "why": [
         "Coiling under 20-day high",
         "outperforming SPY by 25.6% over 20d"
       ],
       "stat": {
-        "n": 107,
-        "winRate": 46.728971962616825,
-        "expR": 0.17151522017842036,
+        "n": 110,
+        "winRate": 45.45454545454545,
+        "expR": 0.1305533682271107,
         "scope": "risk-off"
       },
       "daysToEarn": null,
@@ -1158,8 +1141,8 @@
         "shortScoreError": "HTTP 403"
       },
       "shares": 36,
-      "costGBP": 111.00527225740726,
-      "riskGBP": 9.921949102355926,
+      "costGBP": 110.8652875402972,
+      "riskGBP": 9.909436892710128,
       "edge": true,
       "close": 3.77,
       "rsi": 60.243874027262486,
@@ -1177,31 +1160,24 @@
       "risk": 4.637735985053794,
       "hi20": 92.29,
       "lo20": 80.09,
-      "volRatio": 0.42824014549589057,
+      "volRatio": 0.7488085891907855,
       "symbol": "GM",
       "label": "Coiling under 20-day high",
-      "score": 30.201043834893692,
+      "score": 28.562569756841306,
       "why": [
         "Coiling under 20-day high",
         "outperforming SPY by 7.9% over 20d"
       ],
       "stat": {
-        "n": 107,
-        "winRate": 46.728971962616825,
-        "expR": 0.17151522017842036,
+        "n": 110,
+        "winRate": 45.45454545454545,
+        "expR": 0.1305533682271107,
         "scope": "risk-off"
       },
       "daysToEarn": null,
-      "flow": {
-        "symbol": "GM",
-        "siError": "HTTP 403",
-        "ctbError": "HTTP 403",
-        "scoreError": "HTTP 403",
-        "shortScoreError": "HTTP 403"
-      },
       "shares": 2,
-      "costGBP": 145.0008880933923,
-      "riskGBP": 7.274366491861428,
+      "costGBP": 144.81803273987907,
+      "riskGBP": 7.2651930524849915,
       "edge": true,
       "close": 90.61,
       "rsi": 61.83529987115666,
@@ -1219,23 +1195,23 @@
       "risk": 11.632971175983016,
       "hi20": 441.49,
       "lo20": 407.4,
-      "volRatio": 0.57333383185852,
+      "volRatio": 0.5734745048072336,
       "symbol": "V",
       "label": "Coiling under 20-day high",
-      "score": 26.26879030565473,
+      "score": 24.630316227602343,
       "why": [
         "Coiling under 20-day high"
       ],
       "stat": {
-        "n": 107,
-        "winRate": 46.728971962616825,
-        "expR": 0.17151522017842036,
+        "n": 110,
+        "winRate": 45.45454545454545,
+        "expR": 0.1305533682271107,
         "scope": "risk-off"
       },
       "daysToEarn": null,
       "shares": 1,
-      "costGBP": 346.5463345378492,
-      "riskGBP": 9.12325496708704,
+      "costGBP": 346.1093175419959,
+      "riskGBP": 9.111749961606499,
       "edge": true,
       "close": 440.76,
       "rsi": 62.78118950830287,
@@ -1253,24 +1229,24 @@
       "risk": 6.322279526304698,
       "hi20": 209.77,
       "lo20": 192.38,
-      "volRatio": 0.6609011114178487,
+      "volRatio": 0.667752067140099,
       "symbol": "RTX",
       "label": "Coiling under 20-day high",
-      "score": 24.446436948588193,
+      "score": 22.807962870535807,
       "why": [
         "Coiling under 20-day high",
         "outperforming SPY by 5.0% over 20d"
       ],
       "stat": {
-        "n": 107,
-        "winRate": 46.728971962616825,
-        "expR": 0.17151522017842036,
+        "n": 110,
+        "winRate": 45.45454545454545,
+        "expR": 0.1305533682271107,
         "scope": "risk-off"
       },
       "daysToEarn": null,
       "shares": 2,
-      "costGBP": 329.35830827765386,
-      "riskGBP": 9.916601222352456,
+      "costGBP": 328.9429664774447,
+      "riskGBP": 9.904095756723894,
       "edge": true,
       "close": 209.39,
       "rsi": 62.90758207141303,
@@ -1288,17 +1264,17 @@
       "risk": 18.208711396706008,
       "hi20": 682.16,
       "lo20": 631.25,
-      "volRatio": 0.4647504021176099,
+      "volRatio": 0.47113405953608245,
       "symbol": "MA",
       "label": "Coiling under 20-day high",
-      "score": 22.918169080089083,
+      "score": 21.279695002036696,
       "why": [
         "Coiling under 20-day high"
       ],
       "stat": {
-        "n": 107,
-        "winRate": 46.728971962616825,
-        "expR": 0.17151522017842036,
+        "n": 110,
+        "winRate": 45.45454545454545,
+        "expR": 0.1305533682271107,
         "scope": "risk-off"
       },
       "daysToEarn": null,
@@ -1322,17 +1298,17 @@
       "risk": 21.255275011779872,
       "hi20": 628.76,
       "lo20": 570.26,
-      "volRatio": 0.3875209575834947,
+      "volRatio": 0.5203747435093131,
       "symbol": "LMT",
       "label": "Coiling under 20-day high",
-      "score": 22.472870295788724,
+      "score": 20.834396217736337,
       "why": [
         "Coiling under 20-day high"
       ],
       "stat": {
-        "n": 107,
-        "winRate": 46.728971962616825,
-        "expR": 0.17151522017842036,
+        "n": 110,
+        "winRate": 45.45454545454545,
+        "expR": 0.1305533682271107,
         "scope": "risk-off"
       },
       "daysToEarn": null,
@@ -1347,467 +1323,130 @@
       "earnings": null
     }
   ],
-  "shorts": [
-    {
-      "key": "near_breakdown_short",
-      "side": "short",
-      "entryType": "stop",
-      "trigger": 31.647185870565707,
-      "stop": 44.03160975359454,
-      "target": 6.878338104508046,
-      "risk": 12.38442388302883,
-      "hi20": 76.08,
-      "lo20": 32.06,
-      "volRatio": 0.793298531349444,
-      "symbol": "SOXS",
-      "label": "Sagging onto 20-day low",
-      "score": 36.90200466475303,
-      "why": [
-        "Sagging onto 20-day low",
-        "underperforming SPY by 43.3% over 20d",
-        "StockTwits 56% bullish of 9 votes",
-        "TradingView ideas 16 long / 1 short"
-      ],
-      "stat": {
-        "n": 143,
-        "winRate": 37.76223776223776,
-        "expR": 0.07173312315477351,
-        "scope": "risk-off"
-      },
-      "daysToEarn": null,
-      "flow": {
-        "symbol": "SOXS",
-        "siError": "HTTP 403",
-        "ctbError": "HTTP 403",
-        "scoreError": "HTTP 403",
-        "shortScoreError": "HTTP 403"
-      },
-      "shares": 1,
-      "costGBP": 24.819570281757134,
-      "riskGBP": 9.71258803929827,
-      "edge": true,
-      "news": {
-        "items": [
-          {
-            "title": "SOXS Dec 2026 64.000 put (SOXS261224P00064000) interactive stock chart – Yahoo Finance",
-            "date": "Wed, 23 Dec 2026 15:13:40 GMT",
-            "source": "Yahoo Finance Singapore"
-          },
-          {
-            "title": "SOXS Jan 2027 54.000 call (SOXS270122C00054000) interactive stock chart",
-            "date": "Wed, 23 Dec 2026 14:10:14 GMT",
-            "source": "Yahoo Finance Australia"
-          },
-          {
-            "title": "SOXS Jan 2027 65.000 call (SOXS270122C00065000) interactive stock chart",
-            "date": "Wed, 23 Dec 2026 14:02:20 GMT",
-            "source": "Yahoo Finance UK"
-          },
-          {
-            "title": "SOXS Jan 2027 21.000 call (SOXS270122C00021000) interactive stock chart",
-            "date": "Wed, 23 Dec 2026 13:11:49 GMT",
-            "source": "Yahoo Finance UK"
-          },
-          {
-            "title": "SOXS Jan 2027 49.000 call (SOXS270122C00049000) interactive stock chart",
-            "date": "Wed, 23 Dec 2026 12:32:11 GMT",
-            "source": "Yahoo Finance UK"
-          },
-          {
-            "title": "SOXS Dec 2026 39.000 call (SOXS261224C00039000) interactive stock chart",
-            "date": "Wed, 23 Dec 2026 11:03:05 GMT",
-            "source": "Yahoo Finance Australia"
-          },
-          {
-            "title": "SOXS Jan 2027 50.000 call (SOXS270108C00050000) stock historical prices and data",
-            "date": "Wed, 23 Dec 2026 10:52:36 GMT",
-            "source": "Yahoo Finance Australia"
-          },
-          {
-            "title": "SOXS Jan 2028 85.000 call (SOXS280121C00085000) interactive stock chart",
-            "date": "Wed, 23 Dec 2026 09:09:53 GMT",
-            "source": "Yahoo Finance UK"
-          },
-          {
-            "title": "SOXS270108C00024000 Interactive Stock Chart | SOXS Jan 2027 24.000 call Stock",
-            "date": "Wed, 23 Dec 2026 07:33:43 GMT",
-            "source": "Yahoo Finance"
-          },
-          {
-            "title": "SOXS Dec 2026 25.000 call (SOXS261224C00025000) stock price, news, quote and history",
-            "date": "Wed, 23 Dec 2026 07:31:57 GMT",
-            "source": "Yahoo Finance Singapore"
-          },
-          {
-            "title": "SOXS Dec 2026 28.000 call (SOXS261224C00028000) stock price, news, quote and history",
-            "date": "Wed, 23 Dec 2026 07:19:16 GMT",
-            "source": "Yahoo Finance UK"
-          },
-          {
-            "title": "SOXS Jan 2027 46.500 call (SOXS270122C00046500) Stock Price, News, Quote & History",
-            "date": "Wed, 23 Dec 2026 06:52:07 GMT",
-            "source": "Yahoo! Finance Canada"
-          }
-        ],
-        "sentiment": 0
-      },
-      "tv": {
-        "long": 16,
-        "short": 1
-      },
-      "social": {
-        "bullish": 5,
-        "bearish": 4,
-        "posts": 30,
-        "redditMentions": 0,
-        "fmp": null,
-        "errors": [],
-        "sample": [
-          "Bullish: $SOXS I must say, it’s been tough. Blood pressure has been high. Doc wants to increase med",
-          "Bearish: $SOXS don’t hold this ticker. Just my advice to you. This has nothing in it.",
-          "Bullish: $SOXS going to 300 soon! maybe by new year!! buy now for infinite profit. sell around 2000"
-        ],
-        "redditRank": null,
-        "redditMentions24hAgo": null,
-        "bullPct": 55.55555555555556
-      },
-      "close": 35.91,
-      "rsi": 42.94532294807284,
-      "rs20": -43.27121135703918,
-      "atrPct": 22.991597295143105,
-      "earnings": null
-    },
-    {
-      "key": "near_breakdown_short",
-      "side": "short",
-      "entryType": "stop",
-      "trigger": 1.1869245402058086,
-      "stop": 1.279188334031548,
-      "target": 1.00239695255433,
-      "risk": 0.09226379382573935,
-      "hi20": 1.38,
-      "lo20": 1.19,
-      "volRatio": 1.1806393629035365,
-      "symbol": "SNDL",
-      "label": "Sagging onto 20-day low",
-      "score": 30.600773289330107,
-      "why": [
-        "Sagging onto 20-day low",
-        "underperforming SPY by 5.4% over 20d",
-        "StockTwits 100% bullish of 17 votes",
-        "TradingView ideas 19 long / 1 short"
-      ],
-      "stat": {
-        "n": 143,
-        "winRate": 37.76223776223776,
-        "expR": 0.07173312315477351,
-        "scope": "risk-off"
-      },
-      "daysToEarn": null,
-      "flow": {
-        "symbol": "SNDL",
-        "siError": "HTTP 403",
-        "ctbError": "HTTP 403",
-        "scoreError": "HTTP 403",
-        "shortScoreError": "HTTP 403"
-      },
-      "shares": 138,
-      "costGBP": 128.45805907692915,
-      "riskGBP": 9.985494002738653,
-      "edge": true,
-      "news": {
-        "items": [
-          {
-            "title": "SNDL stock falls over 4% as downside momentum persists below key moving averages",
-            "date": "Wed, 23 Dec 2026 20:52:41 GMT",
-            "source": "Traders Union"
-          },
-          {
-            "title": "SNDL stock trades sideways as sellers maintain control near $1.16 support",
-            "date": "Wed, 23 Dec 2026 15:23:50 GMT",
-            "source": "Traders Union"
-          },
-          {
-            "title": "SNDL Jan 2028 2.500 call (SNDL280121C00002500) interactive stock chart",
-            "date": "Wed, 23 Dec 2026 04:18:32 GMT",
-            "source": "Yahoo Finance UK"
-          },
-          {
-            "title": "SNDL Apr 2027 3.000 call (SNDL270416C00003000) Interactive Stock Chart - Yahoo Finance",
-            "date": "Wed, 23 Dec 2026 03:03:58 GMT",
-            "source": "Yahoo! Finance Canada"
-          },
-          {
-            "title": "SNDL Inc. Market Cap – NASDAQ:SNDL",
-            "date": "Wed, 23 Dec 2026 03:01:18 GMT",
-            "source": "TradingView"
-          },
-          {
-            "title": "SNDL Jan 2028 2.500 call (SNDL280121C00002500) stock price, news, quote and history",
-            "date": "Wed, 23 Dec 2026 02:59:41 GMT",
-            "source": "Yahoo Finance UK"
-          },
-          {
-            "title": "SNDL stock consolidates near $1.3 resistance amid mixed momentum signals",
-            "date": "Tue, 22 Dec 2026 15:26:39 GMT",
-            "source": "Traders Union"
-          },
-          {
-            "title": "Nasdaq Composite Stock in Focus: SNDL (NASDAQ:SNDL) Puts Regulatory Progress in the Spotlight",
-            "date": "Tue, 22 Dec 2026 06:27:00 GMT",
-            "source": "Kalkine Media"
-          },
-          {
-            "title": "SNDL falls as weak momentum keeps sellers in charge",
-            "date": "Mon, 21 Dec 2026 17:02:39 GMT",
-            "source": "Traders Union"
-          },
-          {
-            "title": "SNDL shares drop almost 5% after early gains are reversed and no support emerges",
-            "date": "Mon, 21 Dec 2026 15:01:38 GMT",
-            "source": "Traders Union"
-          },
-          {
-            "title": "SNDL Dec 2026 1.500 put (SNDL261218P00001500) stock historical prices and data",
-            "date": "Mon, 21 Dec 2026 02:36:36 GMT",
-            "source": "Yahoo Finance UK"
-          },
-          {
-            "title": "SNDL270716P00002000 Interactive Stock Chart | SNDL Jul 2027 2.000 put Stock",
-            "date": "Mon, 21 Dec 2026 01:36:54 GMT",
-            "source": "Yahoo Finance"
-          }
-        ],
-        "sentiment": 0
-      },
-      "tv": {
-        "long": 19,
-        "short": 1
-      },
-      "social": {
-        "bullish": 17,
-        "bearish": 0,
-        "posts": 30,
-        "redditMentions": 0,
-        "fmp": null,
-        "errors": [],
-        "sample": [
-          "Bullish: $SNDL $GTBIF $CURLF $TRLV the only green cannabis stock i&#39;m aware of is $AAWH 🤷‍♂️👇",
-          "Bullish: $SNDL time to add. MSOs will start is issuing PR s how large their medical S3 business is ",
-          "Bullish: $SNDL"
-        ],
-        "redditRank": null,
-        "redditMentions24hAgo": null,
-        "bullPct": 100
-      },
-      "close": 1.19,
-      "rsi": 35.99693076412714,
-      "rs20": -5.430724192325009,
-      "atrPct": 5.168839990237495,
-      "earnings": null
-    }
-  ],
+  "shorts": [],
   "setup_stats": {
     "near_breakout_long|all": {
-      "n": 1063,
-      "wins": 394,
-      "sumR": 6.414116189616182
+      "n": 1081,
+      "wins": 400,
+      "sumR": 20.004693734492484
     },
     "near_breakout_long|risk-on": {
-      "n": 956,
-      "wins": 344,
-      "sumR": -11.9380123694748
+      "n": 971,
+      "wins": 350,
+      "sumR": 5.643823229510284
     },
     "pullback_long|all": {
-      "n": 1142,
-      "wins": 415,
-      "sumR": -0.4801300579666872
+      "n": 1162,
+      "wins": 425,
+      "sumR": 11.53140509766066
     },
     "pullback_long|risk-on": {
-      "n": 1026,
-      "wins": 387,
-      "sumR": 45.75341405229613
+      "n": 1041,
+      "wins": 394,
+      "sumR": 52.264867096504005
     },
     "breakout_long|all": {
-      "n": 761,
-      "wins": 310,
-      "sumR": 120.1541866271382
+      "n": 793,
+      "wins": 319,
+      "sumR": 107.14810789079972
     },
     "breakout_long|risk-on": {
-      "n": 709,
-      "wins": 281,
-      "sumR": 96.35188396335555
+      "n": 739,
+      "wins": 288,
+      "sumR": 79.34580522703119
     },
     "rally_short|all": {
-      "n": 725,
-      "wins": 218,
-      "sumR": -155.64452105999965
+      "n": 740,
+      "wins": 229,
+      "sumR": -137.31526474339682
     },
     "rally_short|risk-off": {
-      "n": 199,
-      "wins": 59,
-      "sumR": -43.0379074260429
+      "n": 197,
+      "wins": 60,
+      "sumR": -40.666655461025385
     },
     "breakdown_short|all": {
-      "n": 443,
-      "wins": 136,
-      "sumR": -96.15093353731991
+      "n": 448,
+      "wins": 133,
+      "sumR": -113.1436666965927
     },
     "breakdown_short|risk-off": {
-      "n": 124,
-      "wins": 31,
-      "sumR": -45.085638097781704
+      "n": 131,
+      "wins": 32,
+      "sumR": -53.662970452865586
     },
     "near_breakdown_short|all": {
-      "n": 541,
-      "wins": 199,
-      "sumR": -5.989538699555136
+      "n": 542,
+      "wins": 193,
+      "sumR": -32.72810949809409
     },
     "near_breakdown_short|risk-off": {
       "n": 143,
       "wins": 54,
-      "sumR": 10.257836611132612
-    },
-    "oversold_long|all": {
-      "n": 34,
-      "wins": 9,
-      "sumR": 1.1743949197761567
-    },
-    "oversold_long|risk-on": {
-      "n": 25,
-      "wins": 7,
-      "sumR": 6.861761136517574
-    },
-    "pullback_long|risk-off": {
-      "n": 116,
-      "wins": 28,
-      "sumR": -46.23354411026291
-    },
-    "rally_short|risk-on": {
-      "n": 526,
-      "wins": 159,
-      "sumR": -112.60661363395683
-    },
-    "near_breakout_long|risk-off": {
-      "n": 107,
-      "wins": 50,
-      "sumR": 18.35212855909098
+      "sumR": 3.6639770538039547
     },
     "near_breakdown_short|risk-on": {
-      "n": 398,
-      "wins": 145,
-      "sumR": -16.247375310687744
+      "n": 399,
+      "wins": 139,
+      "sumR": -36.392086551898025
     },
     "breakdown_short|risk-on": {
-      "n": 319,
-      "wins": 105,
-      "sumR": -51.06529543953818
+      "n": 317,
+      "wins": 101,
+      "sumR": -59.4806962437271
+    },
+    "rally_short|risk-on": {
+      "n": 543,
+      "wins": 169,
+      "sumR": -96.6486092823713
     },
     "overbought_short|all": {
-      "n": 53,
-      "wins": 17,
-      "sumR": -3.078822144188284
+      "n": 41,
+      "wins": 12,
+      "sumR": -4.512695856802523
     },
     "overbought_short|risk-on": {
-      "n": 47,
-      "wins": 15,
-      "sumR": -4.4853957920150815
+      "n": 40,
+      "wins": 12,
+      "sumR": -3.512695856802523
+    },
+    "pullback_long|risk-off": {
+      "n": 121,
+      "wins": 31,
+      "sumR": -40.73346199884346
+    },
+    "oversold_long|all": {
+      "n": 37,
+      "wins": 9,
+      "sumR": -1.8256051357233638
+    },
+    "oversold_long|risk-on": {
+      "n": 26,
+      "wins": 7,
+      "sumR": 5.8617610810477725
+    },
+    "near_breakout_long|risk-off": {
+      "n": 110,
+      "wins": 50,
+      "sumR": 14.360870504982177
     },
     "breakout_long|risk-off": {
-      "n": 52,
-      "wins": 29,
-      "sumR": 23.802302663782648
+      "n": 54,
+      "wins": 31,
+      "sumR": 27.80230266376853
     },
     "oversold_long|risk-off": {
-      "n": 9,
+      "n": 11,
       "wins": 2,
-      "sumR": -5.687366216741417
+      "sumR": -7.687366216771137
     },
     "overbought_short|risk-off": {
-      "n": 6,
-      "wins": 2,
-      "sumR": 1.4065736478267978
+      "n": 1,
+      "wins": 0,
+      "sumR": -1
     }
   },
   "econ": [
-    {
-      "date": "2026-12-23 13:30:00",
-      "event": "Durable Goods Orders Ex Transp MoM (Nov)",
-      "estimate": 0.5,
-      "previous": 0.5
-    },
-    {
-      "date": "2026-12-23 13:30:00",
-      "event": "Durable Goods Orders Ex Defense MoM (Nov)",
-      "estimate": 0.2,
-      "previous": 0.4
-    },
-    {
-      "date": "2026-12-23 13:30:00",
-      "event": "Personal Spending MoM (Nov)",
-      "estimate": 0.3,
-      "previous": 0.2
-    },
-    {
-      "date": "2026-12-23 13:30:00",
-      "event": "Personal Income MoM (Nov)",
-      "estimate": 0.3,
-      "previous": 0.8
-    },
-    {
-      "date": "2026-12-23 13:30:00",
-      "event": "Initial Jobless Claims (Dec/19)",
-      "estimate": 190,
-      "previous": 181
-    },
-    {
-      "date": "2026-12-23 13:30:00",
-      "event": "Core PCE Price Index MoM (Nov)",
-      "estimate": 0.2,
-      "previous": 0.3
-    },
-    {
-      "date": "2026-12-23 13:30:00",
-      "event": "Durable Goods Orders MoM (Nov)",
-      "estimate": -0.6,
-      "previous": 0.1
-    },
-    {
-      "date": "2026-12-23 13:30:00",
-      "event": "GDP Growth Rate QoQ (Q3)",
-      "estimate": 4.3,
-      "previous": 2.2
-    },
-    {
-      "date": "2026-12-23 13:30:00",
-      "event": "Continuing Jobless Claims (Dec/12)",
-      "estimate": 1695,
-      "previous": 1671
-    },
-    {
-      "date": "2026-12-23 13:30:00",
-      "event": "Jobless Claims 4-Week Average (Dec/19)",
-      "estimate": 186,
-      "previous": 187
-    },
-    {
-      "date": "2026-12-23 13:30:00",
-      "event": "Core PCE Price Index YoY (Nov)",
-      "estimate": 3.4,
-      "previous": 3.3
-    },
-    {
-      "date": "2026-12-23 15:00:00",
-      "event": "New Home Sales (Nov)",
-      "estimate": 0.652,
-      "previous": 0.632
-    },
-    {
-      "date": "2026-12-23 15:00:00",
-      "event": "New Home Sales MoM (Nov)",
-      "estimate": -5.8,
-      "previous": 2.8
-    },
     {
       "date": "2026-12-28 13:30:00",
       "event": "Goods Trade Balance (Nov)",
@@ -1819,6 +1458,24 @@
       "event": "FOMC Minutes",
       "estimate": null,
       "previous": null
+    },
+    {
+      "date": "2026-12-31 13:30:00",
+      "event": "Jobless Claims 4-Week Average (Dec/26)",
+      "estimate": 187,
+      "previous": 184.5
+    },
+    {
+      "date": "2026-12-31 13:30:00",
+      "event": "Initial Jobless Claims (Dec/26)",
+      "estimate": 190,
+      "previous": 181
+    },
+    {
+      "date": "2026-12-31 13:30:00",
+      "event": "Continuing Jobless Claims (Dec/19)",
+      "estimate": 1698,
+      "previous": 1652
     }
   ],
   "holdings": [
@@ -1834,8 +1491,8 @@
       "atrPct": 6.214450378683086,
       "adx": 17.18765568126703,
       "e20": 3.4866874514694874,
-      "e50": 3.253283362789907,
-      "e200": 2.664025826322702,
+      "e50": 3.2532833627898903,
+      "e200": 2.663990572003976,
       "avgVol20": 23653788.35,
       "dollarVol": 89174782.0795,
       "trend": "up",
@@ -1860,8 +1517,8 @@
       "atrPct": 5.168839990237495,
       "adx": 21.356702593314562,
       "e20": 1.297834485533583,
-      "e50": 1.3093467506051928,
-      "e200": 1.3894318923104414,
+      "e50": 1.3093467506051937,
+      "e200": 1.3894392742696593,
       "avgVol20": 1450292.15,
       "dollarVol": 1725847.6585,
       "trend": "down",
