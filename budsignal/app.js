@@ -256,6 +256,9 @@
   function setupChart(candles, ind, signals, breakout) {
     chart.canvas = $('chart');
     chart.ctx = chart.canvas.getContext('2d');
+    // keep the screen-reader label on the market actually shown — the
+    // static HTML label predates the multi-market tabs
+    chart.canvas.setAttribute('aria-label', `${ASSETS[currentAsset]?.pair || currentAsset} 4-hour candlestick chart with EMA 20 and EMA 50 overlays and signal markers. Details available in the track record table below.`);
     chart.candles = candles;
     chart.ind = ind;
     chart.signals = signals;
