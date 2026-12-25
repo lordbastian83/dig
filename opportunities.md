@@ -1,26 +1,26 @@
 # Opportunity scan — 2026-12-25
 
 ## ⭐ Best trade to execute: LONG PLTR
-- **Setup:** Coiling under 20-day high, score 39; setup history 46% / +0.16R (n=108)
+- **Setup:** Coiling under 20-day high, score 42; setup history 46% / +0.16R (n=108)
 - **Plan:** Buy Stop order, 1 shares at 211.37, good for 3 sessions (cancel if not filled); attach Stop-Loss 199.46 and Take-Profit 235.19.
 - **Money:** ≈ £165 position, £9.3 at risk, £18.6 if the target hits
-- **Why:** outperforming SPY by 24.0% over 20d; StockTwits 87% bullish of 15 votes; Reddit #47 most-discussed (6 mentions, 1.2x yesterday); news negative (-1); TradingView ideas 12 long / 6 short
+- **Why:** outperforming SPY by 24.0% over 20d; StockTwits 86% bullish of 7 votes; Reddit #69 most-discussed (2 mentions, 0.3x yesterday); TradingView ideas 12 long / 6 short
 - **ORTEX:** — · **TradingView ideas:** 12 long / 6 short
-- **Social:** StockTwits 87% bullish (13/15 votes, 30 posts in 3d) · Reddit #47 most-discussed, 6 mentions
-  - Bullish: $PLTR Short term bullish signal.
-  - Bullish: @AIbubblez i own an investment firm that employs CPAs 😂 harvesting losses to offset gains
-  - Bullish: @victormonteiro21 my friend. . The commentary was on $APP but now that you mention $PLTR I
+- **Social:** StockTwits 86% bullish (6/7 votes, 30 posts in 3d) · Reddit #69 most-discussed, 2 mentions
+  - Bullish: $PLTR https://youtu.be/w85tbzVSzt0?is=16FwcUEsOkIoX236
+  - Bullish: $PLTR 😁
+  - Bullish: Merry Christmas everyone! 🎄 $QQQ is up almost 9% since the December 15th close. That&#39;
 - **Latest headlines:**
+  - PD or PLTR: Which Is the Better Value Stock Right Now? (zacks.com)
+  - ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027? (fool.com)
+  - Peter Thiel Bought $122 Million of Palantir Stock 5 Weeks Ago. He's Up $55 Million (247wallst.com)
+  - Palantir's Cult Premium vs. Western Digital's 69.2% Margin—One of These Multiples Is Fiction (247wallst.com)
   - Palantir (PLTR) Stock Forecast & Price Prediction for 2026, 2027, 2028–2030, 2040 and Beyond (LiteFinance)
   - Bearish Options Bets On Palantir (NASDAQ: PLTR) May Backfire As Bullish Signals Stack Up For 2027 (Foreign Policy Journal)
-  - Palantir's Poland Deal and JPMorgan Send PLTR Stock Near Records, Despite Michael Burry's Short (FXLeaders)
-  - Palantir Technologies Inc. (PLTR) Stock Forecasts (Yahoo! Finance Canada)
-  - Michael Burry Shorts Palantir Stock Again, Calls Its $500 Billion Value 'Laughable' (TradingView)
-  - Stanley Druckenmiller Dumped Palantir Stock Earlier in the Artificial Intelligence (AI) Revolution. Here's Why He Just Bought It Back. (fool.com)
-- **Runners-up:** ▲ AMC (Coiling under 20-day high, score 37), ▲ GM (Coiling under 20-day high, score 36)
+- **Runners-up:** ▲ GM (Coiling under 20-day high, score 37), ▲ AMC (Coiling under 20-day high, score 37)
 
 Universe 121 symbols (core + today's movers + upcoming large-cap earnings). Market regime: **risk-off** (SPY not above its 200-day with 20 > 50 EMA). Sizing: £1000 account, 1% risk (£10) per trade, GBPUSD 1.2783, no leverage.
-ORTEX short data + stock/short scores on 5 symbols (~23 credits).
+ORTEX short data + stock/short scores on 10 symbols (~45 credits).
 
 ## Macro
 - **S&P 500 (SPY)** 740.23 (+0.79%), trend up, RSI 57, 20d +3.3%
@@ -35,18 +35,18 @@ ORTEX short data + stock/short scores on 5 symbols (~23 credits).
 **High-impact US data, next 7 days**
 - 2026-12-28 13:30:00 Goods Trade Balance (Nov) (est -145.8, prev -149.7)
 - 2026-12-30 19:00:00 FOMC Minutes
-- 2026-12-31 13:30:00 Initial Jobless Claims (Dec/26) (est 185, prev 181)
 - 2026-12-31 13:30:00 Continuing Jobless Claims (Dec/19) (est 1698, prev 1652)
 - 2026-12-31 13:30:00 Jobless Claims 4-Week Average (Dec/26) (est 187, prev 184.5)
+- 2026-12-31 13:30:00 Initial Jobless Claims (Dec/26) (est 185, prev 181)
 
 ## Actionable longs (setup expectancy >= +0.05R over 100+ trades)
 | # | Symbol | Setup | Score | Close | Entry | Stop | Target | Shares | Cost £ | Risk £ | Setup history (win / exp) | ORTEX (SI 3w Δ, borrow, scores) | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | **NET** | Coiling under 20-day high (stop order) | 46 | 396.92 | 399.12 | 365.44 | 466.50 | too big | 0 | 0.0 | 46% / +0.16R (n=108) | — | outperforming SPY by 36.8% over 20d; StockTwits 67% bullish of 6 votes; Reddit #78 most-discussed (3 mentions, 3.0x yesterday); news positive (+3); TradingView ideas 9 long / 7 short |
-| 2 | **PLTR** | Coiling under 20-day high (stop order) | 39 | 208.16 | 211.37 | 199.46 | 235.19 | 1 | 165 | 9.3 | 46% / +0.16R (n=108) | — | outperforming SPY by 24.0% over 20d; StockTwits 87% bullish of 15 votes; Reddit #47 most-discussed (6 mentions, 1.2x yesterday); news negative (-1); TradingView ideas 12 long / 6 short |
-| 3 | **META** | Coiling under 20-day high (stop order) | 37 | 736.89 | 738.16 | 703.34 | 807.81 | too big | 0 | 0.0 | 46% / +0.16R (n=108) | — | outperforming SPY by 17.5% over 20d; StockTwits 63% bullish of 8 votes; Reddit #34 most-discussed (8 mentions, 0.3x yesterday); news negative (-2); TradingView ideas 13 long / 3 short |
-| 4 | **AMC** | Coiling under 20-day high (stop order) | 37 | 3.910 | 3.932 | 3.584 | 4.627 | 36 | 111 | 9.8 | 46% / +0.16R (n=108) | — | outperforming SPY by 18.5% over 20d; StockTwits 91% bullish (crowded, contrarian caution); Reddit #81 most-discussed (3 mentions, 1.0x yesterday); news positive (+1); TradingView ideas 11 long / 1 short |
-| 5 | **GM** | Coiling under 20-day high (stop order) | 36 | 91.67 | 92.44 | 87.94 | 101.44 | 2 | 145 | 7.0 | 46% / +0.16R (n=108) | — | outperforming SPY by 5.9% over 20d; StockTwits 67% bullish of 6 votes; Reddit #72 most-discussed (3 mentions, 3.0x yesterday); news positive (+2) |
+| 1 | **NET** | Coiling under 20-day high (stop order) | 46 | 396.92 | 399.12 | 365.44 | 466.50 | too big | 0 | 0.0 | 46% / +0.16R (n=108) | — | outperforming SPY by 36.8% over 20d; StockTwits 67% bullish of 6 votes; news positive (+4); TradingView ideas 9 long / 7 short |
+| 2 | **PLTR** | Coiling under 20-day high (stop order) | 42 | 208.16 | 211.37 | 199.46 | 235.19 | 1 | 165 | 9.3 | 46% / +0.16R (n=108) | — | outperforming SPY by 24.0% over 20d; StockTwits 86% bullish of 7 votes; Reddit #69 most-discussed (2 mentions, 0.3x yesterday); TradingView ideas 12 long / 6 short |
+| 3 | **META** | Coiling under 20-day high (stop order) | 40 | 736.89 | 738.16 | 703.34 | 807.81 | too big | 0 | 0.0 | 46% / +0.16R (n=108) | — | outperforming SPY by 17.5% over 20d; Reddit #19 most-discussed (8 mentions, 0.9x yesterday); news negative (-1); TradingView ideas 13 long / 2 short |
+| 4 | **GM** | Coiling under 20-day high (stop order) | 37 | 91.67 | 92.44 | 87.94 | 101.44 | 2 | 145 | 7.0 | 46% / +0.16R (n=108) | — | outperforming SPY by 5.9% over 20d; news positive (+3) |
+| 5 | **AMC** | Coiling under 20-day high (stop order) | 37 | 3.910 | 3.932 | 3.584 | 4.627 | 36 | 111 | 9.8 | 46% / +0.16R (n=108) | — | outperforming SPY by 18.5% over 20d; StockTwits 91% bullish (crowded, contrarian caution); Reddit #75 most-discussed (2 mentions, 0.5x yesterday); news positive (+1); TradingView ideas 11 long / 1 short |
 | 6 | **LMT** | Coiling under 20-day high (stop order) | 18 | 624.79 | 629.44 | 609.01 | 670.30 | too big | 0 | 0.0 | 46% / +0.16R (n=108) | — |  |
 
 ## Actionable shorts (setup expectancy >= +0.05R over 100+ trades)
