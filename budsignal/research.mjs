@@ -1082,6 +1082,82 @@ async function main() {
     console.log('early-trail-robustness study evaluated');
   }
 
+  // ---- Entry-lookback robustness of the daily swing-55 ----
+  // Pre-registered (2026-12-27) as a ROBUSTNESS report, not an adoption
+  // decision: no rule change can come from it. The two trail studies
+  // above move the EXIT knob; this moves the ENTRY knob. The live swing
+  // enters on a 55-day Donchian breakout. If neighbouring lookbacks
+  // (45, 70) perform about as well in the validate period, 55 sits on a
+  // plateau and the entry choice is robust; if 55 alone stands far above
+  // sharply worse neighbours, the validated edge leans on one tuned knob
+  // and is flagged fragile. Exits are held at the live rule (initial
+  // 2×ATR stop, 3×ATR trail behind the best close, 24-day window), same
+  // cost model and 70/30 split. Unlike the trail studies, each row has
+  // its own trade set — a different lookback fires different entries —
+  // so row counts differ by construction.
+  {
+    const lookbacks = [35, 45, 55, 70];
+    const simTrail = (arr, i, side, atr) => {
+      const dir = side === 'long' ? 1 : -1;
+      const entry = arr[i].c;
+      let best = entry;
+      const stop0 = entry - dir * 2 * atr;
+      const end = Math.min(arr.length - 1, i + 24);
+      let exitP = arr[end].c;
+      for (let k = i + 1; k <= end; k++) {
+        const c = arr[k].c;
+        if (dir * (c - best) > 0) best = c;
+        const trail = best - dir * 3 * atr;
+        const s = dir === 1 ? Math.max(stop0, trail) : Math.min(stop0, trail);
+        if (dir * (c - s) <= 0) { exitP = c; break; }
+        exitP = c;
+      }
+      return ((dir * (exitP - entry)) / entry) * 100;
+    };
+    const pools = new Map();
+    const put = (li, period, m) => {
+      const k = `${li}|${period}`;
+      if (!pools.has(k)) pools.set(k, []);
+      pools.get(k).push(m);
+    };
+    for (const [asset] of Object.entries(ASSETS)) {
+      const c4 = histories[asset];
+      if (!c4 || c4.length < 800) continue;
+      const daily = E.toDailyCandles(c4);
+      if (daily.length < 400) continue;
+      const ind = E.computeIndicators(daily);
+      const cost = costOf(asset);
+      const splitT = daily[Math.floor(daily.length * 0.7)].t;
+      for (let li = 0; li < lookbacks.length; li++) {
+        for (const s of E.computeBreakoutSignals(daily, ind, { lookback: lookbacks[li] })) {
+          const atr = ind.atr[s.i];
+          if (atr == null || s.i >= daily.length - 1) continue;
+          put(li, s.t < splitT ? 'train' : 'validate', simTrail(daily, s.i, s.side, atr) - cost);
+        }
+      }
+    }
+    lines.push(
+      '## Entry-lookback robustness of the daily swing-55',
+      '',
+      'Pre-registered as a robustness report, never an adoption decision: no rule change can come from it. ' +
+      'The live swing enters on a 55-day Donchian breakout; the same live exits (2×ATR stop, 3×ATR trail, 24-day window) are re-run with only the entry lookback moved. ' +
+      'Read-out rule, fixed in advance: if the 55 row and its neighbours (45, 70) perform broadly alike in the validate period, the entry choice is robust; ' +
+      'if 55 alone stands far above sharply worse neighbours, the validated edge leans on one tuned knob and is flagged fragile. ' +
+      'Each row fires its own trade set, so counts differ by construction — compare per-trade nets, not totals. ' +
+      '(The 4h lookback grid above asks the same question of the 4h stream with its generic trailing exit; this one is the funded daily stream with its grid-validated live exits.)',
+      '',
+      '| Lookback | Train (net) | Validate (net) | Note |',
+      '|---|---|---|---|',
+    );
+    for (let li = 0; li < lookbacks.length; li++) {
+      const tr = stats(pools.get(`${li}|train`) || []);
+      const va = stats(pools.get(`${li}|validate`) || []);
+      lines.push(`| ${lookbacks[li]}d | ${fmtStats(tr)} | ${fmtStats(va)} | ${lookbacks[li] === 55 ? 'live rule' : ''} |`);
+    }
+    lines.push('');
+    console.log('lookback-robustness study evaluated');
+  }
+
   // ---- Cost robustness of the funded daily swing-55 ----
   // Pre-registered as a FRAGILITY report, not an adoption decision: no
   // rule changes can come from it. Live spreads widen at news times, so
