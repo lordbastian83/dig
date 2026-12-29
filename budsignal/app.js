@@ -1798,6 +1798,22 @@
   /* ---------------- intel desk (published by budsignal-intel.yml) ---------------- */
 
   const INTEL_URL = 'https://raw.githubusercontent.com/lordbastian83/dig/budsignal-data/intel.json';
+  // Intel tables are context feeds read on phones too: compact the money
+  // columns so the value cell fits a 390px card instead of sitting
+  // off-screen behind a horizontal scroll. Exact figures stay in title=.
+  const fmtUsdK = (v) => {
+    if (v == null || !isFinite(v)) return '—';
+    const a = Math.abs(v);
+    if (a >= 1e9) return '$' + (v / 1e9).toFixed(2) + 'B';
+    if (a >= 1e6) return '$' + (v / 1e6).toFixed(2) + 'M';
+    if (a >= 1e3) return '$' + Math.round(v / 1e3) + 'K';
+    return '$' + Math.round(v);
+  };
+  const compactAmountRange = (s) => {
+    if (!s) return '—';
+    return s.replace(/\$([\d,]+)/g, (_, n) => fmtUsdK(parseFloat(n.replace(/,/g, '')))).replace(/\s*-\s*/g, '\u2013');
+  };
+
   async function renderIntel() {
     const macroEl = $('intel-macro');
     if (!macroEl) return;
@@ -1828,12 +1844,12 @@
     // fetcher stores '?' — render a muted dash, not a cryptic question mark.
     const tickCell = (t) => (!t || t === '?') ? '<td class="no-ticker" title="No ticker in the disclosure (non-stock asset or basket)">—</td>' : `<td>${esc(t)}</td>`;
     $('intel-congress').innerHTML = (d.congress || []).map((g) =>
-      `<tr><td>${esc(String(new Date(g.t).toISOString()).slice(0, 10))}</td>${tickCell(g.ticker)}<td>${esc(g.who)}</td><td class="${/p|buy/i.test(g.side) ? 'move-pos' : 'move-neg'}">${esc(g.side)}</td><td class="num">${esc(g.amount || '—').replace(/-/g, '-<wbr>')}</td></tr>`).join('') || emptyRow(5, srcMsg('congress'));
+      `<tr><td>${esc(String(new Date(g.t).toISOString()).slice(0, 10))}</td>${tickCell(g.ticker)}<td>${esc(g.who)}</td><td class="${/p|buy/i.test(g.side) ? 'move-pos' : 'move-neg'}">${esc(g.side)}</td><td class="num" title="${esc(g.amount || '')}">${esc(compactAmountRange(g.amount)).replace(/\u2013/g, '\u2013<wbr>')}</td></tr>`).join('') || emptyRow(5, srcMsg('congress'));
     // Rows dated >48h ahead are feed glitches (FMP has shipped 2028-dated
     // disclosures); intel.mjs drops them at fetch time, this guards data
     // published before that fix or any future regression.
     $('intel-insider').innerHTML = (d.insider || []).filter((g) => g.t <= Date.now() + 2 * 86400000).map((g) =>
-      `<tr><td>${esc(String(new Date(g.t).toISOString()).slice(0, 10))}</td>${tickCell(g.ticker)}<td>${esc(g.who)}</td><td class="${g.side === 'BUY' ? 'move-pos' : 'move-neg'}">${esc(g.side)}</td><td class="num">${g.usd != null ? '$' + fmtUsd(g.usd) : '—'}</td></tr>`).join('') || emptyRow(5, srcMsg('insider'));
+      `<tr><td>${esc(String(new Date(g.t).toISOString()).slice(0, 10))}</td>${tickCell(g.ticker)}<td>${esc(g.who)}</td><td class="${g.side === 'BUY' ? 'move-pos' : 'move-neg'}">${esc(g.side)}</td><td class="num" title="${g.usd != null ? '$' + fmtUsd(g.usd) : ''}">${g.usd != null ? fmtUsdK(g.usd) : '—'}</td></tr>`).join('') || emptyRow(5, srcMsg('insider'));
   }
 
   // Realtime markets rail on the news floor — same sweep the tape uses.
