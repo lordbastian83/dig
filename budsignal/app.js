@@ -953,8 +953,8 @@
       ? '<p class="plan-verdict no">❌ Paper only — SHORT signals failed side-split validation on this stream (longs carry the edge). Watch it, don\'t fund it.</p>'
       : swing
       ? (s.early
-        ? '<p class="plan-verdict ok">✅ Qualifies for real money — validated early-swing variant (funded longs: +1.31%/trade net in validation, PF 1.81 — thinner edge than the main daily-55 stream).</p>'
-        : '<p class="plan-verdict ok">✅ Qualifies for real money — the daily swing stream is the strongest validated edge (funded longs: +2.03%/trade net in validation, PF 2.34).</p>')
+        ? '<p class="plan-verdict ok">✅ Qualifies for real money — validated early-swing variant (funded longs: +0.97%/trade net in validation, PF 1.53 — thinner edge than the main daily-55 stream).</p>'
+        : '<p class="plan-verdict ok">✅ Qualifies for real money — the daily swing stream is the strongest validated edge (funded longs: +2.19%/trade net in validation, PF 2.38).</p>')
       : bk && es?.edge === true
       ? '<p class="plan-verdict ok">✅ Qualifies for real money — breakout signal on a market that kept a net edge out-of-sample.</p>'
       : bk
