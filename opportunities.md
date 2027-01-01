@@ -1,24 +1,22 @@
 # Opportunity scan — 2027-01-01
 
 ## ⭐ Best trade to execute: LONG PSX
-- **Setup:** Coiling under 20-day high, score 31; setup history 46% / +0.07R (n=134)
+- **Setup:** Coiling under 20-day high, score 28; setup history 46% / +0.07R (n=134)
 - **Plan:** Buy Stop order, 1 shares at 262.80, good for 3 sessions (cancel if not filled); attach Stop-Loss 252.87 and Take-Profit 282.66.
 - **Money:** ≈ £207 position, £7.8 at risk, £15.7 if the target hits
-- **Why:** outperforming SPY by 5.1% over 20d; news positive (+2); TradingView ideas 17 long / 4 short
+- **Why:** outperforming SPY by 5.1% over 20d; news positive (+1); TradingView ideas 17 long / 4 short
 - **ORTEX:** — · **TradingView ideas:** 17 long / 4 short
-- **Social:** StockTwits 3 posts, too few votes · Reddit: not in the top 100 discussed
-  - Bullish: @StaresAtCandles Agreed on refiners leading — $PSX is +4.64% over the last 6 sessions, abo
-  - Bullish: $PSX long — Phillips 66: energy is the strongest sector (median +3.7% over 6 sessions), PS
+- **Social:** Reddit: not in the top 100 discussed
 - **Latest headlines:**
-  - PSX snaps three-year winning streak (Dawn)
-  - PSX closes 2026 at 168,255, down 3.3% (The Express Tribune)
-  - Phillips 66 (NYSE:PSX) Stock Rises Premarket as Oil Jumps on Iran Strike Report (kalkine.com)
-  - PSX gains 1,192 points, ends 2026 down 3.3% (The Express Tribune)
-  - 5 Energy Stocks That Stood Out With Dividend Hikes in 2026 (zacks.com)
-  - PSX Jan 2027 235.000 call (PSX270129C00235000) Stock Price, News, Quote & History (Yahoo! Finance Canada)
+  - PSX begins new year on positive note, rallies 558 points (The Express Tribune)
+  - PSX Closing Bell: Anchors Aweigh, Bulls (Investify)
+  - PSX: equities start 2027 higher despite volatile trade (Investify)
+  - PSX Technical Analysis - Pakistan Stock Exchange Ltd (Investify)
+  - Phillips 66 (PSX) Stock May Be Cheap Following Strong Earnings Outlook (Yahoo Finance)
+  - Phillips 66 (PSX) Back In Focus After Amanah Stake As Undervalued Narrative Holds (Yahoo Finance)
 
 Universe 187 symbols (core + today's movers + upcoming large-cap earnings). Market regime: **risk-off** (SPY not above its 200-day with 20 > 50 EMA). Sizing: £1000 account, 1% risk (£10) per trade, GBPUSD 1.2673, no leverage.
-ORTEX short data + stock/short scores on 10 symbols (~45 credits).
+ORTEX short data + stock/short scores on 5 symbols (~23 credits).
 
 ## Macro
 - **S&P 500 (SPY)** 723.41 (-0.85%), trend mixed, RSI 48, 20d -2.1%
@@ -31,24 +29,26 @@ ORTEX short data + stock/short scores on 10 symbols (~45 credits).
 - **20y Treasuries (TLT)** 77.79 (-1.74%), trend down, RSI 28, 20d -2.5%
 
 **High-impact US data, next 7 days**
-- 2027-01-05 15:00:00 JOLTs Job Openings (Nov) (est 7.75, prev 7.739)
 - 2027-01-05 15:00:00 ISM Manufacturing PMI (Dec) (est 55.1, prev 55.4)
+- 2027-01-05 15:00:00 JOLTs Job Openings (Nov) (est 7.75, prev 7.739)
 - 2027-01-06 13:15:00 ADP Employment Change (Dec) (est 45, prev 76)
-- 2027-01-07 13:30:00 Initial Jobless Claims (Jan/02) (est 193, prev 188)
-- 2027-01-07 13:30:00 Continuing Jobless Claims (Dec/26) (est 1702, prev 1637)
 - 2027-01-07 13:30:00 Jobless Claims 4-Week Average (Jan/02) (est 189, prev 186.25)
+- 2027-01-07 13:30:00 Continuing Jobless Claims (Dec/26) (est 1702, prev 1637)
+- 2027-01-07 13:30:00 Initial Jobless Claims (Jan/02) (est 185, prev 188)
 - 2027-01-07 15:00:00 ISM Services PMI (Dec) (est 55.3, prev 55.8)
-- 2027-01-08 13:30:00 Unemployment Rate (Dec) (est 4.1, prev 4)
-- 2027-01-08 13:30:00 Non Farm Payrolls (Dec) (est 70, prev -6)
+- 2027-01-08 13:30:00 U-6 Unemployment Rate (Dec) (est 7.6, prev 7.5)
 - 2027-01-08 13:30:00 Nonfarm Payrolls Private (Dec) (est 60, prev 6)
+- 2027-01-08 13:30:00 Non Farm Payrolls (Dec) (est 70, prev -6)
+- 2027-01-08 13:30:00 Unemployment Rate (Dec) (est 4.1, prev 4)
+- 2027-01-08 15:00:00 Michigan Consumer Sentiment (Jan) (est 55, prev 56.4)
 
 ## Actionable longs (setup expectancy >= +0.05R over 100+ trades)
 | # | Symbol | Setup | Score | Close | Entry | Stop | Target | Shares | Cost £ | Risk £ | Setup history (win / exp) | ORTEX (SI 3w Δ, borrow, scores) | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | **PSX** | Coiling under 20-day high (stop order) | 31 | 260.28 | 262.80 | 252.87 | 282.66 | 1 | 207 | 7.8 | 46% / +0.07R (n=134) | — | outperforming SPY by 5.1% over 20d; news positive (+2); TradingView ideas 17 long / 4 short |
-| 2 | **SNOW** | Coiling under 20-day high (stop order) | 30 | 312.80 | 318.64 | 299.00 | 357.94 | too big | 0 | 0.0 | 46% / +0.07R (n=134) | — | outperforming SPY by 6.8% over 20d; StockTwits 27% bullish of 11 votes; news positive (+4); TradingView ideas 7 long / 8 short |
-| 3 | **LMT** | Coiling under 20-day high (stop order) | 28 | 628.87 | 636.63 | 617.39 | 675.12 | too big | 0 | 0.0 | 46% / +0.07R (n=134) | — | outperforming SPY by 5.8% over 20d; StockTwits 100% bullish (crowded, contrarian caution); news positive (+2); TradingView ideas 13 long / 4 short |
-| 4 | **MCD** | Coiling under 20-day high (stop order) | 22 | 288.55 | 290.90 | 284.43 | 303.82 | 1 | 230 | 5.1 | 46% / +0.07R (n=134) | — | outperforming SPY by 5.7% over 20d; StockTwits 100% bullish (crowded, contrarian caution); news negative (-2); TradingView ideas 13 long / 2 short |
+| 1 | **SNOW** | Coiling under 20-day high (stop order) | 32 | 312.80 | 318.64 | 299.00 | 357.94 | too big | 0 | 0.0 | 46% / +0.07R (n=134) | — | outperforming SPY by 6.8% over 20d; news positive (+4); TradingView ideas 7 long / 8 short |
+| 2 | **PSX** | Coiling under 20-day high (stop order) | 28 | 260.28 | 262.80 | 252.87 | 282.66 | 1 | 207 | 7.8 | 46% / +0.07R (n=134) | — | outperforming SPY by 5.1% over 20d; news positive (+1); TradingView ideas 17 long / 4 short |
+| 3 | **MCD** | Coiling under 20-day high (stop order) | 26 | 288.55 | 290.90 | 284.43 | 303.82 | 1 | 230 | 5.1 | 46% / +0.07R (n=134) | — | outperforming SPY by 5.7% over 20d; news negative (-2); TradingView ideas 13 long / 2 short |
+| 4 | **LMT** | Coiling under 20-day high (stop order) | 26 | 628.87 | 636.63 | 617.39 | 675.12 | too big | 0 | 0.0 | 46% / +0.07R (n=134) | — | outperforming SPY by 5.8% over 20d; TradingView ideas 13 long / 4 short |
 | 5 | **SNX** | Coiling under 20-day high (stop order) | 13 | 242.57 | 248.95 | 236.63 | 273.58 | 1 | 196 | 9.7 | 46% / +0.07R (n=134) | — | earnings 2027-01-07 (binary risk); TradingView ideas 17 long / 4 short |
 
 ## Actionable shorts (setup expectancy >= +0.05R over 100+ trades)
@@ -62,9 +62,9 @@ _None today — short setups have not shown an edge on this universe in the curr
 - ▲ **WMT** Pullback in uptrend, score -5, trigger 123.65 — history 24% / -0.39R (n=144)
 - ▼ **JEM** Sagging onto 20-day low, score 49, trigger 1.607 — history 36% / +0.00R (n=325); underperforming SPY by 97.0% over 20d; volume 2.0x average
 - ▼ **SNDL** Sagging onto 20-day low, score 47, trigger 1.167 — history 36% / +0.00R (n=325); underperforming SPY by 9.7% over 20d
+- ▼ **SLB** Bear-market rally into resistance, score 42, trigger 46.35 — history 43% / +0.02R (n=384); volume 1.5x average
 - ▼ **SOXL** Sagging onto 20-day low, score 42, trigger 29.82 — history 36% / +0.00R (n=325); underperforming SPY by 17.9% over 20d
 - ▼ **OXY** Bear-market rally into resistance, score 40, trigger 52.98 — history 43% / +0.02R (n=384)
-- ▼ **LOW** Sagging onto 20-day low, score 40, trigger 212.25 — history 36% / +0.00R (n=325); underperforming SPY by 8.0% over 20d
 
 ## Your holdings
 - **AMC** 3.630: trend up, RSI 53, 20d 21.8%, trailing stop idea 3.254 (22d high close − 3 ATR); ORTEX —
