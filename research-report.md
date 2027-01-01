@@ -1,6 +1,6 @@
 # LordBastian Signal Generator — walk-forward research
 
-Generated 2027-01-01T05:55:34.270Z · 3y of 4h candles via FMP · train = first 70% of each market's history, validate = last 30% (out-of-sample).
+Generated 2027-01-01T06:41:19.648Z · 3y of 4h candles via FMP · train = first 70% of each market's history, validate = last 30% (out-of-sample).
 
 A variant only counts as an improvement if it beats its comparator in **both** periods — train-only wins are fitted noise.
 
@@ -304,10 +304,10 @@ Pre-registered as a robustness report, never an adoption decision: no rule chang
 
 | Trail | Train (net) | Validate (net) | Note |
 |---|---|---|---|
-| 1.5×ATR | 259 · 35% fav · avg -0.04% · PF 0.97 | 106 · 47% fav · avg +0.52% · PF 1.34 |  |
-| 2×ATR | 259 · 37% fav · avg +0.02% · PF 1.01 | 106 · 49% fav · avg +0.79% · PF 1.51 | live rule |
-| 2.5×ATR | 259 · 38% fav · avg +0.05% · PF 1.04 | 106 · 50% fav · avg +0.75% · PF 1.45 |  |
-| 3×ATR | 259 · 37% fav · avg +0.05% · PF 1.03 | 106 · 48% fav · avg +0.59% · PF 1.33 |  |
+| 1.5×ATR | 259 · 35% fav · avg -0.04% · PF 0.97 | 106 · 47% fav · avg +0.53% · PF 1.34 |  |
+| 2×ATR | 259 · 37% fav · avg +0.02% · PF 1.01 | 106 · 49% fav · avg +0.79% · PF 1.52 | live rule |
+| 2.5×ATR | 259 · 38% fav · avg +0.05% · PF 1.04 | 106 · 50% fav · avg +0.75% · PF 1.46 |  |
+| 3×ATR | 259 · 37% fav · avg +0.05% · PF 1.03 | 106 · 48% fav · avg +0.60% · PF 1.34 |  |
 
 ## Entry-lookback robustness of the daily swing-55
 
@@ -338,11 +338,11 @@ The thinnest funded daily edge, under the same spread-widening sweep as the swin
 
 | Cost assumption | Train (net) | Validate (net) | Verdict |
 |---|---|---|---|
-| 1× modeled cost | 171 · 44% fav · avg +0.53% · PF 1.41 | 45 · 42% fav · avg +0.97% · PF 1.53 | ✅ edge survives |
-| 2× modeled cost | 171 · 44% fav · avg +0.48% · PF 1.38 | 45 · 40% fav · avg +0.93% · PF 1.50 | ✅ edge survives |
-| 3× modeled cost | 171 · 43% fav · avg +0.44% · PF 1.34 | 45 · 40% fav · avg +0.89% · PF 1.47 | ✅ edge survives |
-| 5× modeled cost | 171 · 43% fav · avg +0.36% · PF 1.27 | 45 · 40% fav · avg +0.80% · PF 1.42 | ✅ edge survives |
-| _Break-even cost multiple (validate)_ | — | gross 45 · 42% fav · avg +1.01% · PF 1.56 | edge ≈ 24× the modeled cost |
+| 1× modeled cost | 171 · 44% fav · avg +0.53% · PF 1.41 | 45 · 42% fav · avg +0.98% · PF 1.54 | ✅ edge survives |
+| 2× modeled cost | 171 · 44% fav · avg +0.48% · PF 1.38 | 45 · 40% fav · avg +0.94% · PF 1.51 | ✅ edge survives |
+| 3× modeled cost | 171 · 43% fav · avg +0.44% · PF 1.34 | 45 · 40% fav · avg +0.90% · PF 1.48 | ✅ edge survives |
+| 5× modeled cost | 171 · 43% fav · avg +0.36% · PF 1.27 | 45 · 40% fav · avg +0.81% · PF 1.42 | ✅ edge survives |
+| _Break-even cost multiple (validate)_ | — | gross 45 · 42% fav · avg +1.02% · PF 1.57 | edge ≈ 24× the modeled cost |
 
 ## WTI deep-dive
 
