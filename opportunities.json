@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:32:02.610Z",
+  "generated_at": "2027-01-02T02:02:08.745Z",
   "regime": "risk-off",
   "account_gbp": 1000,
   "risk_pct": 1,
@@ -17,17 +17,17 @@
     "volRatio": 0.5883653467563248,
     "symbol": "PSX",
     "label": "Coiling under 20-day high",
-    "score": 27.58830008540689,
+    "score": 31.43846246282529,
     "why": [
       "Coiling under 20-day high",
       "outperforming SPY by 5.1% over 20d",
-      "news positive (+1)",
+      "news positive (+2)",
       "TradingView ideas 17 long / 4 short"
     ],
     "stat": {
-      "n": 134,
-      "winRate": 45.52238805970149,
-      "expR": 0.06764145394717343,
+      "n": 137,
+      "winRate": 45.98540145985402,
+      "expR": 0.08889551338263342,
       "scope": "risk-off"
     },
     "daysToEarn": null,
@@ -37,6 +37,16 @@
     "edge": true,
     "news": {
       "items": [
+        {
+          "title": "PSX investors rise but index falls 3.3% in 2026",
+          "date": "Fri, 01 Jan 2027 22:12:52 GMT",
+          "source": "The Express Tribune"
+        },
+        {
+          "title": "SYS Share Price Today - Systems Ltd",
+          "date": "Fri, 01 Jan 2027 21:31:31 GMT",
+          "source": "Investify"
+        },
         {
           "title": "PSX begins new year on positive note, rallies 558 points",
           "date": "Fri, 01 Jan 2027 13:16:13 GMT",
@@ -48,14 +58,14 @@
           "source": "Investify"
         },
         {
-          "title": "VLO, MPC, PSX Stocks, Diesel Futures Climb Overnight: Trump Says US ‘Very Seriously’ Considering Diesel Export Ban",
-          "date": "Fri, 01 Jan 2027 08:56:09 GMT",
-          "source": "Stocktwits"
-        },
-        {
           "title": "Phillips 66 (PSX) Stock May Be Cheap Following Strong Earnings Outlook",
           "date": "Fri, 01 Jan 2027 07:05:20 GMT",
           "source": "Yahoo Finance"
+        },
+        {
+          "title": "PSX Jan 2027 270.000 call (PSX270122C00270000) interactive stock chart",
+          "date": "Fri, 01 Jan 2027 06:24:32 GMT",
+          "source": "Yahoo Finance UK"
         },
         {
           "title": "Phillips 66 (PSX) Back In Focus After Amanah Stake As Undervalued Narrative Holds",
@@ -63,9 +73,14 @@
           "source": "Yahoo Finance"
         },
         {
-          "title": "PSX snaps three-year winning streak",
-          "date": "Fri, 01 Jan 2027 00:57:41 GMT",
-          "source": "Dawn"
+          "title": "Why Did VLO, MPC, PSX Stocks Jump To 52-Week Highs Today?",
+          "date": "Fri, 01 Jan 2027 04:41:25 GMT",
+          "source": "Stocktwits"
+        },
+        {
+          "title": "CARR,PSX,SBUX,QCOM,NVO,UL,DASH,LHX,UBER | stock prices | quote comparison",
+          "date": "Fri, 01 Jan 2027 03:46:58 GMT",
+          "source": "Yahoo Finance UK"
         },
         {
           "title": "PSX May 2027 130.000 put (PSX270521P00130000) interactive stock chart",
@@ -81,24 +96,9 @@
           "title": "PSX Jan 2027 235.000 call (PSX270129C00235000) Stock Price, News, Quote & History",
           "date": "Thu, 31 Dec 2026 09:20:45 GMT",
           "source": "Yahoo! Finance Canada"
-        },
-        {
-          "title": "PSX Aug 2027 140.000 call (PSX270820C00140000) interactive stock chart",
-          "date": "Thu, 31 Dec 2026 01:27:25 GMT",
-          "source": "Yahoo Finance UK"
-        },
-        {
-          "title": "PSX Dec 2026 230.000 call (PSX261231C00230000) stock historical prices and data",
-          "date": "Thu, 31 Dec 2026 00:50:40 GMT",
-          "source": "Yahoo Finance UK"
-        },
-        {
-          "title": "PSX Dec 2026 230.000 call (PSX261231C00230000) stock price, news, quote and history",
-          "date": "Wed, 30 Dec 2026 23:08:53 GMT",
-          "source": "Yahoo Finance UK"
         }
       ],
-      "sentiment": 1
+      "sentiment": 2
     },
     "tv": {
       "long": 17,
@@ -107,7 +107,7 @@
     "social": {
       "bullish": 2,
       "bearish": 0,
-      "posts": 3,
+      "posts": 2,
       "redditMentions": 0,
       "fmp": null,
       "errors": [],
@@ -122,9 +122,39 @@
     "close": 260.28,
     "plan": "Buy Stop order, 1 shares at 262.80, good for 3 sessions (cancel if not filled); attach Stop-Loss 252.87 and Take-Profit 282.66."
   },
-  "universe_size": 187,
-  "ortex_symbols": 5,
+  "universe_size": 189,
+  "ortex_symbols": 10,
   "watch": [
+    {
+      "key": "pullback_long",
+      "side": "long",
+      "entryType": "stop",
+      "trigger": 27.730883577018858,
+      "stop": 26.914615300604414,
+      "target": 29.363420129847746,
+      "risk": 0.8162682764144442,
+      "hi20": 29.04,
+      "lo20": 27.24,
+      "volRatio": 0.6259854650357094,
+      "symbol": "HDB",
+      "label": "Pullback in uptrend",
+      "score": 6.634813237414345,
+      "why": [
+        "Pullback in uptrend"
+      ],
+      "stat": {
+        "n": 148,
+        "winRate": 25,
+        "expR": -0.3674654166198569,
+        "scope": "risk-off"
+      },
+      "daysToEarn": 16,
+      "shares": 15,
+      "costGBP": 328.23310843324515,
+      "riskGBP": 9.661656576460343,
+      "edge": false,
+      "close": 27.7
+    },
     {
       "key": "pullback_long",
       "side": "long",
@@ -138,14 +168,14 @@
       "volRatio": 0.8286604709754641,
       "symbol": "GE",
       "label": "Pullback in uptrend",
-      "score": 0.7784702209774235,
+      "score": 1.6799877480768295,
       "why": [
         "Pullback in uptrend"
       ],
       "stat": {
-        "n": 144,
-        "winRate": 24.305555555555554,
-        "expR": -0.39000335479734205,
+        "n": 148,
+        "winRate": 25,
+        "expR": -0.3674654166198569,
         "scope": "risk-off"
       },
       "daysToEarn": null,
@@ -168,14 +198,14 @@
       "volRatio": 1.412989925294698,
       "symbol": "MA",
       "label": "Pullback in uptrend",
-      "score": 0.33348791847539694,
+      "score": 1.235005445574803,
       "why": [
         "Pullback in uptrend"
       ],
       "stat": {
-        "n": 144,
-        "winRate": 24.305555555555554,
-        "expR": -0.39000335479734205,
+        "n": 148,
+        "winRate": 25,
+        "expR": -0.3674654166198569,
         "scope": "risk-off"
       },
       "daysToEarn": null,
@@ -198,14 +228,14 @@
       "volRatio": 0.8370105163122148,
       "symbol": "CCL",
       "label": "Pullback in uptrend",
-      "score": -1.3882029271796927,
+      "score": -0.4866854000802867,
       "why": [
         "Pullback in uptrend"
       ],
       "stat": {
-        "n": 144,
-        "winRate": 24.305555555555554,
-        "expR": -0.39000335479734205,
+        "n": 148,
+        "winRate": 25,
+        "expR": -0.3674654166198569,
         "scope": "risk-off"
       },
       "daysToEarn": null,
@@ -228,14 +258,14 @@
       "volRatio": 0.49659476068371733,
       "symbol": "COST",
       "label": "Pullback in uptrend",
-      "score": -3.46049827782681,
+      "score": -2.558980750727404,
       "why": [
         "Pullback in uptrend"
       ],
       "stat": {
-        "n": 144,
-        "winRate": 24.305555555555554,
-        "expR": -0.39000335479734205,
+        "n": 148,
+        "winRate": 25,
+        "expR": -0.3674654166198569,
         "scope": "risk-off"
       },
       "daysToEarn": null,
@@ -258,14 +288,14 @@
       "volRatio": 0.5006283973208918,
       "symbol": "WMT",
       "label": "Pullback in uptrend",
-      "score": -4.526242802914181,
+      "score": -3.624725275814775,
       "why": [
         "Pullback in uptrend"
       ],
       "stat": {
-        "n": 144,
-        "winRate": 24.305555555555554,
-        "expR": -0.39000335479734205,
+        "n": 148,
+        "winRate": 25,
+        "expR": -0.3674654166198569,
         "scope": "risk-off"
       },
       "daysToEarn": null,
@@ -288,14 +318,14 @@
       "volRatio": 0.4972442807024522,
       "symbol": "ABNB",
       "label": "Pullback in uptrend",
-      "score": -5.525394351266447,
+      "score": -4.623876824167041,
       "why": [
         "Pullback in uptrend"
       ],
       "stat": {
-        "n": 144,
-        "winRate": 24.305555555555554,
-        "expR": -0.39000335479734205,
+        "n": 148,
+        "winRate": 25,
+        "expR": -0.3674654166198569,
         "scope": "risk-off"
       },
       "daysToEarn": null,
@@ -318,14 +348,14 @@
       "volRatio": 0.6740386740100591,
       "symbol": "SBUX",
       "label": "Pullback in uptrend",
-      "score": -5.527898709988472,
+      "score": -4.626381182889066,
       "why": [
         "Pullback in uptrend"
       ],
       "stat": {
-        "n": 144,
-        "winRate": 24.305555555555554,
-        "expR": -0.39000335479734205,
+        "n": 148,
+        "winRate": 25,
+        "expR": -0.3674654166198569,
         "scope": "risk-off"
       },
       "daysToEarn": null,
@@ -348,16 +378,16 @@
       "volRatio": 2.037901074738028,
       "symbol": "JEM",
       "label": "Sagging onto 20-day low",
-      "score": 49.016656177264444,
+      "score": 48.71933756333611,
       "why": [
         "Sagging onto 20-day low",
         "underperforming SPY by 97.0% over 20d",
         "volume 2.0x average"
       ],
       "stat": {
-        "n": 325,
-        "winRate": 36.30769230769231,
-        "expR": 0.003588586456505536,
+        "n": 327,
+        "winRate": 36.08562691131498,
+        "expR": -0.0038443788917028794,
         "scope": "risk-off"
       },
       "daysToEarn": null,
@@ -387,15 +417,15 @@
       "volRatio": 0.8616646862633361,
       "symbol": "SNDL",
       "label": "Sagging onto 20-day low",
-      "score": 47.153447085275054,
+      "score": 46.85612847134672,
       "why": [
         "Sagging onto 20-day low",
         "underperforming SPY by 9.7% over 20d"
       ],
       "stat": {
-        "n": 325,
-        "winRate": 36.30769230769231,
-        "expR": 0.003588586456505536,
+        "n": 327,
+        "winRate": 36.08562691131498,
+        "expR": -0.0038443788917028794,
         "scope": "risk-off"
       },
       "daysToEarn": null,
@@ -413,44 +443,6 @@
       "close": 1.2
     },
     {
-      "key": "rally_short",
-      "side": "short",
-      "entryType": "stop",
-      "trigger": 46.35441467339867,
-      "stop": 48.28981658251659,
-      "target": 42.48361085516283,
-      "risk": 1.935401909117921,
-      "hi20": 50.16,
-      "lo20": 41.65,
-      "volRatio": 1.5084804500466042,
-      "symbol": "SLB",
-      "label": "Bear-market rally into resistance",
-      "score": 42.48997340849335,
-      "why": [
-        "Bear-market rally into resistance",
-        "volume 1.5x average"
-      ],
-      "stat": {
-        "n": 384,
-        "winRate": 42.70833333333333,
-        "expR": 0.022201700423908507,
-        "scope": "risk-off"
-      },
-      "daysToEarn": null,
-      "flow": {
-        "symbol": "SLB",
-        "siError": "HTTP 403",
-        "ctbError": "HTTP 403",
-        "scoreError": "HTTP 403",
-        "shortScoreError": "HTTP 403"
-      },
-      "shares": 6,
-      "costGBP": 219.467274825131,
-      "riskGBP": 9.163256308556536,
-      "edge": false,
-      "close": 46.65
-    },
-    {
       "key": "near_breakdown_short",
       "side": "short",
       "entryType": "stop",
@@ -463,15 +455,15 @@
       "volRatio": 0.6874330550689488,
       "symbol": "SOXL",
       "label": "Sagging onto 20-day low",
-      "score": 42.46341668746245,
+      "score": 42.166098073534116,
       "why": [
         "Sagging onto 20-day low",
         "underperforming SPY by 17.9% over 20d"
       ],
       "stat": {
-        "n": 325,
-        "winRate": 36.30769230769231,
-        "expR": 0.003588586456505536,
+        "n": 327,
+        "winRate": 36.08562691131498,
+        "expR": -0.0038443788917028794,
         "scope": "risk-off"
       },
       "daysToEarn": null,
@@ -492,6 +484,44 @@
       "key": "rally_short",
       "side": "short",
       "entryType": "stop",
+      "trigger": 46.35441467339867,
+      "stop": 48.28981658251659,
+      "target": 42.48361085516283,
+      "risk": 1.935401909117921,
+      "hi20": 50.16,
+      "lo20": 41.65,
+      "volRatio": 1.5084804500466042,
+      "symbol": "SLB",
+      "label": "Bear-market rally into resistance",
+      "score": 42.06844692573085,
+      "why": [
+        "Bear-market rally into resistance",
+        "volume 1.5x average"
+      ],
+      "stat": {
+        "n": 388,
+        "winRate": 42.2680412371134,
+        "expR": 0.011663538354846159,
+        "scope": "risk-off"
+      },
+      "daysToEarn": null,
+      "flow": {
+        "symbol": "SLB",
+        "siError": "HTTP 403",
+        "ctbError": "HTTP 403",
+        "scoreError": "HTTP 403",
+        "shortScoreError": "HTTP 403"
+      },
+      "shares": 6,
+      "costGBP": 219.467274825131,
+      "riskGBP": 9.163256308556536,
+      "edge": false,
+      "close": 46.65
+    },
+    {
+      "key": "rally_short",
+      "side": "short",
+      "entryType": "stop",
       "trigger": 52.97623729057345,
       "stop": 54.75844049756474,
       "target": 49.41183087659087,
@@ -501,17 +531,24 @@
       "volRatio": 1.364076443860423,
       "symbol": "OXY",
       "label": "Bear-market rally into resistance",
-      "score": 40.21856083738459,
+      "score": 39.79703435462209,
       "why": [
         "Bear-market rally into resistance"
       ],
       "stat": {
-        "n": 384,
-        "winRate": 42.70833333333333,
-        "expR": 0.022201700423908507,
+        "n": 388,
+        "winRate": 42.2680412371134,
+        "expR": 0.011663538354846159,
         "scope": "risk-off"
       },
       "daysToEarn": null,
+      "flow": {
+        "symbol": "OXY",
+        "siError": "HTTP 403",
+        "ctbError": "HTTP 403",
+        "scoreError": "HTTP 403",
+        "shortScoreError": "HTTP 403"
+      },
       "shares": 7,
       "costGBP": 292.6217260858012,
       "riskGBP": 9.844251032872794,
@@ -531,18 +568,25 @@
       "volRatio": 0.6969106391285381,
       "symbol": "LOW",
       "label": "Sagging onto 20-day low",
-      "score": 39.96769471664967,
+      "score": 39.670376102721335,
       "why": [
         "Sagging onto 20-day low",
         "underperforming SPY by 8.0% over 20d"
       ],
       "stat": {
-        "n": 325,
-        "winRate": 36.30769230769231,
-        "expR": 0.003588586456505536,
+        "n": 327,
+        "winRate": 36.08562691131498,
+        "expR": -0.0038443788917028794,
         "scope": "risk-off"
       },
       "daysToEarn": null,
+      "flow": {
+        "symbol": "LOW",
+        "siError": "HTTP 403",
+        "ctbError": "HTTP 403",
+        "scoreError": "HTTP 403",
+        "shortScoreError": "HTTP 403"
+      },
       "shares": 1,
       "costGBP": 167.48745597048585,
       "riskGBP": 5.598529079352101,
@@ -562,18 +606,25 @@
       "volRatio": 0.7993036965874483,
       "symbol": "RKLB",
       "label": "Sagging onto 20-day low",
-      "score": 37.938307118316054,
+      "score": 37.64098850438772,
       "why": [
         "Sagging onto 20-day low",
         "underperforming SPY by 9.2% over 20d"
       ],
       "stat": {
-        "n": 325,
-        "winRate": 36.30769230769231,
-        "expR": 0.003588586456505536,
+        "n": 327,
+        "winRate": 36.08562691131498,
+        "expR": -0.0038443788917028794,
         "scope": "risk-off"
       },
       "daysToEarn": null,
+      "flow": {
+        "symbol": "RKLB",
+        "siError": "HTTP 403",
+        "ctbError": "HTTP 403",
+        "scoreError": "HTTP 403",
+        "shortScoreError": "HTTP 403"
+      },
       "shares": 2,
       "costGBP": 79.42703188794613,
       "riskGBP": 9.083494469501089,
@@ -593,18 +644,25 @@
       "volRatio": 0.8112295525616006,
       "symbol": "INFY",
       "label": "Sagging onto 20-day low",
-      "score": 35.94498931078257,
+      "score": 35.647670696854235,
       "why": [
         "Sagging onto 20-day low",
         "underperforming SPY by 5.1% over 20d"
       ],
       "stat": {
-        "n": 325,
-        "winRate": 36.30769230769231,
-        "expR": 0.003588586456505536,
+        "n": 327,
+        "winRate": 36.08562691131498,
+        "expR": -0.0038443788917028794,
         "scope": "risk-off"
       },
       "daysToEarn": 13,
+      "flow": {
+        "symbol": "INFY",
+        "siError": "HTTP 403",
+        "ctbError": "HTTP 403",
+        "scoreError": "HTTP 403",
+        "shortScoreError": "HTTP 403"
+      },
       "shares": 29,
       "costGBP": 267.87127719226805,
       "riskGBP": 9.755251557254057,
@@ -624,17 +682,24 @@
       "volRatio": 0.6161752468643271,
       "symbol": "LULU",
       "label": "Bear-market rally into resistance",
-      "score": 34.25330607591979,
+      "score": 33.83177959315729,
       "why": [
         "Bear-market rally into resistance"
       ],
       "stat": {
-        "n": 384,
-        "winRate": 42.70833333333333,
-        "expR": 0.022201700423908507,
+        "n": 388,
+        "winRate": 42.2680412371134,
+        "expR": 0.011663538354846159,
         "scope": "risk-off"
       },
       "daysToEarn": null,
+      "flow": {
+        "symbol": "LULU",
+        "siError": "HTTP 403",
+        "ctbError": "HTTP 403",
+        "scoreError": "HTTP 403",
+        "shortScoreError": "HTTP 403"
+      },
       "shares": 2,
       "costGBP": 152.24478979881934,
       "riskGBP": 8.476192144922468,
@@ -654,14 +719,14 @@
       "volRatio": 0.6774425829220957,
       "symbol": "SOXS",
       "label": "Bear-market rally into resistance",
-      "score": 33.157974178802036,
+      "score": 32.73644769603954,
       "why": [
         "Bear-market rally into resistance"
       ],
       "stat": {
-        "n": 384,
-        "winRate": 42.70833333333333,
-        "expR": 0.022201700423908507,
+        "n": 388,
+        "winRate": 42.2680412371134,
+        "expR": 0.011663538354846159,
         "scope": "risk-off"
       },
       "daysToEarn": null,
@@ -677,6 +742,127 @@
       "key": "near_breakout_long",
       "side": "long",
       "entryType": "stop",
+      "trigger": 262.8010428823344,
+      "stop": 252.86975641230268,
+      "target": 282.66361582239784,
+      "risk": 9.931286470031722,
+      "hi20": 262.47,
+      "lo20": 226.9,
+      "volRatio": 0.5883653467563248,
+      "symbol": "PSX",
+      "label": "Coiling under 20-day high",
+      "score": 31.43846246282529,
+      "why": [
+        "Coiling under 20-day high",
+        "outperforming SPY by 5.1% over 20d",
+        "news positive (+2)",
+        "TradingView ideas 17 long / 4 short"
+      ],
+      "stat": {
+        "n": 137,
+        "winRate": 45.98540145985402,
+        "expR": 0.08889551338263342,
+        "scope": "risk-off"
+      },
+      "daysToEarn": null,
+      "shares": 1,
+      "costGBP": 207.37409481908844,
+      "riskGBP": 7.836694708376777,
+      "edge": true,
+      "news": {
+        "items": [
+          {
+            "title": "PSX investors rise but index falls 3.3% in 2026",
+            "date": "Fri, 01 Jan 2027 22:12:52 GMT",
+            "source": "The Express Tribune"
+          },
+          {
+            "title": "SYS Share Price Today - Systems Ltd",
+            "date": "Fri, 01 Jan 2027 21:31:31 GMT",
+            "source": "Investify"
+          },
+          {
+            "title": "PSX begins new year on positive note, rallies 558 points",
+            "date": "Fri, 01 Jan 2027 13:16:13 GMT",
+            "source": "The Express Tribune"
+          },
+          {
+            "title": "PSX Closing Bell: Anchors Aweigh, Bulls",
+            "date": "Fri, 01 Jan 2027 12:24:02 GMT",
+            "source": "Investify"
+          },
+          {
+            "title": "Phillips 66 (PSX) Stock May Be Cheap Following Strong Earnings Outlook",
+            "date": "Fri, 01 Jan 2027 07:05:20 GMT",
+            "source": "Yahoo Finance"
+          },
+          {
+            "title": "PSX Jan 2027 270.000 call (PSX270122C00270000) interactive stock chart",
+            "date": "Fri, 01 Jan 2027 06:24:32 GMT",
+            "source": "Yahoo Finance UK"
+          },
+          {
+            "title": "Phillips 66 (PSX) Back In Focus After Amanah Stake As Undervalued Narrative Holds",
+            "date": "Fri, 01 Jan 2027 04:43:06 GMT",
+            "source": "Yahoo Finance"
+          },
+          {
+            "title": "Why Did VLO, MPC, PSX Stocks Jump To 52-Week Highs Today?",
+            "date": "Fri, 01 Jan 2027 04:41:25 GMT",
+            "source": "Stocktwits"
+          },
+          {
+            "title": "CARR,PSX,SBUX,QCOM,NVO,UL,DASH,LHX,UBER | stock prices | quote comparison",
+            "date": "Fri, 01 Jan 2027 03:46:58 GMT",
+            "source": "Yahoo Finance UK"
+          },
+          {
+            "title": "PSX May 2027 130.000 put (PSX270521P00130000) interactive stock chart",
+            "date": "Thu, 31 Dec 2026 22:34:55 GMT",
+            "source": "Yahoo Finance Australia"
+          },
+          {
+            "title": "5 Energy Stocks That Stood Out With Dividend Hikes in 2026",
+            "date": "2026-12-31 09:25:55",
+            "source": "zacks.com"
+          },
+          {
+            "title": "PSX Jan 2027 235.000 call (PSX270129C00235000) Stock Price, News, Quote & History",
+            "date": "Thu, 31 Dec 2026 09:20:45 GMT",
+            "source": "Yahoo! Finance Canada"
+          }
+        ],
+        "sentiment": 2
+      },
+      "tv": {
+        "long": 17,
+        "short": 4
+      },
+      "social": {
+        "bullish": 2,
+        "bearish": 0,
+        "posts": 2,
+        "redditMentions": 0,
+        "fmp": null,
+        "errors": [],
+        "sample": [
+          "Bullish: @StaresAtCandles Agreed on refiners leading — $PSX is +4.64% over the last 6 sessions, abo",
+          "Bullish: $PSX long — Phillips 66: energy is the strongest sector (median +3.7% over 6 sessions), PS"
+        ],
+        "redditRank": null,
+        "redditMentions24hAgo": null,
+        "bullPct": null
+      },
+      "close": 260.28,
+      "rsi": 60.76206976163353,
+      "rs20": 5.053992859657519,
+      "atrPct": 2.543744293333264,
+      "earnings": null
+    },
+    {
+      "key": "near_breakout_long",
+      "side": "long",
+      "entryType": "stop",
       "trigger": 318.64484699133783,
       "stop": 298.9994372512029,
       "target": 357.9356664716077,
@@ -686,18 +872,18 @@
       "volRatio": 0.6391734565095312,
       "symbol": "SNOW",
       "label": "Coiling under 20-day high",
-      "score": 30.081208780174727,
+      "score": 30.931371157593126,
       "why": [
         "Coiling under 20-day high",
         "outperforming SPY by 6.8% over 20d",
         "StockTwits 27% bullish of 11 votes",
-        "news positive (+4)",
+        "news positive (+3)",
         "TradingView ideas 7 long / 8 short"
       ],
       "stat": {
-        "n": 134,
-        "winRate": 45.52238805970149,
-        "expR": 0.06764145394717343,
+        "n": 137,
+        "winRate": 45.98540145985402,
+        "expR": 0.08889551338263342,
         "scope": "risk-off"
       },
       "daysToEarn": null,
@@ -721,11 +907,6 @@
             "title": "Is Snowflake (SNOW) Overvalued After 1.9% Rally?",
             "date": "Fri, 01 Jan 2027 01:22:00 GMT",
             "source": "GuruFocus"
-          },
-          {
-            "title": "Snowflake (NYSE:SNOW) Stock Jumps 2% - Time to Buy?",
-            "date": "Thu, 31 Dec 2026 23:02:36 GMT",
-            "source": "MarketBeat"
           },
           {
             "title": "Snowflake Inc. (SNOW) Gains As Market Dips: What You Should Know",
@@ -766,9 +947,14 @@
             "title": "Snowflake gains as investors continue to reward stronger growth outlook and AI partnership momentum",
             "date": "Wed, 30 Dec 2026 16:18:00 GMT",
             "source": "Quiver Quantitative"
+          },
+          {
+            "title": "Snowflake Inc Stock (SNOW) Opened Up by 4.13% on Dec 30: Facts Behind the Movement",
+            "date": "Wed, 30 Dec 2026 14:47:23 GMT",
+            "source": "TradingKey"
           }
         ],
-        "sentiment": 4
+        "sentiment": 3
       },
       "tv": {
         "long": 7,
@@ -800,127 +986,6 @@
       "key": "near_breakout_long",
       "side": "long",
       "entryType": "stop",
-      "trigger": 262.8010428823344,
-      "stop": 252.86975641230268,
-      "target": 282.66361582239784,
-      "risk": 9.931286470031722,
-      "hi20": 262.47,
-      "lo20": 226.9,
-      "volRatio": 0.5883653467563248,
-      "symbol": "PSX",
-      "label": "Coiling under 20-day high",
-      "score": 27.58830008540689,
-      "why": [
-        "Coiling under 20-day high",
-        "outperforming SPY by 5.1% over 20d",
-        "news positive (+1)",
-        "TradingView ideas 17 long / 4 short"
-      ],
-      "stat": {
-        "n": 134,
-        "winRate": 45.52238805970149,
-        "expR": 0.06764145394717343,
-        "scope": "risk-off"
-      },
-      "daysToEarn": null,
-      "shares": 1,
-      "costGBP": 207.37409481908844,
-      "riskGBP": 7.836694708376777,
-      "edge": true,
-      "news": {
-        "items": [
-          {
-            "title": "PSX begins new year on positive note, rallies 558 points",
-            "date": "Fri, 01 Jan 2027 13:16:13 GMT",
-            "source": "The Express Tribune"
-          },
-          {
-            "title": "PSX Closing Bell: Anchors Aweigh, Bulls",
-            "date": "Fri, 01 Jan 2027 12:24:02 GMT",
-            "source": "Investify"
-          },
-          {
-            "title": "VLO, MPC, PSX Stocks, Diesel Futures Climb Overnight: Trump Says US ‘Very Seriously’ Considering Diesel Export Ban",
-            "date": "Fri, 01 Jan 2027 08:56:09 GMT",
-            "source": "Stocktwits"
-          },
-          {
-            "title": "Phillips 66 (PSX) Stock May Be Cheap Following Strong Earnings Outlook",
-            "date": "Fri, 01 Jan 2027 07:05:20 GMT",
-            "source": "Yahoo Finance"
-          },
-          {
-            "title": "Phillips 66 (PSX) Back In Focus After Amanah Stake As Undervalued Narrative Holds",
-            "date": "Fri, 01 Jan 2027 04:43:06 GMT",
-            "source": "Yahoo Finance"
-          },
-          {
-            "title": "PSX snaps three-year winning streak",
-            "date": "Fri, 01 Jan 2027 00:57:41 GMT",
-            "source": "Dawn"
-          },
-          {
-            "title": "PSX May 2027 130.000 put (PSX270521P00130000) interactive stock chart",
-            "date": "Thu, 31 Dec 2026 22:34:55 GMT",
-            "source": "Yahoo Finance Australia"
-          },
-          {
-            "title": "5 Energy Stocks That Stood Out With Dividend Hikes in 2026",
-            "date": "2026-12-31 09:25:55",
-            "source": "zacks.com"
-          },
-          {
-            "title": "PSX Jan 2027 235.000 call (PSX270129C00235000) Stock Price, News, Quote & History",
-            "date": "Thu, 31 Dec 2026 09:20:45 GMT",
-            "source": "Yahoo! Finance Canada"
-          },
-          {
-            "title": "PSX Aug 2027 140.000 call (PSX270820C00140000) interactive stock chart",
-            "date": "Thu, 31 Dec 2026 01:27:25 GMT",
-            "source": "Yahoo Finance UK"
-          },
-          {
-            "title": "PSX Dec 2026 230.000 call (PSX261231C00230000) stock historical prices and data",
-            "date": "Thu, 31 Dec 2026 00:50:40 GMT",
-            "source": "Yahoo Finance UK"
-          },
-          {
-            "title": "PSX Dec 2026 230.000 call (PSX261231C00230000) stock price, news, quote and history",
-            "date": "Wed, 30 Dec 2026 23:08:53 GMT",
-            "source": "Yahoo Finance UK"
-          }
-        ],
-        "sentiment": 1
-      },
-      "tv": {
-        "long": 17,
-        "short": 4
-      },
-      "social": {
-        "bullish": 2,
-        "bearish": 0,
-        "posts": 3,
-        "redditMentions": 0,
-        "fmp": null,
-        "errors": [],
-        "sample": [
-          "Bullish: @StaresAtCandles Agreed on refiners leading — $PSX is +4.64% over the last 6 sessions, abo",
-          "Bullish: $PSX long — Phillips 66: energy is the strongest sector (median +3.7% over 6 sessions), PS"
-        ],
-        "redditRank": null,
-        "redditMentions24hAgo": null,
-        "bullPct": null
-      },
-      "close": 260.28,
-      "rsi": 60.76206976163353,
-      "rs20": 5.053992859657519,
-      "atrPct": 2.543744293333264,
-      "earnings": null
-    },
-    {
-      "key": "near_breakout_long",
-      "side": "long",
-      "entryType": "stop",
       "trigger": 290.89540367994135,
       "stop": 284.43329328170154,
       "target": 303.819624476421,
@@ -930,7 +995,7 @@
       "volRatio": 0.4998725536239422,
       "symbol": "MCD",
       "label": "Coiling under 20-day high",
-      "score": 25.99987486116708,
+      "score": 26.85003723858548,
       "why": [
         "Coiling under 20-day high",
         "outperforming SPY by 5.7% over 20d",
@@ -938,9 +1003,9 @@
         "TradingView ideas 13 long / 2 short"
       ],
       "stat": {
-        "n": 134,
-        "winRate": 45.52238805970149,
-        "expR": 0.06764145394717343,
+        "n": 137,
+        "winRate": 45.98540145985402,
+        "expR": 0.08889551338263342,
         "scope": "risk-off"
       },
       "daysToEarn": null,
@@ -1020,7 +1085,7 @@
       "social": {
         "bullish": 4,
         "bearish": 0,
-        "posts": 18,
+        "posts": 17,
         "redditMentions": 0,
         "fmp": null,
         "errors": [],
@@ -1052,19 +1117,19 @@
       "volRatio": 0.8477618564336474,
       "symbol": "LMT",
       "label": "Coiling under 20-day high",
-      "score": 18.770596898395596,
+      "score": 19.620759275813995,
       "why": [
         "Coiling under 20-day high",
         "outperforming SPY by 5.8% over 20d",
         "StockTwits 100% bullish (crowded, contrarian caution)",
-        "Reddit #99 most-discussed (1 mentions, 1.0x yesterday)",
+        "Reddit #93 most-discussed (1 mentions, 1.0x yesterday)",
         "news negative (-1)",
         "TradingView ideas 13 long / 4 short"
       ],
       "stat": {
-        "n": 134,
-        "winRate": 45.52238805970149,
-        "expR": 0.06764145394717343,
+        "n": 137,
+        "winRate": 45.98540145985402,
+        "expR": 0.08889551338263342,
         "scope": "risk-off"
       },
       "daysToEarn": null,
@@ -1075,6 +1140,16 @@
       "news": {
         "items": [
           {
+            "title": "LMT Jan 2027 460.000 put (LMT270108P00460000) interactive stock chart",
+            "date": "Fri, 01 Jan 2027 13:58:54 GMT",
+            "source": "Yahoo Finance UK"
+          },
+          {
+            "title": "LMT Jan 2027 460.000 put (LMT270108P00460000) stock price, news, quote and history",
+            "date": "Fri, 01 Jan 2027 13:52:16 GMT",
+            "source": "Yahoo Finance UK"
+          },
+          {
             "title": "LMT Stock Tracks Best Week Since Mid-August: CEO Calls Defense Demand ‘Permanent’ As $300M Texas Expansion Takes Shape",
             "date": "Fri, 01 Jan 2027 12:33:25 GMT",
             "source": "Stocktwits"
@@ -1083,6 +1158,11 @@
             "title": "LMT Gets A Price Target Cut From Bernstein – Firm Says Defense Stock Setup Remains ‘Difficult’",
             "date": "Fri, 01 Jan 2027 10:07:04 GMT",
             "source": "Stocktwits"
+          },
+          {
+            "title": "LMT Jan 2027 570.000 call (LMT270108C00570000) Stock Price, News, Quote & History",
+            "date": "Fri, 01 Jan 2027 09:56:53 GMT",
+            "source": "Yahoo! Finance Canada"
           },
           {
             "title": "Here's What $10,000 Split Across Lockheed Martin, RTX, and Northrop Grumman Could Be Worth by 2035",
@@ -1100,38 +1180,23 @@
             "source": "Yahoo Finance"
           },
           {
-            "title": "LMT Jan 2027 535.000 call (LMT270108C00535000) stock price, news, quote and history",
-            "date": "Fri, 01 Jan 2027 01:38:17 GMT",
+            "title": "LMT Jan 2027 720.000 call (LMT270108C00720000) stock historical prices and data",
+            "date": "Fri, 01 Jan 2027 03:57:30 GMT",
             "source": "Yahoo Finance UK"
           },
           {
-            "title": "LMT Jan 2027 612.500 call (LMT270108C00612500) stock price, news, quote and history",
-            "date": "Fri, 01 Jan 2027 01:29:57 GMT",
+            "title": "LMT Dec 2026 577.500 call (LMT261231C00577500) Stock Historical Prices & Data - Yahoo Finance",
+            "date": "Fri, 01 Jan 2027 01:33:47 GMT",
+            "source": "Yahoo! Finance Canada"
+          },
+          {
+            "title": "LMT Jan 2027 575.000 put (LMT270108P00575000) interactive stock chart",
+            "date": "Fri, 01 Jan 2027 01:22:15 GMT",
             "source": "Yahoo Finance UK"
           },
           {
             "title": "LMT Jan 2027 575.000 put (LMT270108P00575000) stock historical prices and data",
             "date": "Fri, 01 Jan 2027 01:15:49 GMT",
-            "source": "Yahoo Finance UK"
-          },
-          {
-            "title": "LMT Jan 2027 680.000 call (LMT270108C00680000) interactive stock chart",
-            "date": "Fri, 01 Jan 2027 01:10:59 GMT",
-            "source": "Yahoo Finance UK"
-          },
-          {
-            "title": "LMT Jan 2027 540.000 call (LMT270108C00540000) stock price, news, quote and history",
-            "date": "Fri, 01 Jan 2027 01:07:57 GMT",
-            "source": "Yahoo Finance UK"
-          },
-          {
-            "title": "LMT Feb 2027 580.000 call (LMT270219C00580000) Stock Historical Prices & Data - Yahoo Finance",
-            "date": "Thu, 31 Dec 2026 23:53:23 GMT",
-            "source": "Yahoo! Finance Canada"
-          },
-          {
-            "title": "LMT Dec 2026 627.500 put (LMT261231P00627500) interactive stock chart",
-            "date": "Thu, 31 Dec 2026 22:35:24 GMT",
             "source": "Yahoo Finance UK"
           }
         ],
@@ -1142,18 +1207,18 @@
         "short": 4
       },
       "social": {
-        "bullish": 8,
+        "bullish": 5,
         "bearish": 0,
-        "posts": 28,
+        "posts": 29,
         "redditMentions": 1,
         "fmp": null,
         "errors": [],
         "sample": [
+          "Bullish: $RTX $LMT $GD $KTOS https://www.foxnews.com/world/us-launches-new-strikes-against-iran-aft",
           "Bullish: $BA $LMT $GEV dont miss fervo dip.",
-          "Bullish: $LMT Schawb where’s my dividend ?",
-          "Bullish: $LMT nice"
+          "Bullish: $LMT Schawb where’s my dividend ?"
         ],
-        "redditRank": 99,
+        "redditRank": 93,
         "redditMentions24hAgo": 1,
         "bullPct": 100
       },
@@ -1176,16 +1241,16 @@
       "volRatio": 1.0178312714646478,
       "symbol": "SNX",
       "label": "Coiling under 20-day high",
-      "score": 13.24953186439328,
+      "score": 14.09969424181168,
       "why": [
         "Coiling under 20-day high",
         "earnings 2027-01-07 (binary risk)",
         "TradingView ideas 17 long / 4 short"
       ],
       "stat": {
-        "n": 134,
-        "winRate": 45.52238805970149,
-        "expR": 0.06764145394717343,
+        "n": 137,
+        "winRate": 45.98540145985402,
+        "expR": 0.08889551338263342,
         "scope": "risk-off"
       },
       "daysToEarn": 7,
@@ -1196,14 +1261,14 @@
       "news": {
         "items": [
           {
-            "title": "TD SYNNEX Corporation (SNX) stock price, news, quote and history",
-            "date": "Thu, 31 Dec 2026 04:09:26 GMT",
-            "source": "Yahoo Finance Singapore"
-          },
-          {
             "title": "TD SYNNEX Corporation (SNX) Stock Forecasts",
             "date": "Thu, 31 Dec 2026 03:16:55 GMT",
             "source": "Yahoo Finance"
+          },
+          {
+            "title": "TD SYNNEX Corporation (SNX) stock price, news, quote and history",
+            "date": "Thu, 31 Dec 2026 00:11:56 GMT",
+            "source": "Yahoo Finance Singapore"
           },
           {
             "title": "TD SYNNEX (SNX) Stock Looks Reasonable On A 138% Three Year Run",
@@ -1254,119 +1319,119 @@
   "shorts": [],
   "setup_stats": {
     "pullback_long|all": {
-      "n": 1398,
-      "wins": 483,
-      "sumR": -81.62398853425405
+      "n": 1411,
+      "wins": 490,
+      "sumR": -75.64137508080223
     },
     "pullback_long|risk-on": {
-      "n": 1254,
-      "wins": 448,
-      "sumR": -25.463505443436834
+      "n": 1263,
+      "wins": 453,
+      "sumR": -21.25649342106341
     },
     "near_breakout_long|all": {
-      "n": 1246,
-      "wins": 455,
-      "sumR": -32.614902585267195
+      "n": 1249,
+      "wins": 459,
+      "sumR": -22.51208816044468
     },
     "near_breakout_long|risk-on": {
       "n": 1112,
-      "wins": 394,
-      "sumR": -41.67885741418839
+      "wins": 396,
+      "sumR": -34.69077349386547
     },
     "breakout_long|all": {
-      "n": 905,
-      "wins": 361,
-      "sumR": 65.14843939825171
+      "n": 916,
+      "wins": 366,
+      "sumR": 67.59139384072068
     },
     "breakout_long|risk-on": {
-      "n": 842,
-      "wins": 326,
-      "sumR": 48.8125693862462
+      "n": 848,
+      "wins": 328,
+      "sumR": 47.255523819176325
     },
     "rally_short|all": {
-      "n": 1400,
+      "n": 1409,
       "wins": 518,
-      "sumR": -101.53285124985416
+      "sumR": -110.595678445721
     },
     "rally_short|risk-off": {
-      "n": 384,
+      "n": 388,
       "wins": 164,
-      "sumR": 8.525452962780866
+      "sumR": 4.52545288168031
     },
     "breakdown_short|all": {
-      "n": 875,
-      "wins": 309,
-      "sumR": -49.50346033231524
+      "n": 883,
+      "wins": 312,
+      "sumR": -50.20215232685305
     },
     "breakdown_short|risk-off": {
-      "n": 268,
-      "wins": 85,
-      "sumR": -36.815746696470775
+      "n": 270,
+      "wins": 86,
+      "sumR": -36.37599191501505
     },
     "near_breakdown_short|all": {
-      "n": 1147,
-      "wins": 420,
-      "sumR": -29.548369134662146
+      "n": 1159,
+      "wins": 421,
+      "sumR": -37.90626328319045
     },
     "near_breakdown_short|risk-off": {
-      "n": 325,
+      "n": 327,
       "wins": 118,
-      "sumR": 1.1662905983642993
-    },
-    "oversold_long|all": {
-      "n": 54,
-      "wins": 17,
-      "sumR": 8.04868194069605
-    },
-    "oversold_long|risk-on": {
-      "n": 40,
-      "wins": 12,
-      "sumR": 8.228835609841408
-    },
-    "pullback_long|risk-off": {
-      "n": 144,
-      "wins": 35,
-      "sumR": -56.16048309081726
-    },
-    "rally_short|risk-on": {
-      "n": 1016,
-      "wins": 354,
-      "sumR": -110.05830421263492
-    },
-    "near_breakout_long|risk-off": {
-      "n": 134,
-      "wins": 61,
-      "sumR": 9.06395482892124
+      "sumR": -1.2571118975868416
     },
     "near_breakdown_short|risk-on": {
-      "n": 822,
-      "wins": 302,
-      "sumR": -30.714659733026465
+      "n": 832,
+      "wins": 303,
+      "sumR": -36.64915138560359
     },
     "breakdown_short|risk-on": {
-      "n": 607,
-      "wins": 224,
-      "sumR": -12.687713635844448
+      "n": 613,
+      "wins": 226,
+      "sumR": -13.826160411838007
+    },
+    "rally_short|risk-on": {
+      "n": 1021,
+      "wins": 354,
+      "sumR": -115.12113132740109
     },
     "overbought_short|all": {
-      "n": 68,
-      "wins": 21,
-      "sumR": -13.579871722101334
+      "n": 69,
+      "wins": 22,
+      "sumR": -11.579871722102247
     },
     "overbought_short|risk-on": {
-      "n": 63,
-      "wins": 20,
-      "sumR": -10.207007158288443
+      "n": 64,
+      "wins": 21,
+      "sumR": -8.207007158289356
+    },
+    "pullback_long|risk-off": {
+      "n": 148,
+      "wins": 37,
+      "sumR": -54.38488165973882
+    },
+    "oversold_long|all": {
+      "n": 52,
+      "wins": 17,
+      "sumR": 10.048681941457085
+    },
+    "oversold_long|risk-on": {
+      "n": 38,
+      "wins": 12,
+      "sumR": 10.228835610563106
+    },
+    "near_breakout_long|risk-off": {
+      "n": 137,
+      "wins": 63,
+      "sumR": 12.178685333420779
     },
     "breakout_long|risk-off": {
-      "n": 63,
-      "wins": 35,
-      "sumR": 16.335870012005458
+      "n": 68,
+      "wins": 38,
+      "sumR": 20.33587002154433
     },
     "oversold_long|risk-off": {
       "n": 14,
       "wins": 5,
-      "sumR": -0.18015366914535935
+      "sumR": -0.18015366910602193
     },
     "overbought_short|risk-off": {
       "n": 5,
@@ -1377,15 +1442,15 @@
   "econ": [
     {
       "date": "2027-01-05 15:00:00",
-      "event": "ISM Manufacturing PMI (Dec)",
-      "estimate": 55.1,
-      "previous": 55.4
-    },
-    {
-      "date": "2027-01-05 15:00:00",
       "event": "JOLTs Job Openings (Nov)",
       "estimate": 7.75,
       "previous": 7.739
+    },
+    {
+      "date": "2027-01-05 15:00:00",
+      "event": "ISM Manufacturing PMI (Dec)",
+      "estimate": 55.1,
+      "previous": 55.4
     },
     {
       "date": "2027-01-06 13:15:00",
@@ -1395,9 +1460,9 @@
     },
     {
       "date": "2027-01-07 13:30:00",
-      "event": "Continuing Jobless Claims (Dec/26)",
-      "estimate": 1702,
-      "previous": 1637
+      "event": "Initial Jobless Claims (Jan/02)",
+      "estimate": 185,
+      "previous": 188
     },
     {
       "date": "2027-01-07 13:30:00",
@@ -1407,15 +1472,21 @@
     },
     {
       "date": "2027-01-07 13:30:00",
-      "event": "Initial Jobless Claims (Jan/02)",
-      "estimate": 185,
-      "previous": 188
+      "event": "Continuing Jobless Claims (Dec/26)",
+      "estimate": 1702,
+      "previous": 1637
     },
     {
       "date": "2027-01-07 15:00:00",
       "event": "ISM Services PMI (Dec)",
       "estimate": 55.3,
       "previous": 55.8
+    },
+    {
+      "date": "2027-01-08 13:30:00",
+      "event": "Nonfarm Payrolls Private (Dec)",
+      "estimate": 60,
+      "previous": 6
     },
     {
       "date": "2027-01-08 13:30:00",
@@ -1434,12 +1505,6 @@
       "event": "U-6 Unemployment Rate (Dec)",
       "estimate": 7.6,
       "previous": 7.5
-    },
-    {
-      "date": "2027-01-08 13:30:00",
-      "event": "Nonfarm Payrolls Private (Dec)",
-      "estimate": 60,
-      "previous": 6
     },
     {
       "date": "2027-01-08 15:00:00",
@@ -1461,8 +1526,8 @@
       "atrPct": 6.025829588821559,
       "adx": 17.67253942307652,
       "e20": 3.593432721643306,
-      "e50": 3.346074324373463,
-      "e200": 2.717755471191668,
+      "e50": 3.3460743243734488,
+      "e200": 2.7177284184753834,
       "avgVol20": 24101907.9,
       "dollarVol": 87489925.67699999,
       "trend": "up",
@@ -1487,8 +1552,8 @@
       "atrPct": 4.897721526732732,
       "adx": 25.624292003057455,
       "e20": 1.2638982855211511,
-      "e50": 1.291462142243448,
-      "e200": 1.380727361154017,
+      "e50": 1.291462142243447,
+      "e200": 1.380731241594546,
       "avgVol20": 1536429.45,
       "dollarVol": 1843715.3399999999,
       "trend": "down",
